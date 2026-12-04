@@ -1,0 +1,3001 @@
+user_id,signup_date,channel,county,age_band
+b7246f8b9230,2026-05-13,Organic,Nakuru,18-24
+362388803b69,2025-10-07,Social media,Meru,35-44
+eddf5866fbb4,2025-11-28,SMS campaign,,45+
+1b30bc95a825,2025-07-10,Agent referral,Mombasa,25-34
+ef7b2be59333,2026-04-26,Agent referral,Kakamega,35-44
+ef42cf358950,2025-02-10,SMS campaign,Mombasa,35-44
+80b71edfcb99,2025-05-30,Agent referral,Kisumu,45+
+a7934502c18d,2026-06-20,Organic,Machakos,25-34
+a901fd7592d4,2025-09-19,Social media,Eldoret (Uasin Gishu),18-24
+e83eadb83d47,2025-04-05,Organic,Kirinyaga,18-24
+f3a2598c54e5,2025-08-12,Social media,Kakamega,35-44
+c714b06cf724,2025-05-18,Social media,Machakos,35-44
+1c2f66af9509,2025-10-11,Organic,Kakamega,25-34
+64d739e40392,2025-05-08,SMS campaign,Kisumu,18-24
+34b7be0e0045,2025-08-04,Agent referral,Meru,18-24
+df2a3568d83e,2026-05-06,Organic,Kisumu,25-34
+eaad349869f2,2025-02-14,Social media,Meru,45+
+a4ce2c6218fe,2026-02-17,Agent referral,Eldoret (Uasin Gishu),25-34
+2d6eb1b1df6b,2025-02-12,Social media,Eldoret (Uasin Gishu),25-34
+b50da00eab27,2025-09-04,SMS campaign,Mombasa,25-34
+e146f9d07b4c,2025-12-27,SMS campaign,Meru,35-44
+bd27f1293829,2026-05-31,Organic,Kisumu,35-44
+20ff1cfc9aab,2025-05-16,SMS campaign,Eldoret (Uasin Gishu),18-24
+233b6809505a,2025-01-29,Agent referral,Mombasa,25-34
+2c1332d46c9e,2026-02-10,Social media,Kakamega,35-44
+2d27bd515729,2026-04-28,Agent referral,Nakuru,45+
+b46355c63d1f,2025-11-02,Organic,Machakos,25-34
+21aaf52749ce,2025-02-02,Agent referral,Machakos,18-24
+c26d71db235d,2025-09-28,SMS campaign,Eldoret (Uasin Gishu),25-34
+069c6ff074be,2025-07-31,SMS campaign,Mombasa,25-34
+6ebbaa182584,2025-09-01,Organic,Kisumu,18-24
+4d229ff708e6,2025-01-30,Agent referral,Kiambu,45+
+bca38d72250f,2025-06-21,Agent referral,Eldoret (Uasin Gishu),18-24
+d291c537fbd2,2026-06-24,Employer/SACCO,Eldoret (Uasin Gishu),45+
+9e2217358268,2025-01-25,SMS campaign,Kisumu,25-34
+708a48676070,2026-05-09,Social media,Eldoret (Uasin Gishu),18-24
+4cd16bda6ae6,2025-10-07,Organic,Nairobi,25-34
+6ae898cc1384,2025-11-12,Employer/SACCO,Kirinyaga,25-34
+bfeb064f0862,2026-05-20,Social media,Nairobi,35-44
+c231eaa42ccf,2025-04-28,Employer/SACCO,Kiambu,25-34
+b486434d1cbc,2026-06-16,Agent referral,Eldoret (Uasin Gishu),18-24
+c44361dcbaa0,2025-05-30,Employer/SACCO,Meru,45+
+5ac87b1ed7f4,2025-07-08,Agent referral,Kirinyaga,25-34
+0b7ca6a01df3,2025-08-31,Social media,Mombasa,18-24
+370fbff64959,2025-11-21,Agent referral,Kisumu,35-44
+7becf353d72e,2025-06-24,Organic,Meru,18-24
+ba52ef2a8c3d,2026-03-05,Employer/SACCO,Kakamega,18-24
+0906e71f6329,2025-01-12,Social media,Nairobi,25-34
+61ae6d1f2d35,2025-12-26,Social media,Kiambu,25-34
+d102eabfc5c9,2025-12-21,Social media,Kirinyaga,25-34
+94b79b8cbf1b,2025-10-16,Agent referral,Kisumu,45+
+7934cb661686,2025-11-28,Organic,Eldoret (Uasin Gishu),18-24
+339e27592a85,2026-02-08,Agent referral,Kakamega,45+
+55bd62126ffd,2026-05-04,Employer/SACCO,Mombasa,18-24
+3a14fbffca80,2025-04-28,Employer/SACCO,Meru,18-24
+f66635329571,2025-09-15,Agent referral,Nairobi,18-24
+92241d2a915d,2025-10-31,SMS campaign,Machakos,18-24
+ab5316bdd959,2025-07-06,Employer/SACCO,Nairobi,25-34
+885843a38f88,2026-06-10,Organic,Nairobi,35-44
+11aa5934306e,2025-10-04,Organic,Nairobi,35-44
+0bbec0d0be16,2025-11-17,Agent referral,Meru,35-44
+21ab3fa1392f,2025-04-16,Agent referral,Eldoret (Uasin Gishu),18-24
+387e6a4e4dc7,2025-08-13,Organic,Kiambu,35-44
+7979d3446691,2025-12-04,Social media,Mombasa,25-34
+da54962457fb,2025-08-20,SMS campaign,Kakamega,35-44
+af549e37dd60,2026-02-20,Organic,Meru,35-44
+0a7eab46f137,2025-03-15,Social media,Kirinyaga,18-24
+f8ba38acd12e,2025-03-24,Agent referral,Meru,25-34
+dc1d9fefe2bf,2025-07-03,Social media,Mombasa,45+
+be264adb5adb,2025-06-21,Organic,Kisumu,18-24
+716cc2f46d13,2026-03-17,Social media,Nairobi,35-44
+7ec045e6037e,2026-04-14,Agent referral,Mombasa,45+
+319fc77d5da3,2025-09-12,Employer/SACCO,Meru,25-34
+fa94fdfff46d,2025-09-30,SMS campaign,Kirinyaga,25-34
+d959fee0ec6e,2025-06-08,SMS campaign,Kiambu,25-34
+f9122b14b7ac,2025-10-15,Organic,Meru,35-44
+a8ac386d1683,2026-01-17,Social media,Machakos,25-34
+cc5bf03aad19,2026-01-26,Employer/SACCO,Nakuru,25-34
+eee3c0a5b18c,2026-06-08,Organic,Nakuru,18-24
+bb532d00d0a5,2025-11-09,Social media,Mombasa,45+
+40c916f61c00,2025-07-03,Social media,Meru,35-44
+eb53936726b1,2025-02-07,Social media,Kakamega,25-34
+226fac0e581a,2026-01-07,SMS campaign,Eldoret (Uasin Gishu),45+
+f4731da23011,2026-03-11,SMS campaign,Kirinyaga,25-34
+ff2eeda509a6,2025-10-26,SMS campaign,Meru,45+
+e65c072b817d,2026-05-14,Employer/SACCO,Nakuru,18-24
+f55a77e9ec9e,2025-06-21,Social media,Kirinyaga,18-24
+9d5e65a3ec2b,2025-01-29,Organic,Meru,35-44
+2dbfede8dfed,2025-12-08,SMS campaign,Nakuru,25-34
+f896032c21db,2025-03-07,SMS campaign,kakamega ,25-34
+f5e19fa77e5a,2025-02-15,Agent referral,Mombasa,35-44
+fff282dc4436,2026-01-15,SMS campaign,Kirinyaga,25-34
+26e439d98762,2025-08-23,SMS campaign,kirinyaga ,25-34
+13236b72a932,2025-11-23,Agent referral,Nakuru,25-34
+81e3c8cf1112,2026-02-08,Organic,Kakamega,25-34
+014ca83f010b,2025-07-26,Social media,Kirinyaga,18-24
+639c9fdf8826,2025-11-26,Social media,Meru,18-24
+c95bb7bae7bb,2025-10-19,Organic,Kisumu,25-34
+8b6484a8caf2,2025-11-10,Social media,Nakuru,35-44
+15f7c46aefff,2026-01-15,SMS campaign,Kirinyaga,25-34
+d4e690df7ec1,2025-07-25,SMS campaign,Eldoret (Uasin Gishu),25-34
+798f5ceafd06,2025-09-30,Agent referral,Kisumu,25-34
+b4add32b5143,2025-11-16,Social media,Nakuru,18-24
+206d8daecf33,2025-03-17,Agent referral,Kiambu,25-34
+f87c8e4030f7,2025-04-25,Agent referral,Kisumu,18-24
+10ee4cfa6073,2025-02-18,SMS campaign,Machakos,25-34
+3e94027a0715,2025-04-17,Agent referral,Kirinyaga,18-24
+f1f2428bcee6,2025-08-25,Employer/SACCO,Kakamega,25-34
+4c9de37db01e,2026-05-22,Social media,Kisumu,25-34
+95ab9ef23db6,2026-05-14,Social media,Meru,35-44
+0ece5efca672,2026-02-16,Employer/SACCO,Kirinyaga,35-44
+602f4c564e16,2025-10-29,Social media,Nairobi,45+
+291de7f5d3ca,2025-04-20,SMS campaign,Machakos,25-34
+b825d6f53872,2025-07-13,SMS campaign,Kisumu,25-34
+1ae22984f4dc,2026-02-18,Organic,Mombasa,18-24
+72cf67735dc9,2026-05-06,Agent referral,Eldoret (Uasin Gishu),18-24
+b18b12cf83d7,2026-06-04,Agent referral,Machakos,18-24
+821ff886972e,2025-07-29,Employer/SACCO,Kisumu,18-24
+ba451a9a2023,2025-09-20,Agent referral,Kiambu,25-34
+b554a36dc85e,2025-10-02,Organic,Nairobi,35-44
+cbfc0f27ffac,2025-01-31,SMS campaign,Mombasa,25-34
+4eb7e351327a,2025-03-04,SMS campaign,Machakos,25-34
+29b5548129c1,2025-01-25,Organic,,25-34
+0c0fc0cdb09c,2026-02-03,Employer/SACCO,Nakuru,18-24
+93d92097d974,2025-05-02,Agent referral,Eldoret (Uasin Gishu),25-34
+5f9e0b3f35ee,2026-01-14,SMS campaign,Nairobi,25-34
+a45a0ed823f6,2025-07-22,Organic,Kakamega,25-34
+309ffee84520,2026-03-05,Social media,Eldoret (Uasin Gishu),18-24
+6aeaf82ba3c0,2025-03-04,Organic,Nakuru,45+
+30384bb2fed7,2025-06-25,Social media,Kakamega,25-34
+5b7bdd70be78,2025-04-21,Agent referral,Eldoret (Uasin Gishu),25-34
+1e934dfd759d,2025-08-24,Organic,Kiambu,18-24
+ab9ac5066302,2025-10-31,Employer/SACCO,Nairobi,18-24
+391623d5c0bf,2025-04-01,Agent referral,Mombasa,25-34
+44ea4514c088,2025-12-27,Organic,Nairobi,45+
+a19625e7d5df,2026-06-05,Agent referral,Eldoret (Uasin Gishu),18-24
+b0b9c174883a,2025-01-24,Agent referral,Meru,25-34
+3da48aed3f76,2025-02-16,Social media,Kakamega,45+
+03a57bc45114,2026-05-30,Organic,Eldoret (Uasin Gishu),25-34
+fae37c9d7956,2025-12-17,Agent referral,Nairobi,25-34
+142c11859c49,2026-05-12,Agent referral,Kiambu,25-34
+dceb0bd1c51b,2026-01-16,Organic,Kiambu,25-34
+88f2aa982fd0,2026-01-23,Social media,Eldoret (Uasin Gishu),45+
+6164c3311f15,2025-03-27,Agent referral,Machakos,18-24
+2bf1f248a295,2025-10-04,Agent referral,Eldoret (Uasin Gishu),35-44
+f181cefafd77,2025-07-17,Organic,Machakos,18-24
+370cdc71ca13,2026-03-27,SMS campaign,Kirinyaga,35-44
+41133e5ac085,2025-01-24,Organic,Mombasa,35-44
+6f34e653cb5b,2025-01-10,Agent referral,Nairobi,35-44
+57d4b0204bd4,2025-10-28,Social media,Kakamega,35-44
+7a9a288fb574,2026-06-09,Organic,Kirinyaga,35-44
+5d5f3bf41bcc,2026-06-22,Social media,Nakuru,18-24
+e2eac5ecdfc4,2025-11-17,Agent referral,Kisumu,18-24
+b46572dd74a0,2025-08-21,Social media,Nairobi,25-34
+b9c10b3a1528,2025-05-28,Social media,Kakamega,25-34
+dcbf4350568f,2026-06-19,Agent referral,Nairobi,25-34
+18559229962d,2025-04-09,Employer/SACCO,Kisumu,35-44
+09e34d1f072d,2025-03-10,Social media,Kirinyaga,35-44
+b2c364aec38a,2025-10-02,SMS campaign,Nakuru,45+
+421e904f9733,2025-07-31,Agent referral,Nairobi,25-34
+18ab4ff2bece,2025-09-25,SMS campaign,Nakuru,35-44
+7f7f9399a93a,2026-05-03,SMS campaign,Machakos,35-44
+154219c2d1b9,2025-05-26,Employer/SACCO,Kisumu,45+
+fdb59e2e76a4,2026-04-19,Social media,Meru,35-44
+6bd5c6074abf,2025-04-25,Organic,Nakuru,18-24
+46084b3e1708,2025-06-24,Social media,Nairobi,18-24
+93b945206b76,2025-01-03,SMS campaign,Mombasa,45+
+9ce1cbe89a58,2026-01-02,Employer/SACCO,Meru,35-44
+65251dd3c50d,2026-04-09,SMS campaign,Kirinyaga,35-44
+51e09b35eb9e,2026-04-24,Organic,Kakamega,35-44
+9f6b5c26c464,2025-04-01,Organic,Machakos,35-44
+b980772363d1,2026-02-19,Employer/SACCO,Nairobi,35-44
+eeff91eefd0d,2025-03-18,Agent referral,Nakuru,45+
+20cb2eb452c4,2025-12-06,Agent referral,Machakos,45+
+39ebc57ddcf6,2026-01-15,SMS campaign,Nairobi,25-34
+8b813f79c514,2025-03-24,Employer/SACCO,Kakamega,18-24
+130020d6c5af,2025-03-01,Social media,Mombasa,18-24
+a69ff996a503,2025-02-09,Social media,Machakos,25-34
+2945fcbe764e,2026-01-18,SMS campaign,Meru,35-44
+b49d4421fcd8,2025-11-28,Agent referral,Eldoret (Uasin Gishu),35-44
+69f3f0322673,2025-03-06,Agent referral,Meru,25-34
+94bc3f6495cd,2025-09-28,Agent referral,Meru,25-34
+e7075f49c11f,2026-03-06,Agent referral,Machakos,25-34
+7f6cec02d5f1,2025-05-09,Organic,Machakos,35-44
+863b2a6653c5,2025-11-24,Social media,Nakuru,25-34
+8e7d5f9392dc,2025-06-08,Agent referral,Kisumu,18-24
+632534869286,2025-05-21,SMS campaign,Meru,25-34
+cc542c5e66e4,2025-07-31,Social media,Kisumu,25-34
+3e0a281fef53,2025-07-10,Social media,Kirinyaga,25-34
+819f99b2023f,2025-09-25,Social media,Eldoret (Uasin Gishu),35-44
+202747f3face,2025-04-21,Agent referral,Nakuru,45+
+a856885704e9,2025-07-30,SMS campaign,Nakuru,18-24
+24592cd7983e,2025-12-03,Agent referral,Eldoret (Uasin Gishu),18-24
+d5c5582ab75e,2025-07-29,Agent referral,Nakuru,25-34
+50a5577c5ef4,2025-12-21,Agent referral,Kakamega,18-24
+e3f134fe52ed,2025-03-04,Social media,Mombasa,25-34
+98dbc3bb8890,2025-03-16,Agent referral,Nakuru,18-24
+4f938521c1e5,2026-04-13,Social media,Meru,18-24
+cbd065d9c39f,2025-09-07,Agent referral,,35-44
+3995bbf60015,2025-11-25,Agent referral,Machakos,18-24
+f86437db8ea4,2026-02-04,Organic,Kiambu,35-44
+8132eb23585f,2025-03-20,Social media,Nakuru,25-34
+2ee9bcbf55c5,2026-06-10,Agent referral,Machakos,25-34
+7d4b66363b9b,2025-08-17,SMS campaign,Kisumu,18-24
+2e679f521061,2026-04-26,Agent referral,Machakos,18-24
+8fa7e06d15cc,2025-08-14,Organic,Mombasa,25-34
+635da5b3b430,2025-08-08,Agent referral,,35-44
+6f6cfa2d0532,2025-11-21,Social media,Mombasa,45+
+2200cf3d5a2a,2025-04-14,Employer/SACCO,Meru,18-24
+41c6f228c1bb,2025-11-25,Agent referral,Kiambu,18-24
+8266369ba84c,2026-06-15,Agent referral,Nairobi,18-24
+30f74f9b0089,2025-12-15,SMS campaign,Mombasa,35-44
+b4541fdb677c,2025-02-07,Employer/SACCO,Mombasa,18-24
+0b5ac71f882b,2026-01-12,Social media,Kakamega,18-24
+36e92df98e3a,2025-01-19,SMS campaign,Eldoret (Uasin Gishu),35-44
+7193d39f6462,2025-02-25,Agent referral,Kisumu,35-44
+1478c2aef921,2025-06-03,SMS campaign,Kisumu,25-34
+f54a213a10c8,2025-06-14,Social media,Nairobi,18-24
+22df3ecc02de,2025-01-02,SMS campaign,Kisumu,25-34
+450f00b85316,2025-01-10,Agent referral,Meru,18-24
+81870e133cf9,2026-03-03,SMS campaign,Eldoret (Uasin Gishu),25-34
+2444c3a7661c,2025-09-03,Agent referral,Nakuru,35-44
+ae0848e22004,2025-04-18,SMS campaign,Nairobi,18-24
+ee5d84a25726,2025-08-20,Organic,Nakuru,35-44
+c9050a2f83c0,2026-01-10,Organic,Nakuru,25-34
+4f20bf9c9794,2026-02-01,Employer/SACCO,Mombasa,35-44
+aab7edc0738c,2025-06-05,Social media,Kiambu,18-24
+8af728487f2f,2025-04-01,SMS campaign,Kiambu,25-34
+3f0ff0c212ab,2026-06-03,Agent referral,Kakamega,18-24
+1f1c02f688e0,2025-12-08,Employer/SACCO,Nakuru,35-44
+c152d6a286e1,2026-06-15,SMS campaign,Kisumu,18-24
+3deb2a9fbda8,2025-06-15,Social media,Meru,25-34
+4e44f96e8487,2025-03-02,Social media,Nakuru,35-44
+86f4ef24bd95,2025-07-26,Organic,Kiambu,35-44
+992b99044e74,2025-06-27,Organic,Machakos,25-34
+108e7929fe31,2026-01-24,Organic,Meru,25-34
+f087a5f8cc03,2026-01-22,SMS campaign,Nakuru,25-34
+85154ed412c9,2025-02-08,Social media,Kiambu,25-34
+be3daa62192c,2025-11-14,Employer/SACCO,Mombasa,25-34
+9e25cc784736,2025-07-05,SMS campaign,Machakos,18-24
+2345fabee932,2025-11-29,SMS campaign,Nairobi,25-34
+11d281476325,2025-07-31,SMS campaign,Kiambu,18-24
+2b173bc96064,2025-10-18,SMS campaign,Kisumu,25-34
+4c6b6f3703e3,2026-01-22,Organic,,25-34
+fdcf4fcaf26f,2025-06-08,SMS campaign,Nairobi,18-24
+8e039e6bef7f,2025-04-18,Organic,Kiambu,35-44
+959b69781237,2026-01-17,Organic,Kirinyaga,35-44
+9a2267a0d88c,2026-05-27,Social media,Kiambu,25-34
+c970c4f270e8,2025-08-28,Agent referral,Nakuru,45+
+b88aff094b80,2026-06-23,SMS campaign,Nairobi,18-24
+39357e3f0471,2025-04-10,SMS campaign,Eldoret (Uasin Gishu),18-24
+b7ec6e0b2c62,2026-03-19,SMS campaign,Kiambu,18-24
+489f69a5a406,2026-06-18,Organic,Kiambu,25-34
+958033a795c9,2025-06-11,Agent referral,Kisumu,18-24
+7f3842627060,2025-03-21,Social media,Machakos,35-44
+f91660ddfdb5,2025-12-25,Organic,eldoret (uasin gishu) ,25-34
+dabc55ce8a64,2026-04-15,Employer/SACCO,Kisumu,25-34
+f5500265c54f,2025-02-14,Social media,Mombasa,25-34
+333533b4053d,2025-12-12,Agent referral,Nakuru,25-34
+1100154d1580,2026-04-16,Social media,Nairobi,35-44
+feddad66c042,2025-01-18,Social media,Machakos,25-34
+3c872e714c9b,2025-10-06,SMS campaign,Nairobi,35-44
+182e5315e9a1,2025-02-11,Social media,Nairobi,25-34
+bfaee073b216,2025-04-06,Social media,Mombasa,25-34
+98662ac019d1,2025-09-20,SMS campaign,Nakuru,25-34
+fece0fbe522c,2025-06-26,SMS campaign,Nairobi,35-44
+85aae24b09d0,2025-02-15,SMS campaign,Kiambu,25-34
+b026b36d5433,2026-03-09,Social media,,25-34
+a6952f7e72aa,2025-04-20,Social media,Meru,18-24
+3fe26ba90175,2026-04-15,Social media,Eldoret (Uasin Gishu),25-34
+f6b8633bd43f,2025-04-06,Employer/SACCO,nairobi ,18-24
+c55945d989b6,2025-10-08,Social media,Kirinyaga,45+
+3f6d0a7139b4,2026-01-28,SMS campaign,Mombasa,18-24
+0d425bfabb60,2025-09-17,SMS campaign,Kakamega,25-34
+f962babf570e,2025-08-14,Organic,Eldoret (Uasin Gishu),18-24
+2b432318132f,2026-02-10,Social media,Meru,18-24
+9d0262bb1767,2025-01-07,Social media,Nakuru,25-34
+fd08ab0cb22f,2026-03-23,Organic,Mombasa,35-44
+93ee5ecdf425,2026-01-08,Agent referral,Kisumu,18-24
+1eb546f2becf,2026-02-18,SMS campaign,Kirinyaga,18-24
+3f026a7fafdb,2025-08-16,Social media,Machakos,18-24
+e80b8e0992dc,2025-07-27,Employer/SACCO,Kirinyaga,25-34
+3c9bd8d17fec,2025-11-05,Organic,Kakamega,45+
+1cd0b9eaee92,2025-12-13,Agent referral,Nakuru,25-34
+3e2c2a0053b2,2026-05-15,Organic,Kisumu,35-44
+62daa69aeabc,2026-04-08,Organic,Kirinyaga,25-34
+d33fb0478d09,2025-01-30,SMS campaign,Mombasa,25-34
+acbce426228e,2025-03-23,Agent referral,Kiambu,35-44
+57278a292002,2026-05-27,Agent referral,Mombasa,18-24
+4960996a21f5,2025-07-29,SMS campaign,Kiambu,35-44
+7c489c965259,2025-11-10,Social media,Nakuru,25-34
+8226d5c3c6f4,2025-01-31,Organic,Nakuru,25-34
+481700f22d59,2025-02-26,Social media,Kiambu,45+
+8d68664fe5f6,2025-08-09,SMS campaign,Machakos,25-34
+fdd6bca180b0,2026-01-23,Agent referral,Kakamega,45+
+bd45a7d96bb6,2026-02-22,SMS campaign,Kisumu,45+
+e0a8b312f4f5,2026-04-29,Agent referral,Meru,18-24
+9918317fe227,2025-04-17,Social media,Meru,25-34
+22e6b0d2761c,2025-04-19,Agent referral,Kakamega,35-44
+c0f4cec3480e,2025-10-20,SMS campaign,Kakamega,18-24
+117f0977b7ec,2025-10-23,Social media,Machakos,35-44
+d0c39a7de86a,2025-01-20,Organic,Kisumu,18-24
+b3845785c9b3,2025-08-30,Agent referral,Kiambu,18-24
+77ebe41fcdbf,2026-04-30,SMS campaign,Machakos,25-34
+00778e706f9f,2025-03-30,SMS campaign,Kisumu,35-44
+99d6f4740d5a,2026-03-19,Agent referral,Meru,35-44
+d6910f7bb764,2025-08-30,Agent referral,Machakos,25-34
+10c119862698,2025-10-11,Social media,Kirinyaga,18-24
+1c10626d9a98,2025-12-13,SMS campaign,Meru,25-34
+851cf60d5439,2026-01-17,Employer/SACCO,Nairobi,18-24
+b8cd8cc4eaf0,2025-12-11,Agent referral,Kiambu,18-24
+1c12d3ba4ea7,2025-02-26,Organic,machakos ,25-34
+bb828b1c3b5f,2025-06-09,SMS campaign,Nairobi,25-34
+94eb2977e91d,2026-04-02,SMS campaign,Kirinyaga,18-24
+2cb2bd46b28d,2025-01-22,SMS campaign,Eldoret (Uasin Gishu),18-24
+dee67d2fe141,2026-01-22,Employer/SACCO,Kisumu,25-34
+685433924a66,2025-10-09,SMS campaign,Meru,18-24
+49ac86c44ebe,2025-03-06,Organic,Kiambu,45+
+7475acc0957b,2025-03-08,Social media,Kisumu,25-34
+f835bd40b8ec,2026-06-14,Organic,Kirinyaga,18-24
+ea993a84354c,2025-01-17,Employer/SACCO,Mombasa,35-44
+b371f99fea19,2025-01-13,Employer/SACCO,Nairobi,25-34
+03b1199cee91,2025-01-10,Social media,Machakos,35-44
+6c700ecfde17,2025-12-06,Organic,Kakamega,25-34
+3ba1e01d36b2,2026-05-16,Agent referral,Kisumu,25-34
+93270dfff29b,2025-04-03,SMS campaign,Kisumu,25-34
+6bdfd4ec9bf5,2026-03-06,Social media,Kiambu,25-34
+09079397dafa,2026-01-24,SMS campaign,Eldoret (Uasin Gishu),25-34
+4a8c43eaf203,2025-05-05,Social media,Mombasa,18-24
+746ff31fe8f9,2025-02-08,Agent referral,kiambu ,25-34
+30d44b015dc5,2025-09-21,Agent referral,Kisumu,18-24
+515d01a1ee1f,2025-02-13,Agent referral,Mombasa,35-44
+a9fdc3ec7559,2025-03-03,Social media,Kirinyaga,25-34
+6ae27effabd4,2025-09-09,Organic,machakos ,45+
+acd7062233ce,2026-03-17,Organic,Eldoret (Uasin Gishu),18-24
+d3fa600ca5b2,2026-06-21,Organic,Kiambu,25-34
+322b5ecfbd22,2025-12-06,Organic,Kisumu,25-34
+b3f7dc8154d3,2025-05-30,Social media,Kirinyaga,25-34
+d28090ec1eb2,2025-06-27,SMS campaign,Machakos,35-44
+326023249161,2025-11-27,SMS campaign,Eldoret (Uasin Gishu),25-34
+7f0aa2b14cc3,2025-04-04,Agent referral,Kisumu,25-34
+5d1cb0f32d0f,2025-10-08,SMS campaign,Kakamega,35-44
+3339762814bc,2026-02-20,Organic,Nairobi,18-24
+8960ee2035fe,2026-03-31,SMS campaign,Kakamega,25-34
+84dca0d4beac,2025-02-01,Organic,Machakos,35-44
+e40e99ca6268,2025-06-05,Agent referral,Mombasa,18-24
+417a397f7c65,2025-05-18,Organic,Kisumu,25-34
+c7eb5eefccb2,2025-10-27,Agent referral,Nakuru,35-44
+d8738200c92f,2025-04-11,Organic,Kakamega,18-24
+84104bcc32d9,2026-05-29,Agent referral,Eldoret (Uasin Gishu),25-34
+4ad002c48b55,2026-05-11,Social media,Kisumu,25-34
+814443556cf2,2025-06-29,Social media,Kakamega,35-44
+b3d63a7d605d,2025-08-08,Social media,Mombasa,25-34
+8270db4762a7,2025-08-26,Social media,Meru,25-34
+43146ad1c96d,2025-01-24,Agent referral,Meru,25-34
+624ba805bc15,2026-04-25,SMS campaign,Nakuru,18-24
+b8582f548ace,2026-02-25,Employer/SACCO,Nairobi,18-24
+862de4cac399,2025-06-29,Social media,Meru,18-24
+8b99608d4dc2,2025-10-23,SMS campaign,Kakamega,18-24
+2f749c46c796,2025-07-25,Organic,Nakuru,18-24
+c7c749f24aae,2025-05-04,Social media,Mombasa,25-34
+64e1a66a4697,2025-06-14,Organic,Kisumu,25-34
+c35d2a5bb170,2025-02-27,Social media,Mombasa,18-24
+fd628078c78d,2026-03-14,Social media,Kiambu,25-34
+f3f252d62fcb,2025-12-20,Agent referral,Eldoret (Uasin Gishu),18-24
+f64fcfa66258,2026-05-18,Agent referral,Nakuru,25-34
+d482165535c8,2025-01-04,SMS campaign,Kiambu,45+
+f5cb7b2875a0,2025-12-07,Organic,Kiambu,25-34
+77cf84bcd946,2025-10-30,Agent referral,Nairobi,18-24
+e309945d46a3,2025-12-03,Employer/SACCO,Kirinyaga,25-34
+38cdb9b88a73,2026-06-19,Social media,Meru,25-34
+b72486cc580f,2025-07-30,Social media,Machakos,18-24
+d8f0f23cf909,2025-03-18,Organic,Meru,45+
+bab0f7c17c60,2025-01-07,Organic,Kakamega,25-34
+87239aaab867,2025-09-23,SMS campaign,Nairobi,18-24
+1742a3ad3796,2025-04-04,Social media,Kisumu,25-34
+843147b2ee29,2025-03-18,Agent referral,Kirinyaga,25-34
+309ff5ec8a38,2025-03-21,Social media,Eldoret (Uasin Gishu),25-34
+b13dd8639a7d,2025-05-30,Organic,Machakos,45+
+f90ba7ceb740,2025-03-04,Social media,Machakos,45+
+a3f717d3ad60,2025-09-20,SMS campaign,Machakos,18-24
+e5c32b602af0,2025-12-20,Agent referral,Mombasa,18-24
+0609910503d6,2025-06-06,Social media,Kiambu,25-34
+e0078118128d,2025-03-15,Social media,Machakos,25-34
+8d932a58246d,2025-11-06,SMS campaign,Machakos,25-34
+5d335b8fc272,2025-02-16,SMS campaign,Eldoret (Uasin Gishu),18-24
+2baed5985835,2026-02-03,Employer/SACCO,Nairobi,45+
+aa065e5c9f74,2025-07-26,Organic,,25-34
+8f23724d1ddf,2025-08-10,SMS campaign,Machakos,35-44
+26b8432e4fd2,2025-05-15,Agent referral,Meru,35-44
+516bab272cd8,2025-06-02,Employer/SACCO,Meru,18-24
+752d9f73c033,2025-03-20,Organic,Kirinyaga,18-24
+1eb11170ab55,2025-10-29,Organic,Eldoret (Uasin Gishu),18-24
+6b4f0ab80e4b,2025-03-20,Social media,Mombasa,45+
+c24c4520ca77,2026-01-03,Agent referral,Eldoret (Uasin Gishu),25-34
+0d329e34aec0,2025-05-19,Organic,Mombasa,35-44
+ad6824aafd1e,2025-11-02,Social media,Machakos,25-34
+5301912f8c55,2025-10-17,Social media,Machakos,25-34
+d8bbd6813f19,2025-12-09,Social media,Nairobi,45+
+ac312491ef40,2026-02-14,SMS campaign,Kakamega,25-34
+8e98b5c35f7d,2025-10-30,Social media,Machakos,35-44
+113b52536ab4,2026-04-06,SMS campaign,Nakuru,25-34
+2ad22ed8bfe8,2025-05-20,SMS campaign,Kirinyaga,18-24
+0f5e2f29d7b1,2026-02-10,SMS campaign,Nairobi,18-24
+2993a9ebb765,2025-07-05,Agent referral,Kakamega,18-24
+ce82611ca34b,2025-12-06,Employer/SACCO,Mombasa,35-44
+97de6390f294,2025-09-23,Social media,Kakamega,25-34
+a5a54009cd11,2026-05-06,Social media,Kiambu,25-34
+540841a69359,2025-05-27,Social media,Kakamega,18-24
+62a32d830793,2025-10-08,Social media,Nakuru,25-34
+1035ef460435,2025-03-30,SMS campaign,Meru,35-44
+22a42a774c4a,2025-12-09,Agent referral,Kirinyaga,25-34
+9decf67e6bbf,2025-01-20,Organic,Nakuru,45+
+e0377fd980a3,2025-08-11,Agent referral,Nakuru,18-24
+023522e83a2a,2025-01-06,Employer/SACCO,Kakamega,18-24
+a3c56bc06d5d,2025-06-26,SMS campaign,Kirinyaga,25-34
+ffa68c776499,2025-09-19,Agent referral,Kirinyaga,18-24
+72fe2b8c6e2c,2025-06-29,SMS campaign,Kiambu,25-34
+9324ebb930f2,2025-07-28,Social media,Eldoret (Uasin Gishu),35-44
+94ce053e3b79,2025-03-22,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+4db250bca6a7,2026-01-21,Organic,Nakuru,45+
+92580234a929,2026-03-07,SMS campaign,Mombasa,18-24
+8499d0811137,2025-09-03,Social media,Kakamega,25-34
+692a22fe1087,2025-01-30,Employer/SACCO,Kirinyaga,25-34
+f6a76d080d85,2025-02-03,SMS campaign,Kakamega,25-34
+6fbe1b8eb7b2,2025-12-31,SMS campaign,Kirinyaga,18-24
+3deb32ca0fb8,2026-05-17,Social media,Eldoret (Uasin Gishu),45+
+25b210fa1241,2026-04-12,Social media,Eldoret (Uasin Gishu),45+
+a4dd1e90710f,2025-08-07,Organic,,25-34
+77f6fccf82ad,2025-09-26,SMS campaign,Mombasa,25-34
+ce4ee30bab37,2025-03-30,Organic,Eldoret (Uasin Gishu),25-34
+49890514144d,2025-02-07,SMS campaign,Mombasa,25-34
+a55d14bf5b22,2026-02-18,SMS campaign,Meru,25-34
+23290ca6a805,2025-08-20,Social media,Eldoret (Uasin Gishu),25-34
+73e3d4a69786,2025-09-26,Organic,Kakamega,35-44
+6f5d18e99265,2025-07-05,Social media,Kisumu,25-34
+384e571a8c07,2025-06-19,Organic,Mombasa,18-24
+d0d98b889058,2026-06-17,Social media,Kiambu,45+
+721fc5b7a90e,2026-03-17,SMS campaign,Mombasa,18-24
+4b145668e0a1,2026-01-09,Organic,Nakuru,18-24
+f03f16d00c15,2025-07-30,Organic,Nakuru,45+
+7643384beb5a,2026-01-25,Social media,Kisumu,18-24
+37a97fe3c101,2025-07-03,Organic,Mombasa,18-24
+d3a81f38575e,2025-10-06,Agent referral,Kiambu,25-34
+d0701d568304,2025-03-20,Agent referral,Machakos,35-44
+57612eeddb45,2026-01-19,Organic,Nakuru,18-24
+69266f9e965b,2025-02-02,Organic,Kisumu,25-34
+c2643a0e50a8,2026-01-26,Agent referral,Mombasa,18-24
+93ffe68362d3,2025-11-22,Employer/SACCO,Kiambu,25-34
+3f3877d8739f,2025-02-05,Social media,,25-34
+197a4960ef15,2025-10-01,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+ffe0b5191999,2025-05-01,Organic,Kirinyaga,45+
+99056b4093c5,2025-09-15,Employer/SACCO,Kiambu,25-34
+e141bea68a78,2025-01-08,Organic,kakamega ,35-44
+4b85486dca87,2026-01-25,Employer/SACCO,Kakamega,45+
+921f4847e631,2025-10-03,SMS campaign,Mombasa,45+
+c01fb6d7fa83,2025-07-15,Agent referral,Kirinyaga,35-44
+88a6e995b8bb,2026-04-18,Social media,Meru,25-34
+503e80c80e02,2025-12-15,Organic,Kiambu,35-44
+95991dee472d,2025-11-26,Agent referral,Meru,25-34
+34f770f86f05,2025-03-21,Employer/SACCO,Kakamega,18-24
+d1371d8128f9,2025-09-28,Agent referral,Mombasa,25-34
+7b5435ba5f7c,2026-01-14,Organic,Kiambu,25-34
+43fc397cfdec,2026-05-16,Social media,Eldoret (Uasin Gishu),25-34
+12154e73329c,2025-11-23,Organic,Kisumu,35-44
+fcb9fe7c4acd,2025-04-03,Employer/SACCO,Kiambu,25-34
+4d6546381b0e,2026-01-02,Social media,Mombasa,18-24
+15a0b7ba4f6e,2025-02-10,SMS campaign,,18-24
+033938b15205,2025-06-18,Agent referral,Kirinyaga,35-44
+6f4a6c60319e,2026-05-11,Organic,Nakuru,25-34
+b6f2110d67a2,2026-03-09,Organic,Kiambu,25-34
+07141c48726b,2026-05-03,Social media,Kakamega,35-44
+13caa6d5fce9,2025-07-10,Agent referral,Kakamega,35-44
+2640c4b75dac,2026-01-04,Social media,Machakos,25-34
+28b94d7cb982,2026-01-14,Agent referral,Nakuru,25-34
+41c3c4344537,2025-05-13,Organic,Kakamega,18-24
+427716a8ab97,2026-05-25,Social media,Kakamega,45+
+35dc059040fc,2026-06-08,Employer/SACCO,Meru,25-34
+20a7570303e3,2025-03-01,Employer/SACCO,Meru,35-44
+c7769019921a,2026-02-18,Employer/SACCO,Meru,18-24
+b2d00698ae1d,2025-08-30,SMS campaign,Machakos,25-34
+fd9d5bd5fc00,2025-12-30,Social media,Machakos,25-34
+db3e1ef41c43,2025-10-27,Organic,Kiambu,25-34
+3605b5b55f28,2025-05-01,Organic,Kiambu,25-34
+7e4b17ce2328,2025-02-21,Employer/SACCO,Nakuru,35-44
+90a841e2ac0d,2025-10-05,Social media,Meru,25-34
+8baea7e524ba,2026-03-29,Agent referral,Kiambu,35-44
+a7f81f691511,2026-03-21,Employer/SACCO,Kiambu,18-24
+c4611a9aa58f,2025-05-29,Organic,machakos ,25-34
+4eb489f86d3d,2026-04-10,Agent referral,Nairobi,18-24
+7df3345c2d53,2025-07-12,Organic,Kakamega,18-24
+763f921a111b,2025-10-31,Agent referral,Eldoret (Uasin Gishu),35-44
+3222b648bedf,2025-06-25,SMS campaign,Kakamega,18-24
+a76c42e3c1c3,2025-10-10,Social media,Mombasa,45+
+8eb94cbe6bad,2025-10-13,Social media,Kisumu,25-34
+d2ccb9fa2c46,2026-01-12,Agent referral,Kakamega,25-34
+56079989f991,2025-09-12,Social media,Kiambu,18-24
+1cefc931fc03,2025-10-13,Social media,Kiambu,25-34
+5a0d19c5bc03,2025-12-18,Agent referral,Kirinyaga,45+
+c42eff439596,2025-08-14,Social media,Eldoret (Uasin Gishu),25-34
+0f7e43d3d896,2025-10-11,SMS campaign,Eldoret (Uasin Gishu),25-34
+16efa8bde8ee,2025-02-16,Organic,Mombasa,35-44
+09a090a21aab,2026-04-15,SMS campaign,Eldoret (Uasin Gishu),35-44
+76f4ae6853bb,2025-03-10,Agent referral,Eldoret (Uasin Gishu),18-24
+d292c951f80f,2026-04-17,Agent referral,nakuru ,25-34
+c0ef9d47e5fc,2026-02-15,Organic,Nakuru,25-34
+abf19367d903,2026-05-27,Organic,,35-44
+741feb574324,2025-01-14,Employer/SACCO,Kiambu,25-34
+04a05ec547b0,2025-04-28,Employer/SACCO,Kirinyaga,25-34
+f7ec18bf7335,2025-01-29,SMS campaign,Kiambu,45+
+8229273dcbdb,2025-08-14,Organic,Kisumu,25-34
+41194a4ceebb,2026-05-04,Social media,Kirinyaga,25-34
+62f08114c8f5,2026-02-18,Organic,Eldoret (Uasin Gishu),45+
+fd5e79986c6e,2026-01-16,Employer/SACCO,Kisumu,18-24
+4b793c2130c5,2026-04-04,Organic,Mombasa,25-34
+23cefa70ffd4,2025-01-03,Social media,Eldoret (Uasin Gishu),35-44
+6457f60f415a,2026-03-02,Social media,Kakamega,35-44
+6690d114e670,2025-06-18,Social media,Kirinyaga,45+
+ac8ee2674357,2026-01-09,Social media,Kakamega,25-34
+933785deb37a,2026-02-17,Organic,Meru,25-34
+6e618aba7d37,2026-01-06,Organic,Machakos,25-34
+476f6db93204,2025-08-14,Agent referral,Meru,18-24
+8442d78d4bcd,2025-11-27,Organic,Kirinyaga,45+
+5ca3c1938445,2025-09-11,Social media,Machakos,18-24
+dda15655bcc9,2025-12-06,SMS campaign,Mombasa,25-34
+dc0338b3738f,2025-09-05,Social media,Nakuru,25-34
+bb486f3b5e3f,2025-08-01,SMS campaign,,18-24
+27044520c408,2025-04-20,Organic,Nairobi,18-24
+542988a53738,2025-07-29,Organic,Machakos,25-34
+68f45a0bb68b,2026-01-25,Organic,Kakamega,18-24
+6bf7024adddc,2026-04-15,Social media,Mombasa,45+
+31f74456efb5,2025-02-25,SMS campaign,Kakamega,45+
+3ffd3ac09d45,2025-04-09,Agent referral,Nairobi,18-24
+19982337fb1a,2025-10-01,Social media,Mombasa,35-44
+9fae1ce22a15,2026-01-15,SMS campaign,Machakos,25-34
+2481fadf0898,2025-04-02,SMS campaign,Kiambu,18-24
+96ac5b474ef5,2025-06-25,Employer/SACCO,Kakamega,25-34
+9cc447a266e5,2025-01-26,Social media,Kirinyaga,35-44
+391ae76321c3,2025-01-29,Organic,Eldoret (Uasin Gishu),25-34
+00fea83806fb,2025-03-19,Social media,Mombasa,18-24
+545774b6381f,2026-01-29,SMS campaign,Kiambu,35-44
+34e9cd6583b1,2026-04-15,Organic,Kakamega,35-44
+5cf818295d22,2025-09-27,Organic,Eldoret (Uasin Gishu),35-44
+93225fbf6fb2,2025-04-06,Organic,Kakamega,25-34
+784a642d8f9e,2026-05-13,Organic,Nakuru,35-44
+239da597cb99,2025-05-31,Social media,Kakamega,25-34
+c31642e4e365,2025-03-25,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+9eb57fe1fe45,2025-03-16,Employer/SACCO,Mombasa,35-44
+555c6304aac7,2025-07-10,Social media,Nakuru,25-34
+8fc3e1a63586,2026-02-02,Agent referral,Kirinyaga,35-44
+abba6ab666af,2025-08-03,Social media,Nairobi,25-34
+512f8874b589,2025-08-29,Organic,Meru,25-34
+caa8d5cd97ba,2025-07-03,Employer/SACCO,Kisumu,18-24
+a54991fea88c,2026-05-25,Organic,Kiambu,25-34
+427bf702d8d7,2026-01-05,Social media,Kakamega,35-44
+1356919a37bb,2025-12-25,Agent referral,Kirinyaga,35-44
+600c7867843a,2025-08-25,SMS campaign,Kiambu,25-34
+29e0a28a0897,2025-10-14,Social media,Eldoret (Uasin Gishu),18-24
+6b9b9c44dd3f,2026-04-23,Agent referral,Machakos,25-34
+a9280aa4db2e,2025-12-21,Agent referral,Nairobi,35-44
+d77748775835,2026-03-16,Agent referral,Nakuru,25-34
+85061dcf472c,2025-01-22,Agent referral,Kiambu,35-44
+be2cf1e49257,2026-04-10,Organic,Nairobi,25-34
+447a598a6eaa,2026-05-29,Social media,Meru,18-24
+c6e66d22057a,2025-12-27,Social media,Kiambu,25-34
+e75d07068072,2026-06-01,SMS campaign,Nairobi,25-34
+21edf6ccecae,2025-11-03,Employer/SACCO,Nairobi,25-34
+a3aa573f6185,2025-05-30,Organic,Mombasa,18-24
+42188fe81176,2025-11-24,SMS campaign,Kiambu,35-44
+3bcf2796cda6,2025-12-06,Organic,Eldoret (Uasin Gishu),25-34
+34137b7971a6,2025-03-20,Organic,Kirinyaga,35-44
+57ddbc7ffe11,2025-04-20,SMS campaign,Eldoret (Uasin Gishu),25-34
+8fe74e96e8ff,2025-06-07,Social media,Kirinyaga,25-34
+decd21ce0121,2025-10-23,SMS campaign,Nakuru,25-34
+ff7e48781509,2025-03-21,Social media,Nairobi,25-34
+0568b1eaedb8,2026-02-21,Social media,Nairobi,25-34
+bcadabf58401,2025-03-01,Social media,Kiambu,25-34
+b66c863a560c,2026-05-23,Social media,Machakos,18-24
+d8a043d4b41c,2025-12-31,Social media,Kisumu,45+
+7485f93c1a35,2025-07-03,SMS campaign,Kisumu,25-34
+7caf6a25d384,2025-07-21,Social media,kirinyaga ,18-24
+c05f84cc0e05,2026-01-10,Agent referral,kiambu ,35-44
+7e5834adb824,2025-02-17,Social media,Eldoret (Uasin Gishu),18-24
+8775521d653b,2026-01-22,Social media,Eldoret (Uasin Gishu),45+
+b000c637e511,2025-10-26,Organic,Nairobi,25-34
+63d8d3069c85,2025-04-30,Social media,Kirinyaga,18-24
+9a92d52572b9,2026-04-30,Agent referral,Machakos,18-24
+327278c152c6,2025-12-06,Agent referral,Eldoret (Uasin Gishu),18-24
+242e5e7abc93,2025-03-30,Social media,Meru,18-24
+e4d79783891c,2025-12-20,Agent referral,,18-24
+38833d4f602f,2025-08-11,Social media,Meru,25-34
+0d4c82b166db,2026-02-17,SMS campaign,Eldoret (Uasin Gishu),25-34
+3888e755bd9c,2025-09-23,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+b6b6f63237e9,2026-06-24,SMS campaign,Eldoret (Uasin Gishu),18-24
+1cf4576f8856,2026-05-16,Agent referral,Kisumu,18-24
+21c31ddff57a,2025-01-22,Social media,Kirinyaga,18-24
+7de500309d99,2025-08-10,Organic,Mombasa,18-24
+025a1c957d26,2025-04-20,Social media,Kirinyaga,25-34
+5ba9fe381a03,2025-09-01,Employer/SACCO,Mombasa,18-24
+5e3d42c15eb7,2025-03-20,SMS campaign,Kirinyaga,25-34
+f7b2be4bf12a,2025-10-17,Agent referral,Kakamega,45+
+07e45a968cb5,2025-03-25,Agent referral,Kirinyaga,18-24
+b0bd3c9d25f4,2025-12-03,Employer/SACCO,Machakos,18-24
+469227bc090e,2025-09-03,Employer/SACCO,Kirinyaga,25-34
+30b819536a89,2026-06-21,Organic,Kakamega,25-34
+20ec70b4f879,2026-04-20,Social media,Kisumu,18-24
+178cbe2ffafc,2025-11-21,Organic,Meru,35-44
+6191a0106ec7,2025-08-31,Agent referral,Machakos,35-44
+57ec54494738,2026-01-22,Social media,Meru,45+
+e7008bc721f3,2025-12-27,SMS campaign,Mombasa,45+
+6839f0abaeae,2025-03-17,Employer/SACCO,Meru,25-34
+60c5c4549a1b,2025-07-23,Social media,Kakamega,25-34
+f3854c0afcd7,2026-06-20,Social media,Kisumu,25-34
+13064b51de68,2025-06-22,Agent referral,Kiambu,35-44
+96bb070bb947,2025-01-08,Social media,Eldoret (Uasin Gishu),25-34
+aae29d34d041,2026-03-27,Agent referral,Nairobi,25-34
+2b5e0b51e345,2026-05-19,Organic,Eldoret (Uasin Gishu),18-24
+c3c79d910029,2025-12-20,Agent referral,Kiambu,25-34
+d6f01a9ad5d5,2025-12-09,SMS campaign,Kisumu,25-34
+20ec2fc2108c,2025-07-09,Social media,Nakuru,35-44
+765923a7ad24,2025-07-14,Social media,,18-24
+325b2dfec339,2026-05-09,Social media,Kakamega,35-44
+0503c14b9961,2026-04-09,Social media,Nairobi,18-24
+45b4a4032fb5,2025-09-27,SMS campaign,Kakamega,25-34
+38b29c754b34,2025-06-19,SMS campaign,Meru,25-34
+4fbc1fc5a761,2025-04-12,Employer/SACCO,Meru,25-34
+e04c766d98a8,2025-01-06,Social media,Nairobi,25-34
+81cd5ec655dc,2025-09-18,SMS campaign,Eldoret (Uasin Gishu),18-24
+611406f95a79,2025-10-27,Employer/SACCO,Nakuru,18-24
+34d26bf0ee6f,2025-12-31,Social media,Kakamega,35-44
+4adbfdfad9c6,2026-03-11,Organic,Machakos,18-24
+731cdc0f78cf,2025-07-18,Employer/SACCO,Kiambu,35-44
+9b17db373945,2025-04-01,Organic,Nairobi,35-44
+d3871ce11203,2026-04-01,SMS campaign,Meru,18-24
+3b21134e09ca,2026-02-16,Organic,Kirinyaga,35-44
+cef9c8d35a87,2025-10-15,Social media,Mombasa,35-44
+3b592df86379,2025-01-22,SMS campaign,Meru,35-44
+61360be7234c,2025-09-10,Employer/SACCO,Kakamega,35-44
+01e4b56446ec,2025-12-01,Social media,Kirinyaga,25-34
+2b2b604b5b0e,2026-04-09,Organic,Kiambu,45+
+881ed159968e,2025-10-02,SMS campaign,Kiambu,18-24
+c0ead9542700,2025-09-07,Agent referral,Nakuru,18-24
+d7350e5518e2,2025-07-25,SMS campaign,Machakos,35-44
+7c04a28995dc,2025-08-12,Organic,Kakamega,18-24
+c313e4873e0a,2025-01-09,SMS campaign,Kakamega,25-34
+06d4ac8a6ae8,2025-02-26,Organic,Kiambu,25-34
+729154c5b20a,2026-02-13,Social media,Nakuru,25-34
+e540870250da,2025-07-15,Employer/SACCO,Kakamega,35-44
+885076fc9b70,2026-04-05,SMS campaign,Kakamega,18-24
+39f40c137533,2025-08-03,Organic,nairobi ,18-24
+4b3071269e6a,2026-06-23,Social media,Nakuru,25-34
+5851c2e7c2f9,2025-04-08,Social media,Eldoret (Uasin Gishu),35-44
+64afc0deaea9,2025-04-12,Employer/SACCO,Eldoret (Uasin Gishu),35-44
+829e689baa97,2025-11-14,Agent referral,Machakos,18-24
+6c1257296b4f,2026-03-10,Social media,Eldoret (Uasin Gishu),35-44
+48cd53e1fcff,2025-03-19,Organic,Nairobi,25-34
+acb8fe590a5c,2025-09-29,Organic,Mombasa,35-44
+7221d09569d1,2025-05-01,Organic,Machakos,18-24
+69ae1418e545,2026-02-03,Organic,,25-34
+5dfd02ac0d40,2025-10-30,Employer/SACCO,Kiambu,25-34
+4794ff9255ac,2025-12-20,Social media,Kirinyaga,25-34
+519093c2eaa0,2025-05-26,SMS campaign,Kisumu,18-24
+a50010e3aa55,2025-06-05,Organic,Nakuru,25-34
+734bc454d7e0,2025-12-12,Organic,Kiambu,25-34
+1fba3333ef82,2025-07-10,Agent referral,Eldoret (Uasin Gishu),25-34
+93f8a9197e9e,2026-01-08,Social media,Mombasa,25-34
+5b6e8f2e7ba7,2025-03-25,SMS campaign,Nakuru,18-24
+21482af433e7,2025-06-12,Organic,Meru,35-44
+7da6c5a67453,2025-02-24,SMS campaign,Eldoret (Uasin Gishu),25-34
+547c5addace3,2025-02-17,Organic,Meru,25-34
+fafee1dd3cb1,2025-05-22,Organic,Eldoret (Uasin Gishu),45+
+afee3ca563ec,2025-09-22,Social media,Kirinyaga,25-34
+4f379b41c9aa,2025-03-19,SMS campaign,Kakamega,18-24
+f217e90596fd,2025-02-20,SMS campaign,Eldoret (Uasin Gishu),25-34
+3015e915873d,2026-04-19,Agent referral,Mombasa,45+
+e410f9788c18,2025-10-06,Social media,Kirinyaga,18-24
+c5a6dd79a57e,2026-01-22,SMS campaign,,25-34
+8216dbb3c379,2026-01-28,Organic,Nakuru,18-24
+9629c6686209,2025-02-24,Social media,Kirinyaga,35-44
+9bd2ab85c906,2025-12-01,Agent referral,Meru,25-34
+29e00adcce22,2026-04-10,Social media,Kirinyaga,45+
+d79d2453f3c6,2025-08-31,Organic,Nakuru,25-34
+23d58ed19657,2026-04-11,SMS campaign,Mombasa,18-24
+1aeb0c963711,2026-05-26,Social media,Kirinyaga,25-34
+e85c532f954c,2025-10-23,Employer/SACCO,Machakos,45+
+07b8d5527e5b,2025-02-24,Agent referral,kisumu ,18-24
+17282bfae817,2025-11-30,Social media,Kirinyaga,18-24
+2b5a008435cb,2026-04-21,Social media,Kiambu,35-44
+ebf3d78b1484,2025-11-09,Organic,Kakamega,25-34
+312698b25f1d,2026-03-09,Organic,Meru,18-24
+eb8c10763161,2025-10-17,Agent referral,Kisumu,18-24
+002cfb3f74d4,2025-08-15,Organic,Mombasa,25-34
+309d8b7591fa,2026-05-26,Organic,Kiambu,25-34
+cfe8c7b6c5b5,2025-03-24,Organic,Kisumu,25-34
+e2a218f7b3e6,2025-08-30,Employer/SACCO,Nakuru,25-34
+ce9c8a03ab3b,2025-03-26,Organic,Mombasa,35-44
+a1e87f57cce9,2025-12-20,Agent referral,Machakos,18-24
+001eb2285c89,2026-05-13,Social media,Mombasa,25-34
+446f8505884b,2026-06-23,Employer/SACCO,Nakuru,25-34
+56d13aba84b5,2025-05-07,SMS campaign,Kirinyaga,25-34
+abd3b896d113,2026-01-28,SMS campaign,Nairobi,25-34
+fe244a6a9df4,2026-04-18,Employer/SACCO,Machakos,25-34
+4102c9f4e2a9,2026-03-27,Organic,Kiambu,45+
+ce8682292b2c,2025-09-29,Organic,Eldoret (Uasin Gishu),18-24
+4a22d456b729,2025-04-05,Organic,Mombasa,18-24
+8b4b6ae579cf,2025-09-07,Agent referral,Nairobi,25-34
+bd6407e71757,2026-02-24,Organic,Nairobi,25-34
+82661992d465,2025-12-01,Employer/SACCO,Kiambu,18-24
+c67c9216e2ef,2025-07-29,Agent referral,Machakos,35-44
+b1a55292d949,2025-04-27,Agent referral,Machakos,35-44
+6aa6815afeac,2025-12-19,Organic,Meru,25-34
+3f2d3256b22b,2025-08-20,SMS campaign,Nakuru,25-34
+f116c69b7ca2,2025-09-12,Agent referral,Nairobi,18-24
+851d43e62a53,2026-05-22,Social media,Kisumu,25-34
+213f4dba4956,2025-01-05,Social media,Machakos,25-34
+cf8e3116df6a,2025-05-09,Social media,Machakos,35-44
+00c4356536b8,2026-05-12,Organic,eldoret (uasin gishu) ,25-34
+ba9795390e5b,2026-05-13,SMS campaign,Nairobi,18-24
+41502ee95a30,2025-06-13,Organic,machakos ,18-24
+6634eb2200a5,2026-06-21,Agent referral,Meru,18-24
+f89e8c5f6b6e,2025-04-25,Social media,Kisumu,45+
+70a54dc34c0a,2025-01-29,Social media,Meru,35-44
+67423c6a0b4c,2025-06-15,Organic,Kiambu,35-44
+a021634294ce,2025-10-14,Employer/SACCO,Meru,35-44
+4910bd324984,2025-01-04,Social media,Kiambu,18-24
+c8334d920f8c,2025-04-03,Employer/SACCO,Nairobi,35-44
+fdf4ea48872a,2026-03-04,Agent referral,Kiambu,35-44
+bb32ebdc4464,2025-12-02,Social media,Mombasa,18-24
+45f822d4cdb8,2025-11-23,Organic,Kisumu,25-34
+ec78b13ba136,2026-06-19,Social media,Meru,25-34
+212cfbb131ae,2025-05-04,Employer/SACCO,Kakamega,35-44
+6062a598897c,2026-04-30,Agent referral,Kirinyaga,18-24
+a569a784d493,2025-07-11,Organic,Kisumu,35-44
+9f7ad7edfbb7,2026-05-15,Agent referral,Nakuru,45+
+77da26f92d12,2026-02-27,Agent referral,Kisumu,45+
+102372b90a0e,2025-04-26,Social media,Eldoret (Uasin Gishu),18-24
+061fe1fb22bc,2025-04-24,Employer/SACCO,Kirinyaga,18-24
+120203461077,2025-10-20,SMS campaign,Nairobi,25-34
+80c530c42e42,2025-09-29,SMS campaign,Kiambu,25-34
+875e011d2a67,2025-05-07,Agent referral,Kiambu,18-24
+d2398d85b71c,2025-05-21,Agent referral,Kiambu,35-44
+98beda335187,2026-05-01,Agent referral,Kakamega,18-24
+92c5ce7db0c0,2026-02-11,Organic,Machakos,25-34
+734278cedc75,2025-04-14,Agent referral,Kiambu,45+
+3c7cae51c757,2026-01-27,Social media,Kisumu,25-34
+f17cd4449a57,2025-03-25,SMS campaign,Kirinyaga,45+
+e71a050ac5e2,2025-08-29,SMS campaign,Kirinyaga,25-34
+5d48853c4e52,2025-01-07,Social media,Kakamega,25-34
+79fd5ecacf59,2025-12-17,Agent referral,Kirinyaga,18-24
+a9bac295f03d,2025-04-09,Social media,Kiambu,25-34
+15dac1c16031,2025-05-08,Organic,Eldoret (Uasin Gishu),25-34
+f5d090d358fe,2025-04-13,Agent referral,Nairobi,35-44
+55504bdcb3e0,2025-04-10,Organic,Kakamega,45+
+11fa86de5810,2025-02-11,Agent referral,Kiambu,18-24
+51c410c511be,2025-10-27,Employer/SACCO,Kisumu,18-24
+2df1b67955e8,2026-04-14,Employer/SACCO,Nairobi,25-34
+30fb12f54556,2025-06-12,Agent referral,Kakamega,25-34
+5ea0bcb80920,2026-02-26,Social media,Nakuru,18-24
+5804eeaa0d67,2025-10-21,Social media,nairobi ,18-24
+6d8c7f86de58,2025-05-18,Organic,Kiambu,18-24
+a4237cf1fce7,2025-02-03,SMS campaign,Nairobi,25-34
+6e27d25cc8d5,2026-02-27,SMS campaign,Kisumu,18-24
+1b4cee6ad445,2025-01-13,Agent referral,Meru,35-44
+3bb107438949,2025-08-16,Agent referral,Nairobi,25-34
+cb5f53335d2b,2025-01-19,SMS campaign,Machakos,25-34
+66c9d94baf64,2026-02-23,SMS campaign,Kiambu,25-34
+e6d6ad1de1e7,2026-06-19,Organic,Nakuru,18-24
+cef9f29e0e31,2025-06-24,Organic,,35-44
+b47a10d0cb19,2025-06-19,SMS campaign,Kirinyaga,25-34
+431af8142100,2025-11-01,SMS campaign,Eldoret (Uasin Gishu),35-44
+ee19583c216a,2025-09-29,Employer/SACCO,Meru,25-34
+2bfe04ff0385,2025-07-26,Organic,Kisumu,25-34
+3b8db39f2c71,2025-07-17,Organic,Eldoret (Uasin Gishu),18-24
+e9c781dbe79d,2025-04-12,Employer/SACCO,Kiambu,25-34
+20e7acaaa365,2025-05-16,Social media,Nairobi,25-34
+73354b3c4233,2025-11-13,Organic,Meru,25-34
+130072467fd2,2026-02-01,SMS campaign,Kakamega,18-24
+eb0c1e7db2ce,2026-02-10,Agent referral,Nairobi,18-24
+4f15935d827b,2025-10-06,SMS campaign,Kisumu,18-24
+54753e66f97d,2026-02-11,Social media,Machakos,25-34
+b0667b973a78,2025-11-16,Social media,Meru,25-34
+0f4fcb6fdf90,2025-07-12,Agent referral,Mombasa,45+
+20fa0994232b,2025-07-10,Organic,Kakamega,18-24
+d09af95ba987,2025-10-08,SMS campaign,Nakuru,18-24
+34fa9ed83507,2025-06-16,SMS campaign,Kisumu,18-24
+ab09247f2684,2026-02-17,Agent referral,Nakuru,18-24
+7d40adaf09e0,2025-04-11,SMS campaign,Kiambu,25-34
+10b15050fc14,2025-01-30,Agent referral,Kisumu,18-24
+35bd1fb13e57,2025-09-23,Social media,Eldoret (Uasin Gishu),45+
+b8fb012d3285,2025-02-08,Social media,Nairobi,35-44
+76ed28e3e452,2025-04-14,Organic,Mombasa,25-34
+0b3705a27383,2025-07-23,Social media,Machakos,45+
+7ec0c93d6271,2025-01-03,SMS campaign,Nakuru,25-34
+22278fe39b22,2025-05-01,Organic,Machakos,45+
+859f1783a77b,2025-10-22,Social media,Machakos,18-24
+e7127ba03dce,2025-07-22,Organic,Kakamega,45+
+fb4f5cad76c9,2026-04-30,Agent referral,Mombasa,18-24
+bcb301ac7bb0,2025-02-20,Social media,Kakamega,25-34
+a640e756f9c4,2026-01-24,Agent referral,Meru,45+
+077d01d98225,2025-11-16,SMS campaign,Kirinyaga,25-34
+b6838e257ede,2025-12-14,Employer/SACCO,Mombasa,18-24
+199e3544ee7b,2025-12-29,SMS campaign,Mombasa,18-24
+d695639f0deb,2025-01-29,SMS campaign,Eldoret (Uasin Gishu),18-24
+49d9c418a8fc,2026-03-04,Social media,Nairobi,25-34
+ca6de26b2b3e,2025-06-28,Employer/SACCO,nairobi ,25-34
+6220042b7cb4,2025-12-18,Social media,Eldoret (Uasin Gishu),25-34
+c9c12877fa41,2025-06-08,Social media,Eldoret (Uasin Gishu),35-44
+2c33bacce333,2025-08-03,Employer/SACCO,Meru,18-24
+c54e1c3cd6ac,2026-01-14,Social media,Kakamega,35-44
+196eb90525e7,2026-05-20,Social media,Kisumu,25-34
+65731a9cb751,2026-04-20,Agent referral,Nakuru,35-44
+ce163bf024f9,2026-01-28,Agent referral,Mombasa,35-44
+c0595adf533c,2025-10-18,Organic,Kisumu,45+
+f74ecc66d2d0,2025-10-12,Social media,Kirinyaga,18-24
+72a21d0e7cfa,2026-06-06,Employer/SACCO,Kakamega,25-34
+cd743d613ced,2025-04-22,Agent referral,Meru,45+
+c007971dd7f1,2026-05-31,SMS campaign,Kakamega,35-44
+a10600badbe0,2025-12-17,Organic,,18-24
+8ba1f28484f0,2025-11-29,SMS campaign,Kiambu,25-34
+89d714a4ae9f,2025-11-16,SMS campaign,Machakos,35-44
+6de614aa5e52,2026-03-15,SMS campaign,Kisumu,18-24
+871688be294c,2026-01-04,SMS campaign,Kirinyaga,25-34
+8706aba4a4e2,2025-02-21,Organic,Eldoret (Uasin Gishu),35-44
+52c6f181191d,2026-02-26,Social media,Nakuru,25-34
+5441a0004fcf,2026-01-29,Social media,Kirinyaga,18-24
+3a1c8131a9b5,2026-05-10,SMS campaign,Kirinyaga,25-34
+ba9532104c3c,2026-05-21,Social media,Nairobi,25-34
+60c5ef21ced8,2026-05-28,Agent referral,Machakos,25-34
+a6c9e8d1dbd4,2025-01-24,Employer/SACCO,Kakamega,25-34
+a8ce22096cd4,2025-12-07,Agent referral,Machakos,25-34
+dce4fc4abc6e,2026-05-20,Agent referral,Kakamega,35-44
+1914bb1fac82,2026-06-06,SMS campaign,Kirinyaga,35-44
+dbb643fe261a,2025-10-24,Agent referral,Nairobi,35-44
+5576554eccff,2026-05-08,Agent referral,Kisumu,25-34
+d1321b840f69,2026-04-21,Agent referral,Meru,18-24
+62dbcda7d837,2025-01-02,Agent referral,Mombasa,35-44
+ca36a7a74f99,2026-04-23,Social media,,18-24
+29febe751117,2025-12-11,Organic,Nairobi,25-34
+f94a9412de3e,2025-11-06,Social media,Nakuru,18-24
+49630862f666,2025-04-07,Social media,Mombasa,25-34
+fe419d7acad4,2026-05-12,SMS campaign,Mombasa,25-34
+bf87f95a91f9,2025-06-09,Social media,Mombasa,25-34
+a124a45cf747,2025-08-14,Social media,Eldoret (Uasin Gishu),25-34
+3529f7cb6e77,2025-06-10,Social media,Kiambu,18-24
+04042e4603a4,2026-06-08,Social media,Kisumu,25-34
+bb21bb348f1c,2025-09-18,Social media,,25-34
+644f242fecac,2025-03-03,Agent referral,Nakuru,35-44
+3c99d2e77c0a,2025-01-06,Organic,Machakos,35-44
+943e0c155583,2026-06-14,Employer/SACCO,Eldoret (Uasin Gishu),45+
+6e07478bb5ad,2025-05-08,Organic,Machakos,18-24
+a8e335de0df9,2026-02-21,Agent referral,Kakamega,18-24
+5fb3c8b71cbc,2025-01-16,Organic,Kakamega,25-34
+ff26bef54390,2026-04-30,SMS campaign,Eldoret (Uasin Gishu),25-34
+970f302f0c7b,2025-12-18,Agent referral,Kakamega,35-44
+3bb47011e475,2025-05-02,Employer/SACCO,Machakos,35-44
+24360d7cfc84,2026-04-26,Organic,Kisumu,25-34
+2073e4d0a8c0,2025-06-10,Agent referral,Kakamega,25-34
+cf68d693b615,2026-06-23,Employer/SACCO,,45+
+f8b3d7d98ffb,2025-11-20,Agent referral,Kirinyaga,18-24
+aa96fb6251ee,2025-08-31,Social media,Mombasa,35-44
+f3fd9493a890,2025-02-01,Agent referral,Machakos,35-44
+081e663a94f4,2025-05-21,Agent referral,Meru,18-24
+0d1940b01517,2025-02-01,Employer/SACCO,Meru,45+
+bf4515daa9f9,2026-04-06,SMS campaign,Mombasa,35-44
+87ff97dbd7ec,2025-02-24,Social media,Kisumu,35-44
+d6044a68379f,2025-03-03,Organic,Nakuru,18-24
+e34d6d0f529d,2025-03-09,Organic,Mombasa,18-24
+eaaa08dab294,2026-06-11,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+4b432b850a56,2026-06-09,Employer/SACCO,Nairobi,18-24
+3f349989b1f1,2026-01-22,Employer/SACCO,Kiambu,18-24
+81c4863cf5f8,2025-02-09,SMS campaign,Eldoret (Uasin Gishu),25-34
+d8274c98df64,2025-09-30,Social media,Eldoret (Uasin Gishu),18-24
+ccf76bd4cc86,2026-05-28,Employer/SACCO,Kakamega,35-44
+86aefbaa4e19,2025-02-22,Agent referral,Machakos,25-34
+a6635422fc91,2026-03-05,Agent referral,Kisumu,18-24
+bc51d311b5ce,2025-01-10,Social media,Eldoret (Uasin Gishu),25-34
+657ab39263c2,2026-03-11,Social media,Meru,18-24
+6f9c2d156b7b,2025-10-22,SMS campaign,Meru,18-24
+cb397fffa85d,2026-04-25,Employer/SACCO,,25-34
+5cc009e0063a,2025-08-12,Social media,Nairobi,25-34
+405812618909,2026-03-01,SMS campaign,Kirinyaga,25-34
+00cd23e99c9f,2026-04-01,Social media,Meru,25-34
+c606d70b616c,2025-06-25,Organic,,25-34
+f5a2a221a582,2025-12-13,Agent referral,Eldoret (Uasin Gishu),25-34
+8273c835e95b,2025-09-06,Agent referral,Eldoret (Uasin Gishu),25-34
+2e7505d74bc9,2025-08-22,SMS campaign,Kisumu,35-44
+2e2e6d94a965,2026-03-08,SMS campaign,Nakuru,25-34
+c6f4b99a2239,2025-05-03,Social media,Kakamega,18-24
+a4194a4c576b,2025-03-06,Social media,Eldoret (Uasin Gishu),25-34
+6d107348cf75,2025-09-17,Agent referral,Kakamega,35-44
+f41d04076685,2026-03-20,SMS campaign,Kirinyaga,18-24
+7207eaab5972,2025-03-30,Social media,Meru,25-34
+ee116ee63da4,2025-07-03,Social media,kiambu ,35-44
+4a51720affd6,2025-12-27,Organic,Kakamega,18-24
+913245ee75e2,2025-09-15,Organic,Nakuru,45+
+87d35fae917d,2025-11-24,Agent referral,Nakuru,25-34
+91642ed20da9,2025-10-13,SMS campaign,Nairobi,35-44
+f9a34a1b8dc1,2026-03-14,Agent referral,Kisumu,35-44
+3cc37b8aaab2,2026-04-18,Agent referral,Mombasa,45+
+6bb18afde1c3,2025-08-31,Organic,Mombasa,25-34
+23913d729818,2025-08-22,Agent referral,Nakuru,35-44
+a67cb7d5ccff,2025-05-31,Social media,Meru,18-24
+62a84335bf0c,2025-08-28,Organic,Nakuru,18-24
+93ff4778774c,2026-03-28,Organic,Meru,35-44
+6fafaf5a0744,2025-09-28,Employer/SACCO,Meru,25-34
+4afe236b603c,2026-01-09,Organic,Kakamega,35-44
+be311939ac40,2025-08-14,Social media,Eldoret (Uasin Gishu),18-24
+415b4f1f4319,2026-01-17,SMS campaign,Meru,18-24
+85aea93b45a6,2026-01-20,Social media,Kirinyaga,18-24
+aa1c884421f9,2025-10-13,SMS campaign,Kiambu,25-34
+406fca10df13,2026-05-20,Social media,Meru,18-24
+97e65a004775,2026-04-19,Agent referral,Mombasa,25-34
+314b2fe91851,2025-03-27,Agent referral,Nairobi,45+
+fa3d370f2a2a,2025-05-04,Organic,Mombasa,35-44
+07df6666bbc0,2026-05-31,Agent referral,Machakos,35-44
+081e6981d335,2025-08-05,SMS campaign,Kirinyaga,18-24
+efc899942aa3,2025-06-17,Organic,Kisumu,25-34
+79a6ebc30140,2026-03-06,Organic,Machakos,25-34
+e1d5512e0001,2025-11-22,Social media,Nairobi,18-24
+ba6e34f216fe,2025-03-13,Agent referral,Mombasa,25-34
+bb7e99924010,2025-02-19,Employer/SACCO,Kirinyaga,45+
+83e668c8a994,2026-03-13,SMS campaign,Kakamega,18-24
+9e67b4d6bc62,2026-02-18,Social media,Machakos,45+
+94036d8da149,2025-07-10,Employer/SACCO,kiambu ,18-24
+85a475665bbf,2026-04-11,Agent referral,Machakos,18-24
+1ce29aa01e88,2025-03-09,Social media,Nakuru,18-24
+418abeac09bf,2026-04-15,Agent referral,Kirinyaga,45+
+db6f9fa1e980,2025-02-12,Agent referral,Meru,25-34
+d740c3951f64,2025-12-10,Social media,Machakos,35-44
+db693f7c13bd,2026-04-01,SMS campaign,Eldoret (Uasin Gishu),25-34
+99eb12726a11,2025-12-01,Social media,,35-44
+f65e5b07126f,2026-02-25,SMS campaign,Machakos,25-34
+2fdd4dd37576,2025-07-05,Organic,Nakuru,25-34
+cb79603393e7,2025-06-05,Organic,Nakuru,35-44
+058d6500c93d,2025-05-24,Agent referral,Kiambu,35-44
+d0eadbe94a23,2025-03-04,Organic,Nakuru,25-34
+989f03cf0f92,2025-05-30,Agent referral,Eldoret (Uasin Gishu),18-24
+fe189221b4dd,2025-05-14,SMS campaign,Nairobi,35-44
+42caf50e5f89,2026-02-13,Social media,Mombasa,18-24
+57e1f9fab852,2025-04-26,Organic,Eldoret (Uasin Gishu),45+
+1078bdc36fe2,2025-03-31,Agent referral,Kakamega,25-34
+90b4512c40a1,2026-01-31,SMS campaign,Machakos,18-24
+5608176ce3c1,2025-10-18,Agent referral,Kirinyaga,25-34
+1fe2dd0e890f,2025-04-27,Agent referral,Kakamega,25-34
+efbe899bc42e,2026-01-17,SMS campaign,Kisumu,25-34
+9ced9621e664,2025-04-27,Social media,Meru,35-44
+bc0047d834a2,2026-03-01,Organic,Kirinyaga,25-34
+5c81a7e91ffe,2025-01-18,SMS campaign,Nairobi,18-24
+6a0770bd7f51,2025-11-15,SMS campaign,Nairobi,25-34
+6d3148021b5c,2025-11-19,Organic,Kakamega,35-44
+99b60f1348dd,2025-07-21,Organic,Kiambu,35-44
+06de40bf5437,2026-01-08,Employer/SACCO,Mombasa,25-34
+c6be3a863a68,2025-07-25,Agent referral,Kakamega,45+
+5bb9126c4b4c,2025-12-19,SMS campaign,Nairobi,18-24
+e4fb993e2f3d,2025-05-01,Organic,Nakuru,25-34
+87d9396d9170,2025-11-04,Agent referral,,35-44
+de677d76d46c,2026-02-13,Social media,,25-34
+e5a43ab8b452,2026-06-06,Social media,Kakamega,18-24
+72e636606de5,2025-07-14,SMS campaign,Kiambu,25-34
+48c2a5641f72,2025-09-13,Social media,Kakamega,25-34
+0c2a6971ac61,2025-09-15,SMS campaign,Meru,18-24
+ebe9a6f01be1,2026-04-10,SMS campaign,Meru,18-24
+64f51091cfea,2026-06-04,SMS campaign,Kisumu,35-44
+092395e4d021,2025-12-15,Social media,Kisumu,18-24
+866e87b1d8ba,2026-03-20,Organic,Kisumu,25-34
+971d58556d27,2025-02-15,SMS campaign,Mombasa,45+
+6b07174d03be,2026-02-15,Agent referral,Kiambu,35-44
+1f4a69763226,2026-03-14,Agent referral,Nairobi,25-34
+e23bc7e4445e,2026-01-22,Social media,Kirinyaga,25-34
+4fa8932ada5c,2025-11-12,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+3f2125a1e427,2026-05-01,Social media,Eldoret (Uasin Gishu),25-34
+d508263990cb,2025-12-19,Agent referral,Kirinyaga,18-24
+8b587f2358bc,2026-04-03,Agent referral,Kisumu,18-24
+31164d85a705,2025-04-08,Agent referral,Mombasa,18-24
+ee0a8e1fa61f,2025-12-26,Social media,Kakamega,25-34
+b7d90249cf4e,2025-08-25,Organic,Kirinyaga,18-24
+f51efde0a3e6,2026-04-14,Social media,Eldoret (Uasin Gishu),18-24
+44a5bf220c18,2026-04-21,Organic,Eldoret (Uasin Gishu),35-44
+b11f16dbebfd,2026-04-01,Agent referral,Nakuru,18-24
+8958ad693d42,2025-04-27,Social media,Machakos,35-44
+11abed9515d7,2025-09-23,Organic,Nakuru,25-34
+5be5433be391,2025-01-01,SMS campaign,Kirinyaga,25-34
+416ee6dd4121,2026-06-14,Organic,Meru,18-24
+367e9f606abe,2025-05-20,Social media,Nakuru,18-24
+e39d448fe819,2025-12-04,SMS campaign,Kiambu,35-44
+6296a44681ed,2025-09-21,SMS campaign,Kiambu,25-34
+a0789c1a4340,2026-05-04,Agent referral,Nairobi,18-24
+fb687067c4bb,2026-03-20,Organic,Kiambu,25-34
+cab4fd8131a4,2026-02-24,Social media,Meru,25-34
+1a84806551db,2025-12-14,Agent referral,Kisumu,18-24
+d0777e930e3e,2025-03-06,Organic,Kakamega,25-34
+b56245e6186d,2026-05-12,Organic,Nairobi,25-34
+41d3b3b3bd4d,2025-02-03,Organic,Mombasa,25-34
+ff875355daf8,2025-09-04,Organic,Kakamega,35-44
+d7fb880367a4,2025-07-24,Social media,Meru,25-34
+67b5b376f5a2,2025-07-31,SMS campaign,Machakos,35-44
+316dfc27cf56,2026-06-12,Employer/SACCO,Kiambu,25-34
+5f0c8b1102a4,2025-05-05,Agent referral,,25-34
+07af72b89961,2025-11-10,Social media,Kirinyaga,25-34
+9c4941ee42ae,2025-04-28,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+8e0e6ed04109,2026-05-08,Agent referral,Nairobi,18-24
+a45176720a97,2026-02-02,Employer/SACCO,,45+
+5bb46f405a8b,2025-08-13,Social media,Nairobi,45+
+43c5ea87c7f5,2025-02-13,Organic,Mombasa,18-24
+92d3c939367b,2025-03-24,SMS campaign,Mombasa,25-34
+68ddc4d0f704,2025-05-12,SMS campaign,Mombasa,35-44
+4835a77daf1a,2025-08-08,Organic,Nairobi,45+
+4349ff5dedb8,2026-04-24,Agent referral,Kakamega,25-34
+53b4947c7372,2025-03-06,SMS campaign,Meru,18-24
+b9a17fbad227,2025-11-08,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+ea19a5bc9a2c,2025-07-07,Employer/SACCO,Nakuru,18-24
+7284310c8c8a,2025-01-26,Employer/SACCO,Mombasa,25-34
+eab98deebeb1,2025-12-01,SMS campaign,Kakamega,25-34
+20f8da423fea,2026-01-16,SMS campaign,Machakos,25-34
+19f45c60c76e,2026-06-03,SMS campaign,Machakos,18-24
+42bd716d358f,2025-10-01,SMS campaign,Kirinyaga,25-34
+48f88f49ef84,2025-06-25,SMS campaign,Nairobi,25-34
+65f166c5817f,2026-04-07,Agent referral,Kiambu,25-34
+64b1e3001b2d,2025-05-14,Agent referral,Kirinyaga,18-24
+1e1de1b4f578,2026-01-04,SMS campaign,Kisumu,18-24
+d9c4ae511e90,2026-05-25,Social media,Nakuru,35-44
+0d452a737d7f,2025-01-03,Social media,Nairobi,25-34
+d2b4ec4d8900,2026-05-15,Agent referral,Meru,25-34
+5b7196d124ed,2025-04-22,Organic,Mombasa,25-34
+9c7dabafea08,2025-09-18,Employer/SACCO,Meru,35-44
+540535e53ef3,2025-05-20,SMS campaign,Kakamega,25-34
+bb62baee6f2b,2025-03-20,Employer/SACCO,Nairobi,18-24
+98a5511f1017,2026-01-15,Organic,Kiambu,18-24
+604982f66c3b,2025-09-18,Agent referral,Nairobi,18-24
+82aed70a673e,2025-10-03,Agent referral,meru ,35-44
+8eb3489f2e59,2025-09-19,Agent referral,Eldoret (Uasin Gishu),25-34
+08452759881d,2026-02-08,Agent referral,Nairobi,35-44
+e95f8b3e141b,2026-06-06,SMS campaign,Machakos,35-44
+90a59c0c2f98,2025-10-04,Social media,Machakos,35-44
+ed1ea50ef98d,2025-03-26,Employer/SACCO,Kakamega,45+
+ac58569bcddb,2025-06-26,SMS campaign,Kirinyaga,25-34
+92dbfa0165c3,2025-09-25,Social media,Kakamega,18-24
+6af213ac0519,2025-02-25,Employer/SACCO,Kiambu,18-24
+4ee20c14ad01,2025-05-04,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+6a0674102630,2025-04-20,Organic,Nakuru,35-44
+cc9731a47097,2026-06-10,Organic,Kisumu,25-34
+d161c1f469d9,2025-08-05,Employer/SACCO,Kiambu,25-34
+18a86621f3e2,2026-04-20,SMS campaign,Machakos,35-44
+45200766672b,2025-10-25,Organic,Nairobi,25-34
+7405af6f72ff,2025-10-01,Agent referral,Kirinyaga,18-24
+49f31060478f,2026-05-22,SMS campaign,Nairobi,35-44
+62cb5b8164cd,2026-01-09,SMS campaign,Nakuru,25-34
+ade4f533e680,2025-05-10,Agent referral,Machakos,18-24
+0e2a60cd8e91,2025-06-02,Agent referral,Kiambu,25-34
+23bc202ca84e,2025-12-26,Agent referral,Mombasa,25-34
+fa3a93dff457,2025-01-02,Social media,Machakos,25-34
+4656f795bbb1,2025-03-24,Agent referral,Nairobi,18-24
+ef747bfa94a0,2025-02-10,Social media,Nairobi,25-34
+54d3b06038bc,2026-01-21,Organic,,25-34
+ae4edb4e87b4,2025-08-27,SMS campaign,Nairobi,18-24
+9113866b35fe,2025-01-07,SMS campaign,Kisumu,25-34
+11b3fde158f9,2026-02-05,Agent referral,Mombasa,25-34
+abd75ad9d8f0,2025-12-21,Organic,Eldoret (Uasin Gishu),25-34
+f36cd05c7bfb,2026-01-24,Agent referral,Eldoret (Uasin Gishu),25-34
+b5b564e27999,2025-03-30,Social media,Meru,25-34
+8b41717de128,2026-04-18,SMS campaign,Kakamega,25-34
+5d4674f1d541,2025-04-08,Employer/SACCO,Machakos,35-44
+dfda72883c85,2025-11-05,Employer/SACCO,Kirinyaga,25-34
+96b351d24fdf,2025-10-29,Organic,Nairobi,45+
+0da920032a17,2025-04-29,Organic,Kakamega,25-34
+1c3560bebfe3,2025-07-22,SMS campaign,Eldoret (Uasin Gishu),25-34
+c36b947d5daa,2025-01-29,SMS campaign,Kisumu,25-34
+5b1c92b91503,2025-09-12,Agent referral,Eldoret (Uasin Gishu),35-44
+97cd27ca0529,2026-01-01,Social media,Nakuru,35-44
+a1bf7c99fbc7,2025-06-16,Employer/SACCO,Nakuru,25-34
+f67e323981b9,2025-10-18,Employer/SACCO,Kirinyaga,25-34
+880ac2c7d8f7,2026-05-30,Social media,Machakos,45+
+82a44b054332,2025-05-07,Agent referral,Mombasa,45+
+51e575124029,2025-06-06,Agent referral,Kakamega,45+
+45fbe2077e01,2025-03-06,Social media,Nairobi,18-24
+38ab1460d109,2025-10-20,Agent referral,Mombasa,18-24
+e6349a8352f8,2025-04-21,SMS campaign,Kiambu,25-34
+ac64182fe1de,2026-04-07,Agent referral,Mombasa,35-44
+80f853174170,2025-06-07,Agent referral,Machakos,18-24
+4b50c15a4a04,2025-12-25,Social media,Machakos,25-34
+09bc432fcade,2025-04-13,Organic,Kirinyaga,25-34
+4420e7243cc6,2025-06-24,Social media,Kirinyaga,18-24
+f4c279410e49,2025-04-03,Social media,,35-44
+db4e0593c79f,2025-10-26,SMS campaign,Machakos,18-24
+82da9e0891d0,2025-01-15,Organic,Kiambu,35-44
+84c813d0f57b,2025-02-14,Social media,Mombasa,25-34
+e374a0c06fce,2025-09-28,Organic,Eldoret (Uasin Gishu),25-34
+171c2d71d68c,2025-10-22,Social media,Nairobi,25-34
+c2d65d0b10fc,2025-06-28,SMS campaign,Kisumu,18-24
+a9420a59f1d3,2025-08-21,Social media,Kiambu,25-34
+4c9a0f25b170,2025-08-13,Employer/SACCO,Kirinyaga,35-44
+be36c0bc9c8b,2026-02-14,Employer/SACCO,Kakamega,25-34
+cef468020d32,2025-08-30,Organic,Kakamega,18-24
+59a1e87f446b,2026-04-03,Employer/SACCO,Nairobi,35-44
+ccf4da5c796a,2025-04-28,Agent referral,Meru,18-24
+584f23bae8a2,2025-04-18,SMS campaign,Meru,25-34
+2dcad06d0658,2025-08-07,Agent referral,Mombasa,25-34
+d322bff4d212,2025-02-14,Social media,Nakuru,25-34
+f109b0c87334,2025-12-29,SMS campaign,Kakamega,18-24
+d99b32c17e5e,2025-07-30,Organic,Nairobi,18-24
+783cfc993e18,2025-07-17,Organic,Nairobi,18-24
+a96323ebb2df,2025-10-16,Organic,Eldoret (Uasin Gishu),25-34
+b4ec1d2de268,2025-02-14,SMS campaign,Kakamega,25-34
+e62d7c3404cb,2025-07-23,Employer/SACCO,Kisumu,25-34
+9312d4325f4b,2026-06-09,Organic,Machakos,18-24
+4e17572a47fb,2025-12-06,Organic,Kiambu,18-24
+7b6db134a99d,2025-11-06,Agent referral,Mombasa,25-34
+9850093545e1,2025-10-01,SMS campaign,Kisumu,25-34
+d95c7cd3bbde,2025-09-11,Organic,Kiambu,35-44
+e4e4aba6742b,2026-05-21,Employer/SACCO,Kirinyaga,18-24
+bc413b64a701,2026-05-18,Agent referral,Kisumu,18-24
+758f5bbe48a0,2025-08-10,Social media,Kisumu,25-34
+5451175af901,2026-05-15,Social media,Eldoret (Uasin Gishu),25-34
+4f680fe248ff,2025-02-14,Social media,Meru,25-34
+6b6ee82a3b92,2025-06-22,Organic,Kirinyaga,18-24
+95bf84ad537e,2025-06-13,Agent referral,Kakamega,18-24
+931146befb7c,2026-01-12,Social media,Kiambu,25-34
+3689e001cc6c,2025-11-24,Organic,Kirinyaga,18-24
+c585b55273b7,2025-09-13,Social media,Machakos,25-34
+cff519744f6d,2025-05-19,Agent referral,Kirinyaga,18-24
+8d4761344536,2025-10-01,SMS campaign,Machakos,25-34
+bbaaff84dd5c,2025-05-26,SMS campaign,Kakamega,18-24
+92bb9d466da6,2025-09-26,Employer/SACCO,Machakos,45+
+d0c0c3cf4cae,2025-07-03,Organic,Mombasa,18-24
+154e5d148541,2026-04-25,Employer/SACCO,Nairobi,18-24
+f7b11101b181,2026-02-07,Agent referral,Meru,35-44
+5c14a8e161a7,2025-04-05,Organic,Meru,18-24
+a737bf044ba8,2026-05-23,SMS campaign,Eldoret (Uasin Gishu),18-24
+4276a0bd114e,2025-12-22,Organic,Kisumu,18-24
+ae9e440268a0,2025-07-09,Social media,Meru,25-34
+5ca903258c9d,2025-10-14,Agent referral,Kirinyaga,25-34
+76d2f286e76a,2025-04-16,Agent referral,Kisumu,35-44
+80b876de389b,2025-01-26,Organic,Nakuru,35-44
+29757f861af3,2025-08-16,Organic,Kisumu,25-34
+381e94378443,2026-02-27,Agent referral,Kisumu,18-24
+62d365e66436,2025-07-09,SMS campaign,Nakuru,35-44
+ba9e33de6254,2025-07-27,Organic,Kiambu,35-44
+8b80d39d00a8,2026-06-19,SMS campaign,Nairobi,35-44
+09285a78237a,2026-06-18,Social media,Nakuru,18-24
+e01339a5cc27,2025-09-08,Organic,Mombasa,25-34
+a0f94bbcefc0,2025-01-24,SMS campaign,Kiambu,35-44
+035e524fc057,2026-01-02,Organic,Kakamega,45+
+f4c3ba216063,2026-01-21,SMS campaign,Machakos,18-24
+017ababa7ca0,2026-05-09,Organic,Kisumu,35-44
+d5504aaf4173,2026-05-27,Agent referral,Eldoret (Uasin Gishu),25-34
+84b96b3963e6,2025-12-06,Employer/SACCO,Nairobi,35-44
+d591fb07539c,2025-02-27,Social media,Kirinyaga,25-34
+06646b4b991e,2025-05-15,Organic,Kisumu,35-44
+78c28b76ae37,2026-01-23,Organic,Eldoret (Uasin Gishu),25-34
+603da9d28d83,2025-11-25,SMS campaign,Kirinyaga,18-24
+3e636777beee,2025-08-24,SMS campaign,Kiambu,25-34
+fa9c7e75fad5,2025-08-06,Agent referral,Eldoret (Uasin Gishu),35-44
+3d57e0e205f5,2026-01-19,Social media,Kakamega,18-24
+68eafd3136a6,2025-08-17,SMS campaign,Nairobi,25-34
+c778968205c1,2025-03-25,Agent referral,Kakamega,45+
+0756017795c4,2026-06-13,Agent referral,Machakos,35-44
+9c3ae2bf7224,2025-07-08,Employer/SACCO,Machakos,25-34
+f614e0dd9b2b,2025-05-31,Social media,Meru,35-44
+9d4b79e25d73,2025-02-07,Social media,Nairobi,18-24
+bd0bb83f3023,2025-09-11,Social media,Kisumu,25-34
+e46f5a5e5a2a,2026-06-17,SMS campaign,Nairobi,25-34
+f90b109f3da2,2025-03-28,Social media,Machakos,35-44
+050866d2140f,2025-05-13,Organic,Nakuru,18-24
+3a9ff55b5eba,2025-04-07,SMS campaign,Nakuru,18-24
+aaa649d234ba,2025-02-20,Agent referral,Kiambu,25-34
+677f5886bf59,2025-11-22,Social media,Kirinyaga,25-34
+eba0c9a2a713,2025-06-11,Agent referral,Kiambu,35-44
+89eb8e03074c,2026-02-10,Organic,Kakamega,25-34
+7a05ce7fda2d,2025-08-05,Agent referral,Nakuru,35-44
+b5bf53fd6b31,2025-12-10,Agent referral,Meru,25-34
+60c5d49a46dc,2025-02-18,Social media,Eldoret (Uasin Gishu),35-44
+b4a56b7b7bc2,2025-06-27,Agent referral,Nakuru,35-44
+27eb4870adff,2025-08-12,SMS campaign,Kakamega,18-24
+84dd15a62e73,2025-02-02,Social media,kirinyaga ,25-34
+3f6f36f93903,2025-08-15,Employer/SACCO,Mombasa,35-44
+d10a35baf886,2025-09-11,Agent referral,Kisumu,18-24
+652435012cf2,2025-08-07,SMS campaign,Meru,25-34
+0e1922613cb0,2025-09-30,Organic,Eldoret (Uasin Gishu),18-24
+c02dae4c9c25,2026-03-07,Agent referral,Eldoret (Uasin Gishu),35-44
+827143dd1a72,2026-02-21,SMS campaign,Kiambu,18-24
+29a1f0cb4c3b,2025-01-08,Organic,Mombasa,25-34
+dccae6f42b26,2025-12-12,Organic,Nairobi,25-34
+68afecef1bd9,2026-05-04,Employer/SACCO,Kirinyaga,18-24
+f0eeb8bde696,2026-04-16,Organic,Kakamega,25-34
+38fcabfc177c,2025-06-24,Social media,Mombasa,35-44
+d5d6eb832b87,2026-02-27,Employer/SACCO,,25-34
+fe2be998c6d8,2026-03-09,Agent referral,Kakamega,45+
+94656281eb28,2025-07-17,SMS campaign,nairobi ,35-44
+deac2ebaf25e,2026-04-15,Organic,Mombasa,25-34
+bb03cbe1314b,2025-12-08,Organic,Meru,25-34
+a7b8bf91329e,2026-02-10,Employer/SACCO,Mombasa,45+
+01ad68a477d2,2026-02-08,Agent referral,Machakos,25-34
+67bbcc812fba,2026-02-26,Organic,Machakos,25-34
+fe0f2aecad9c,2026-06-01,Agent referral,Nakuru,35-44
+6fb74da0b5ea,2026-04-09,Organic,Kisumu,45+
+d635ec4c3a1c,2025-08-17,Organic,Eldoret (Uasin Gishu),25-34
+af5d2d9a20d1,2025-10-31,Agent referral,Eldoret (Uasin Gishu),18-24
+aba83ac71cc3,2025-12-17,Organic,Meru,25-34
+90aabf59f8ad,2026-04-08,Social media,Eldoret (Uasin Gishu),35-44
+e8954f7b1b86,2025-08-01,SMS campaign,Kakamega,25-34
+3c3546711cb7,2025-06-19,Employer/SACCO,Kisumu,35-44
+95de6c9f324d,2026-02-03,SMS campaign,Kisumu,25-34
+f01253c0a24e,2026-05-31,SMS campaign,Kisumu,25-34
+01f17b407c73,2026-05-08,Agent referral,Kiambu,25-34
+5a19199464f4,2025-03-21,Agent referral,Nairobi,25-34
+f6a3c8bdf3f9,2026-05-12,Agent referral,Meru,35-44
+572b6ada945e,2026-03-03,Social media,Machakos,18-24
+d25acc70d9ce,2025-03-26,Social media,Kakamega,35-44
+aebf191bb09c,2025-01-04,SMS campaign,Kakamega,25-34
+c488e74b8130,2025-04-21,SMS campaign,Nairobi,45+
+215d64a316ac,2026-05-17,Agent referral,Machakos,35-44
+13b631003cb9,2026-02-12,SMS campaign,Eldoret (Uasin Gishu),18-24
+7df457b4c1b0,2025-11-07,Employer/SACCO,Machakos,45+
+d1c8999e3284,2025-12-07,Agent referral,Meru,25-34
+acb6bc0981c6,2025-08-12,SMS campaign,Eldoret (Uasin Gishu),25-34
+ca3b53992361,2026-05-04,Agent referral,Nairobi,45+
+fe6513fb1aaf,2025-03-26,SMS campaign,,45+
+a02eac14abb7,2025-06-19,Organic,Kirinyaga,25-34
+9c8aa8b46dc7,2025-04-19,Agent referral,Kirinyaga,45+
+5260bcd4b3b5,2026-04-03,Social media,Eldoret (Uasin Gishu),25-34
+ee771b566abd,2025-10-19,Organic,Kakamega,18-24
+3d910fbb3f2b,2026-01-05,Agent referral,Eldoret (Uasin Gishu),18-24
+bdb5f8914413,2026-05-12,Organic,Kisumu,25-34
+0ada74da84ce,2025-04-16,SMS campaign,Machakos,25-34
+7e0ac2a30fe3,2026-06-05,Agent referral,Kiambu,25-34
+cccd67b479e6,2025-03-10,Organic,Nairobi,25-34
+1df550d6e44b,2026-02-12,SMS campaign,Eldoret (Uasin Gishu),18-24
+8d439b92f020,2026-01-15,Agent referral,Machakos,25-34
+92add42268b7,2026-03-22,Employer/SACCO,Meru,35-44
+ef8885d2c7d6,2025-03-27,Social media,Kisumu,18-24
+e28af558e115,2026-06-03,Organic,Eldoret (Uasin Gishu),35-44
+752244b5e2ad,2026-03-05,Agent referral,Meru,35-44
+59460be5470f,2025-03-01,Agent referral,Eldoret (Uasin Gishu),25-34
+a6793ef90a0f,2025-10-28,Organic,Kirinyaga,35-44
+3c0e97473646,2026-03-18,SMS campaign,Mombasa,45+
+49383aa7354c,2025-09-15,Social media,Nairobi,18-24
+20c98d1249a0,2025-07-25,Organic,,25-34
+6dfe01d5db42,2025-05-29,SMS campaign,Kakamega,18-24
+115a242ed3af,2025-10-06,Social media,Kiambu,25-34
+92d69e17f153,2026-06-16,Organic,Machakos,25-34
+f4419ce6cefa,2025-11-25,SMS campaign,Kiambu,35-44
+f9b19b620def,2026-01-25,SMS campaign,Nakuru,35-44
+17082ca48623,2026-02-26,Organic,Eldoret (Uasin Gishu),35-44
+6af1a6843b33,2026-02-25,SMS campaign,Kisumu,35-44
+bd5c5db45bcf,2025-08-05,Employer/SACCO,Kisumu,25-34
+35d57282db21,2026-02-20,Organic,Eldoret (Uasin Gishu),18-24
+83c22951e7e2,2025-06-27,Social media,Kiambu,18-24
+f75651bfe8a0,2025-11-12,Social media,Kakamega,25-34
+80154405124a,2025-06-13,Employer/SACCO,Kisumu,35-44
+a38324e1171e,2026-05-23,Organic,Kisumu,18-24
+584465cf578d,2026-01-30,Agent referral,Mombasa,25-34
+31c1e3a30148,2025-11-12,Social media,Kakamega,18-24
+31958d7d1a43,2025-09-01,Social media,Machakos,25-34
+05d1d24c0825,2025-10-08,Organic,Nakuru,25-34
+efbd06c982f1,2026-02-26,Employer/SACCO,Kakamega,18-24
+b3fe46c6d5cf,2025-05-28,Organic,Machakos,18-24
+863d32a9102c,2026-03-24,Social media,Kirinyaga,25-34
+0c6f4fff66c5,2025-06-02,Organic,Nakuru,25-34
+5a3eefee1c63,2025-03-18,Agent referral,Eldoret (Uasin Gishu),45+
+f1dcbfc1665a,2026-02-02,Social media,Nairobi,18-24
+08846ddcec8d,2026-01-18,Social media,Mombasa,25-34
+8efe52f05c55,2025-06-30,SMS campaign,Kakamega,25-34
+f11d931d7504,2025-12-17,SMS campaign,Kisumu,25-34
+4e1f71b526a7,2026-01-29,Agent referral,Mombasa,25-34
+365674f38d1c,2026-03-02,Agent referral,Meru,18-24
+249e15567d54,2026-05-30,Organic,Kakamega,45+
+a9e2c40372fc,2026-04-07,Agent referral,Meru,45+
+e6a598ff7897,2025-08-26,Social media,Mombasa,25-34
+3df92a7a046b,2025-05-05,Agent referral,Meru,25-34
+77f1c94c5f4b,2025-02-22,Social media,Kisumu,18-24
+27834ec6ea09,2025-11-06,Social media,Nairobi,18-24
+7a025469c2bf,2025-12-26,Organic,Kakamega,18-24
+8f205b616163,2026-01-09,Social media,Kisumu,35-44
+2e4817f485cc,2025-01-06,Social media,Kiambu,18-24
+1ec74a6be19d,2026-01-14,Organic,Nairobi,18-24
+46810dd67dbc,2026-03-01,Agent referral,Mombasa,18-24
+2072701bdbe3,2026-01-25,Organic,Meru,18-24
+2d36168c1e5d,2025-10-11,Agent referral,Eldoret (Uasin Gishu),25-34
+8f67e121073c,2025-01-09,Employer/SACCO,Kakamega,25-34
+8bbc4c8ff075,2025-09-22,Agent referral,Mombasa,25-34
+2783083be61d,2025-12-15,SMS campaign,Meru,25-34
+b355a5c86641,2025-11-04,SMS campaign,meru ,25-34
+553476a1d835,2025-11-07,SMS campaign,Kakamega,35-44
+c70529c8bfec,2025-10-06,Organic,Nairobi,18-24
+bb1001a9bf8d,2025-10-26,Agent referral,Mombasa,18-24
+f039384dc15f,2025-06-24,Social media,Eldoret (Uasin Gishu),35-44
+85915e8b1bf7,2025-11-23,Organic,Mombasa,25-34
+f14487ca845b,2025-06-02,Organic,Nairobi,25-34
+1d84f7ba9ae2,2025-09-23,Social media,Meru,18-24
+503c8bcb5233,2025-08-13,SMS campaign,Kiambu,18-24
+21a5e2ccd7d7,2026-01-21,Organic,Meru,18-24
+13416fd3abb1,2026-04-29,Organic,Kakamega,35-44
+e29cf35578ae,2025-12-08,Organic,Mombasa,25-34
+b5c41d243b5c,2025-03-15,Organic,Meru,18-24
+caa277cc46b3,2025-12-27,Social media,Nairobi,18-24
+3733cb19a2c9,2025-06-25,SMS campaign,Nakuru,18-24
+7cd735be34d4,2025-01-27,Social media,Kisumu,18-24
+7951803fa0fb,2025-04-14,Agent referral,Kisumu,25-34
+ef225a21699b,2026-06-24,Organic,,25-34
+79e85ae38091,2025-08-19,SMS campaign,Mombasa,35-44
+21a06c101355,2025-04-19,Agent referral,,35-44
+8652e7339a75,2025-03-14,SMS campaign,Meru,45+
+dcb01555e177,2025-12-18,Social media,Kiambu,35-44
+a9d3520a591c,2026-02-15,Agent referral,Nairobi,45+
+3401c019c459,2025-07-10,SMS campaign,Eldoret (Uasin Gishu),45+
+2ac29e0df96c,2025-02-25,Organic,kiambu ,25-34
+7b66c9ee598d,2025-07-11,SMS campaign,Nakuru,18-24
+7c08979afe16,2025-12-26,Agent referral,Nakuru,18-24
+b82f091d67fa,2025-03-03,SMS campaign,Kirinyaga,25-34
+ac64d43c3a6e,2025-05-25,Agent referral,Kakamega,25-34
+dffbe4e42943,2025-01-02,Employer/SACCO,Nairobi,18-24
+431c6820651c,2025-09-12,Social media,Eldoret (Uasin Gishu),35-44
+a71b481685bd,2025-04-03,Organic,Nakuru,35-44
+81c05d6f5211,2025-04-18,Agent referral,Eldoret (Uasin Gishu),25-34
+1f369d0d126b,2025-03-03,Agent referral,Nairobi,25-34
+de7232e0aa04,2026-01-30,Social media,Kakamega,18-24
+e06afd8b5938,2025-09-22,Organic,Kirinyaga,25-34
+91f76e09542a,2026-05-28,Employer/SACCO,Kakamega,18-24
+d11a8a39a795,2025-08-02,SMS campaign,Mombasa,25-34
+57660c3204d5,2025-04-30,Social media,Eldoret (Uasin Gishu),25-34
+35725658338a,2025-04-21,Agent referral,Kiambu,18-24
+73b5fc9c87fd,2026-05-30,SMS campaign,Machakos,25-34
+84e99c858a55,2025-11-15,Social media,Nairobi,25-34
+1983e3051b9c,2025-06-25,Employer/SACCO,Kiambu,25-34
+0919f0454211,2025-12-20,Social media,Mombasa,45+
+7d6280d631a6,2025-10-29,Organic,,18-24
+7245f6f32770,2025-03-03,Organic,Nairobi,45+
+900fecbfd73b,2026-01-14,Agent referral,Nairobi,18-24
+d57ede9561cf,2025-03-06,Social media,Machakos,18-24
+00ede9046f71,2025-04-18,Organic,Machakos,45+
+3faa9ae07cb8,2026-01-21,Social media,Meru,35-44
+27fa8553b70e,2025-08-29,SMS campaign,Machakos,25-34
+84789051c8d6,2025-04-30,Organic,Eldoret (Uasin Gishu),35-44
+dcba79745327,2025-02-06,Agent referral,Mombasa,25-34
+8a596b94d40e,2025-11-17,Organic,Machakos,35-44
+feea5dd582e4,2026-01-12,Social media,Kisumu,18-24
+7caffc7d0ac8,2025-04-20,SMS campaign,Mombasa,35-44
+d3af0394e0a9,2025-08-13,Social media,Machakos,45+
+5a2dcfcf3eb2,2025-07-05,SMS campaign,Eldoret (Uasin Gishu),35-44
+92314c770c3e,2026-04-27,Agent referral,mombasa ,35-44
+c1cc7ff4e28d,2026-03-04,Agent referral,Eldoret (Uasin Gishu),25-34
+9d84e1a060e1,2025-05-28,Social media,Kiambu,25-34
+c06135b4d5be,2025-10-05,Social media,Kirinyaga,25-34
+07fb291ea593,2026-05-14,SMS campaign,Machakos,35-44
+9e1a7dd53a86,2025-07-06,Agent referral,Eldoret (Uasin Gishu),25-34
+d1b138da0a0b,2025-03-18,Agent referral,Nakuru,25-34
+20297a95d470,2025-06-11,Agent referral,Kisumu,35-44
+4b512cd789e0,2025-11-24,Social media,Kisumu,18-24
+374252e9c055,2026-06-20,Agent referral,Meru,35-44
+cac1f3ae84b8,2025-06-16,Agent referral,Nakuru,35-44
+c167b01cc9b5,2025-02-01,SMS campaign,machakos ,18-24
+fde4f73e120a,2025-04-09,Organic,Nakuru,18-24
+09ff4620f389,2025-08-11,SMS campaign,Eldoret (Uasin Gishu),35-44
+b3ffc2c838db,2025-02-20,Social media,Kiambu,18-24
+5c9a81521c63,2025-01-19,Organic,Kirinyaga,45+
+e0d5f7f34ca5,2025-12-21,SMS campaign,Machakos,18-24
+2d6ad035763f,2026-03-22,SMS campaign,Kakamega,18-24
+b4aadb16dc36,2025-05-06,Agent referral,Meru,18-24
+55c3993b19de,2025-10-10,Agent referral,Kakamega,35-44
+ced1edd32d79,2025-11-06,Social media,Nairobi,25-34
+0cfffc6ced3e,2025-12-27,Agent referral,Machakos,35-44
+682d93f146ed,2026-06-13,SMS campaign,Machakos,45+
+0aa46298b328,2026-04-24,Social media,Kirinyaga,25-34
+1a020b5ff139,2025-06-20,Agent referral,Nakuru,18-24
+c9cf937d35ec,2026-06-11,Agent referral,Nairobi,18-24
+da58e4bbede0,2025-01-19,Agent referral,Meru,35-44
+e06b2351a681,2026-06-04,Social media,Meru,18-24
+348fb075b831,2025-03-19,Agent referral,Nairobi,35-44
+0a91820babbf,2025-03-03,SMS campaign,Eldoret (Uasin Gishu),35-44
+0daf69eda585,2025-03-06,Social media,Eldoret (Uasin Gishu),25-34
+38173809c8db,2025-03-07,SMS campaign,Mombasa,25-34
+acae2980622b,2025-09-08,Employer/SACCO,Eldoret (Uasin Gishu),45+
+3b8f21debb3d,2025-12-12,Organic,Meru,35-44
+246b30b9f21d,2026-02-07,SMS campaign,Nakuru,25-34
+7d146e8fc027,2025-01-09,Social media,Machakos,25-34
+40ed5afc3304,2025-06-10,SMS campaign,Kakamega,25-34
+d0528d30d7c3,2025-03-13,Employer/SACCO,Kirinyaga,25-34
+55dbcb0c607c,2025-03-20,Social media,Mombasa,45+
+b2eb5831ce9f,2026-02-08,Agent referral,Kisumu,25-34
+565a4107b601,2025-12-13,Organic,Mombasa,35-44
+e6e8d2c9f59e,2025-04-24,Agent referral,Nakuru,18-24
+aa744f86357a,2025-06-12,Organic,Kiambu,35-44
+fdc0d0621a51,2026-05-15,Agent referral,kisumu ,25-34
+1707302096c6,2025-11-07,Agent referral,Eldoret (Uasin Gishu),35-44
+098273e78758,2025-05-09,Organic,Kakamega,18-24
+613b937f79aa,2026-05-20,SMS campaign,Kisumu,35-44
+4ac56282ed84,2025-04-18,SMS campaign,Meru,25-34
+c38ddfd22f8c,2025-06-07,Organic,Nakuru,25-34
+8e5a38e324c2,2026-01-10,Organic,Kiambu,25-34
+d8bacf887ada,2025-10-04,Social media,,25-34
+4dd636f3a1b3,2025-02-07,Employer/SACCO,Kisumu,25-34
+04489319ca00,2026-03-12,Social media,Meru,18-24
+3ad5bf92ff1e,2025-05-04,Agent referral,Eldoret (Uasin Gishu),25-34
+1cb10ea162ae,2026-01-09,Organic,Eldoret (Uasin Gishu),25-34
+0f5ebc15a26f,2025-06-30,Social media,,25-34
+86c41f0d866d,2026-02-10,Organic,Kisumu,35-44
+b6a80f32d22c,2026-04-30,Agent referral,Kakamega,25-34
+08507314420e,2026-02-22,Agent referral,Nakuru,18-24
+9c9fe84d4664,2026-05-13,Agent referral,Nairobi,35-44
+a54f1c1f171a,2025-10-19,SMS campaign,Kakamega,25-34
+792ae0ea786e,2025-02-05,Organic,Nairobi,25-34
+df87946c3852,2025-10-17,Social media,Meru,45+
+68d2c302896d,2025-09-07,Agent referral,Kisumu,35-44
+9cd85ef5d7ac,2026-01-24,Social media,Nairobi,25-34
+058cabc88501,2025-05-15,Social media,Kisumu,25-34
+3626aca245cc,2026-01-12,SMS campaign,Kiambu,35-44
+ec497337f586,2025-08-27,SMS campaign,Eldoret (Uasin Gishu),35-44
+b02c3a096a19,2025-12-28,Agent referral,Mombasa,18-24
+6fca872fefc2,2025-08-15,Social media,Nakuru,25-34
+429b6f2f6dad,2025-07-26,SMS campaign,Kisumu,35-44
+7e40abddbcba,2025-04-26,Social media,Kiambu,35-44
+a7f3a665654c,2026-03-24,Social media,Meru,18-24
+1b9d507c10b9,2025-02-07,SMS campaign,Kisumu,25-34
+ddc067535831,2025-05-08,Social media,Meru,25-34
+cb5db80fca22,2025-08-19,Agent referral,Kirinyaga,18-24
+0c65f58b3883,2025-03-26,Agent referral,Nairobi,25-34
+e710a0df8878,2026-05-11,Organic,Nakuru,25-34
+259771218c86,2025-07-06,Agent referral,Meru,18-24
+130d6ed7e279,2025-05-11,Organic,Meru,25-34
+1b3a2e440109,2025-05-18,Social media,Machakos,35-44
+b18553ca07b9,2025-04-14,Social media,Nakuru,35-44
+72bdf544d04a,2025-12-25,Organic,Machakos,35-44
+d5602cce8670,2025-09-17,Social media,Machakos,45+
+1e58e0bcc05d,2025-05-05,Agent referral,Machakos,45+
+693e436bcbba,2026-04-17,Agent referral,Eldoret (Uasin Gishu),25-34
+2567d28a40e8,2025-12-21,SMS campaign,Eldoret (Uasin Gishu),18-24
+5ae1e654585c,2025-08-06,Social media,Kakamega,35-44
+078b1d437d49,2025-10-05,Organic,Kakamega,25-34
+01b73225c27f,2025-12-21,Social media,Eldoret (Uasin Gishu),25-34
+ef67b2a9ce91,2025-03-24,Social media,Kisumu,45+
+85bff2d8f405,2026-03-13,Social media,Kirinyaga,25-34
+a4f56524c0d1,2025-05-20,Agent referral,Eldoret (Uasin Gishu),45+
+383354bc871a,2025-01-16,Organic,Kiambu,25-34
+2473b663c10e,2025-10-09,Agent referral,Nakuru,18-24
+b9a597c254d0,2026-04-19,Employer/SACCO,Nairobi,35-44
+de5f5052ae11,2026-01-31,Agent referral,Meru,35-44
+7b9b4b1ba9c4,2025-06-16,SMS campaign,Kakamega,25-34
+6ad8ebf7586b,2025-08-04,Agent referral,Nairobi,25-34
+895697693b3f,2025-11-18,Organic,Nakuru,18-24
+b99f7939830b,2025-05-06,Agent referral,Kirinyaga,18-24
+00031df16441,2026-03-19,SMS campaign,Machakos,18-24
+170ac576fa45,2025-06-09,Employer/SACCO,Machakos,18-24
+ef56f8332e69,2025-04-28,SMS campaign,Nakuru,25-34
+43e5bbd18d93,2025-02-21,Agent referral,Nakuru,25-34
+e9a395d41566,2026-01-10,Organic,Kirinyaga,18-24
+6f9ce19f42b0,2025-01-14,Social media,Kisumu,25-34
+447c63eab576,2026-03-11,Agent referral,Kirinyaga,18-24
+22b566ddc1ad,2026-06-10,Social media,Kisumu,18-24
+99d58025d1e9,2025-03-02,Organic,Nairobi,45+
+b9357e66bfe2,2025-02-22,Social media,,45+
+b31a5adc9803,2026-05-20,Organic,Machakos,35-44
+781f707e0165,2025-03-09,Organic,Kisumu,18-24
+525a9fa9c0fd,2025-08-09,Social media,Kirinyaga,35-44
+13450e9eae54,2026-04-16,Social media,Kirinyaga,18-24
+8e0a079f052b,2025-03-17,Organic,Nairobi,25-34
+789ec962760e,2025-12-25,Social media,Eldoret (Uasin Gishu),35-44
+591585efc698,2025-07-26,Agent referral,Kirinyaga,25-34
+bf164b6968fd,2025-08-24,Social media,Kakamega,45+
+7e9ee818428c,2026-05-18,Organic,nakuru ,35-44
+30ab91272615,2025-12-17,Social media,Machakos,25-34
+630a2f3907a5,2025-06-22,Agent referral,Nakuru,18-24
+873e4df998f1,2026-05-20,Agent referral,Mombasa,35-44
+bd6dda9aa5cc,2025-11-10,Agent referral,Nakuru,25-34
+f6797b9b5a23,2025-02-23,Employer/SACCO,Meru,18-24
+8032fac89a62,2025-08-01,SMS campaign,Kisumu,18-24
+ebb580da7981,2025-05-12,Organic,Meru,45+
+51ddd703f6e5,2025-12-13,Organic,Kiambu,18-24
+38706d14cc59,2026-04-10,Social media,Machakos,45+
+b1e2e13571a3,2025-01-22,Organic,Machakos,25-34
+8ea3bc662383,2026-02-26,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+8505826e16cb,2026-05-10,Organic,Kiambu,25-34
+04642a15cfa1,2026-06-21,Organic,Nairobi,35-44
+718a4cc9e049,2025-12-24,Social media,Kiambu,25-34
+1e4854dfa5f5,2025-06-19,Organic,Machakos,18-24
+85cdbcae49e6,2025-03-20,Agent referral,Mombasa,18-24
+2e27be4be56d,2026-05-26,Organic,Eldoret (Uasin Gishu),35-44
+577de638a9ad,2025-08-11,Social media,Eldoret (Uasin Gishu),25-34
+b7e1a49c3480,2025-07-05,SMS campaign,Nakuru,25-34
+0e8183cf6ace,2026-02-01,Organic,Nairobi,18-24
+949ad8c2c3d4,2026-01-22,SMS campaign,Nairobi,25-34
+900d75d1fcd9,2026-03-14,Agent referral,Kisumu,35-44
+a2f8ccd46a1a,2026-04-22,Organic,Kisumu,18-24
+7959eb10eb6f,2026-04-19,Employer/SACCO,Kisumu,45+
+3d2a68816aaf,2025-04-03,SMS campaign,Kiambu,35-44
+2864000f5773,2025-04-02,Organic,Kirinyaga,25-34
+12fc40bb4169,2025-04-22,Organic,Mombasa,35-44
+ecf725d52918,2025-12-05,Organic,Nairobi,25-34
+55f26143f0fb,2025-11-10,Social media,Kiambu,25-34
+bd5653e8692c,2026-04-08,Social media,Kakamega,18-24
+0accd100d30d,2026-04-01,Organic,Meru,45+
+0984e9c1a4f6,2026-03-16,Employer/SACCO,Machakos,25-34
+c69e82a407b7,2025-02-12,Agent referral,,35-44
+9ea5dcd91968,2026-01-11,Agent referral,Machakos,18-24
+d6c736551c86,2026-04-05,Social media,Nairobi,25-34
+c35b8112340d,2026-06-15,Organic,Mombasa,45+
+911292f17cc5,2025-07-05,Organic,Mombasa,25-34
+d1f0de35dc98,2026-02-24,SMS campaign,Mombasa,18-24
+a32e8d89b38a,2025-08-08,Agent referral,Nakuru,35-44
+e11c0f16ee98,2025-03-28,Social media,Nairobi,18-24
+b9c4c27c7f55,2025-07-03,Organic,Meru,35-44
+4c3593d1c6f2,2025-05-16,Social media,Machakos,45+
+013f67bbc9b2,2026-05-08,Agent referral,Kiambu,18-24
+6685243d3512,2025-04-05,Social media,Mombasa,25-34
+d33fb2c78eae,2025-03-12,Organic,Meru,45+
+410120106a5e,2025-11-10,Social media,,45+
+10e788418c1a,2025-11-07,Agent referral,Kakamega,25-34
+32faa9560406,2025-10-30,Social media,Machakos,25-34
+e4d3046ce876,2025-03-21,Employer/SACCO,Kisumu,25-34
+7b01c795b1be,2025-09-27,Social media,Mombasa,18-24
+bb9d0fcfa731,2026-05-17,Social media,Kiambu,25-34
+87638aadf64d,2025-02-18,Agent referral,Meru,25-34
+caf48fddeae1,2026-03-07,Social media,Kirinyaga,25-34
+a1e05df7c7f9,2025-03-09,Organic,Nairobi,25-34
+3ae49fcef7d4,2025-05-07,Organic,Kirinyaga,35-44
+5ddc0d31cec4,2026-04-30,Social media,Kirinyaga,18-24
+f255bca28adc,2025-06-10,Organic,Nakuru,18-24
+d1a0f32acbf1,2025-10-10,Social media,Kakamega,18-24
+e0028d945cfb,2025-07-26,Organic,Nakuru,18-24
+50c77942556b,2025-11-28,Agent referral,Kisumu,45+
+d7038f00ba23,2025-08-07,Social media,Kiambu,25-34
+93304b17f249,2025-08-28,Organic,Kiambu,18-24
+f993ea9cface,2026-03-18,Employer/SACCO,Kiambu,45+
+67178ebf50c8,2025-10-27,Organic,Eldoret (Uasin Gishu),18-24
+27906426580b,2025-11-01,SMS campaign,Nakuru,25-34
+e9c4f4f0c0bd,2026-03-12,Organic,Kisumu,35-44
+d41c700a57f0,2025-08-20,Organic,Mombasa,35-44
+9bdf53a04554,2026-03-21,Social media,Mombasa,18-24
+922fe6db548d,2026-01-24,Social media,Eldoret (Uasin Gishu),35-44
+b051dd22fc13,2026-04-23,SMS campaign,Kirinyaga,25-34
+e7e92f8fc0d4,2025-09-05,SMS campaign,Machakos,25-34
+952c3e28135c,2025-10-29,Organic,Meru,18-24
+edb02d71efb4,2025-03-11,Social media,Eldoret (Uasin Gishu),35-44
+9285740caaad,2025-03-02,Agent referral,Mombasa,25-34
+94ced2bcaa65,2025-02-28,Agent referral,Nairobi,35-44
+9888aab91f15,2025-12-08,Organic,Kisumu,45+
+c4e63c3b3ccd,2025-06-26,Agent referral,Kisumu,35-44
+5989b8257923,2025-06-06,Organic,Nairobi,35-44
+024f2e26103f,2025-11-22,Agent referral,Machakos,18-24
+a937389aa3f0,2025-08-04,Social media,Nakuru,18-24
+9e8b08fb07ca,2025-03-14,Organic,Machakos,25-34
+d50e9ce7850d,2025-10-29,Social media,Kisumu,18-24
+187000351af2,2025-10-25,Organic,Nairobi,35-44
+24c63c438546,2025-03-17,Agent referral,Mombasa,35-44
+65f7817903d3,2025-05-26,SMS campaign,Kirinyaga,25-34
+fbc405b57b79,2025-05-09,SMS campaign,Kirinyaga,18-24
+6dd3b782bf95,2026-01-11,Organic,Kirinyaga,35-44
+6459ced289af,2025-05-15,Agent referral,Kakamega,25-34
+00f7344fe90e,2025-01-16,Social media,Kiambu,25-34
+6f3ee6f3c9f8,2025-05-25,SMS campaign,Machakos,25-34
+c46db5ae2f13,2025-09-11,Employer/SACCO,Mombasa,18-24
+65887069ea10,2026-02-20,Organic,Kirinyaga,35-44
+dfab1bd6aa72,2025-01-29,Organic,Kiambu,18-24
+0ffd6b7a07cc,2026-04-21,SMS campaign,Eldoret (Uasin Gishu),25-34
+ec35d8e9e8e6,2025-06-28,SMS campaign,Kakamega,18-24
+b4e87121acfd,2025-07-05,Organic,Kirinyaga,18-24
+f36fe25400f5,2025-01-09,Organic,Nakuru,18-24
+5275b3e39fd9,2025-05-30,Organic,Kakamega,18-24
+9e631200ee31,2025-09-11,Organic,Nakuru,35-44
+f30b302c73d7,2025-12-05,Organic,Eldoret (Uasin Gishu),35-44
+ba8e050d755d,2026-02-19,Agent referral,,18-24
+dd12794a2dff,2025-10-10,Social media,Mombasa,18-24
+ad755841de05,2025-02-24,Employer/SACCO,Nairobi,35-44
+b37db59c42fc,2025-07-31,SMS campaign,Kirinyaga,18-24
+0cbf7cfc6669,2026-02-02,Agent referral,Kakamega,25-34
+e0aaa2379bb7,2025-12-12,SMS campaign,Nairobi,18-24
+7097555d527e,2025-11-12,SMS campaign,Kakamega,25-34
+5f233ef16647,2025-10-02,Organic,Meru,45+
+e01a0c30a364,2025-09-30,Organic,Nairobi,18-24
+6e1e3cbeac2f,2026-06-21,Agent referral,Nairobi,45+
+2975cd1f2bdb,2025-11-20,Social media,Kakamega,35-44
+3197b5fb2221,2025-11-19,Agent referral,Eldoret (Uasin Gishu),45+
+95ac76d2a5a0,2025-07-01,Organic,Mombasa,35-44
+39b3a9ef77f8,2025-09-22,Agent referral,Kakamega,35-44
+d94ecdf0df53,2026-01-19,SMS campaign,Eldoret (Uasin Gishu),25-34
+5fa4958157c8,2026-04-09,SMS campaign,Kiambu,35-44
+b2f4f1cb00b3,2026-02-26,SMS campaign,Kiambu,18-24
+d780eddca8ca,2025-12-24,SMS campaign,Kisumu,35-44
+cedb3b4bfee5,2026-02-25,Organic,Nakuru,25-34
+370b254de1a0,2025-01-18,SMS campaign,mombasa ,18-24
+fb2ebc03592c,2025-05-26,Agent referral,Eldoret (Uasin Gishu),18-24
+251d559ce3ea,2025-05-12,Social media,Kakamega,18-24
+b7e3dedf0acc,2025-12-20,SMS campaign,Kiambu,25-34
+63901617d51a,2026-02-11,Social media,Kiambu,18-24
+6f68c1320fa2,2025-03-21,Organic,Mombasa,18-24
+756b2534f251,2025-04-15,Social media,Eldoret (Uasin Gishu),18-24
+3d06b39a5819,2025-09-25,Organic,Kakamega,25-34
+e05dd03c5699,2026-06-07,Agent referral,Nairobi,18-24
+2dabaf3371ae,2025-01-02,Organic,Kisumu,18-24
+3259800d108b,2026-04-20,Agent referral,Machakos,25-34
+0b94a8271d41,2025-04-15,SMS campaign,Nairobi,25-34
+4d83f49a433b,2025-05-25,Social media,Kisumu,18-24
+a4b4d3d16ad6,2025-12-08,SMS campaign,Kakamega,45+
+8ec38135eb36,2026-01-29,Agent referral,Nairobi,25-34
+a87fa4edecb4,2026-04-18,Organic,Kirinyaga,18-24
+15ec880f469e,2025-01-03,SMS campaign,Nakuru,25-34
+902138e15b20,2025-01-27,Employer/SACCO,Nakuru,35-44
+648d78e70f36,2025-09-16,Organic,Kisumu,25-34
+c98bb11caf45,2025-10-29,SMS campaign,Kisumu,18-24
+4031e063b840,2025-05-21,Organic,Machakos,25-34
+99e73d2202bf,2025-12-10,Agent referral,Nairobi,25-34
+f17e7fde4d16,2025-05-24,SMS campaign,Mombasa,25-34
+6fada95e2487,2026-05-19,Social media,Kisumu,45+
+e4ae8200e294,2025-04-06,Organic,Meru,45+
+2fe8ea6631de,2025-12-20,Agent referral,,25-34
+a83c61fc4a10,2025-10-14,Social media,Nairobi,18-24
+ec38e39c355d,2025-02-25,SMS campaign,Eldoret (Uasin Gishu),25-34
+88435f3aec29,2025-11-23,Social media,Kiambu,45+
+263433cb6b4c,2025-03-21,Agent referral,Kirinyaga,45+
+0ead6b0b14a7,2025-10-19,Social media,Nairobi,18-24
+aa028f32b2ba,2025-12-10,Organic,Meru,18-24
+393cad2c02f3,2025-02-08,Agent referral,Meru,18-24
+eb35b8bd7682,2025-04-27,Social media,Kakamega,35-44
+c682f7e345f7,2025-06-09,Employer/SACCO,Kakamega,25-34
+77ea7a6c2b73,2026-05-17,Employer/SACCO,Nakuru,25-34
+e3991adbbd00,2025-04-30,Agent referral,Kirinyaga,25-34
+5084a6633d59,2026-05-13,SMS campaign,Kakamega,18-24
+0e2c7b3ca1fc,2025-10-16,Agent referral,Kirinyaga,35-44
+95688d243783,2026-05-28,Employer/SACCO,Meru,25-34
+7524d2cc2d06,2026-03-25,Social media,Kiambu,18-24
+6326ca58d82d,2025-06-08,Social media,Kakamega,35-44
+d5357257be6e,2025-10-30,Social media,Nairobi,25-34
+c4cd3b105644,2026-01-23,SMS campaign,,35-44
+b98124ebe67c,2025-02-12,Agent referral,Meru,35-44
+fd961a1150f9,2025-12-25,Organic,,18-24
+429fc49f1e45,2025-09-06,Social media,Machakos,18-24
+7377cbe69ac4,2025-01-20,SMS campaign,Mombasa,18-24
+d6563eeecc35,2026-04-14,Organic,Kakamega,35-44
+38f51b2ccf9c,2025-05-24,Agent referral,Kakamega,45+
+d9aaced2a294,2026-04-18,Agent referral,Nairobi,25-34
+1386a0de930e,2025-04-22,Social media,Eldoret (Uasin Gishu),35-44
+16ed11619f8a,2025-10-20,Organic,Nakuru,35-44
+da36fa1bc604,2025-07-20,Agent referral,Meru,45+
+2f86a84d5fbc,2026-04-28,Organic,Nakuru,25-34
+e3648140b006,2026-05-30,SMS campaign,Machakos,18-24
+166ec8e2e4e0,2026-02-20,SMS campaign,Mombasa,35-44
+a0c93ffb9fd5,2026-04-02,SMS campaign,Kisumu,35-44
+09c7f6a655d7,2026-02-20,Agent referral,Kakamega,35-44
+b8162ae74d81,2025-06-08,Agent referral,Nakuru,35-44
+31991974d7cd,2026-05-13,Organic,Machakos,25-34
+ae310784203e,2025-10-14,Social media,Kakamega,25-34
+1e558e64e59d,2025-07-05,SMS campaign,Kakamega,18-24
+e16373f9eb3d,2025-04-14,Employer/SACCO,Nairobi,25-34
+3cb280a4e3c9,2026-01-19,Agent referral,Kisumu,18-24
+438811d9ddfb,2025-05-30,Social media,Machakos,18-24
+4675c038c697,2025-12-19,Social media,Kakamega,18-24
+b38b8ca90343,2025-02-05,Agent referral,,25-34
+9960721f5239,2025-12-09,Employer/SACCO,Machakos,35-44
+8b5fb52d6c14,2025-12-14,Employer/SACCO,Mombasa,25-34
+5e600330cf93,2025-10-11,Social media,Machakos,25-34
+8be325ed8c80,2025-12-21,Employer/SACCO,Kisumu,18-24
+b341ff176ea6,2026-06-21,Agent referral,Meru,25-34
+1af597188855,2026-03-29,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+631eedb2779e,2025-08-26,Organic,Mombasa,25-34
+44de96c85c4c,2026-04-16,Agent referral,Meru,45+
+01c16b4b419a,2026-05-31,SMS campaign,Kakamega,25-34
+61e330884b8c,2025-03-28,Organic,Eldoret (Uasin Gishu),25-34
+6d380a2faa6b,2025-07-13,Social media,Meru,35-44
+206d0d72a10f,2026-02-06,Social media,Nairobi,18-24
+57f079458372,2025-10-06,SMS campaign,Kisumu,25-34
+db9920443a6d,2025-03-14,Agent referral,Mombasa,18-24
+30c314225399,2025-09-13,Agent referral,Kisumu,25-34
+db80bd8758cf,2025-07-21,Agent referral,Nakuru,35-44
+b33eac05ccc3,2026-02-03,Organic,kirinyaga ,25-34
+eaf7cc69fb2f,2025-10-06,Social media,Nakuru,25-34
+57066f47f91e,2025-03-17,SMS campaign,Eldoret (Uasin Gishu),18-24
+7aec5d226a80,2025-01-27,Agent referral,Kisumu,25-34
+32ebb39d1d43,2025-06-05,Agent referral,Nakuru,45+
+273329f8c9d5,2025-03-26,SMS campaign,Meru,25-34
+662f22d6cba6,2026-04-19,Agent referral,Eldoret (Uasin Gishu),35-44
+7723297230e4,2025-05-27,SMS campaign,Nairobi,18-24
+792a727bfdda,2025-12-09,Social media,Nakuru,18-24
+db18d4c0e0db,2025-03-10,SMS campaign,Meru,25-34
+1d98efff4f5f,2025-08-27,Social media,Mombasa,45+
+ee1e135b2aab,2026-05-20,Organic,Kakamega,18-24
+7d42f835dd7c,2025-12-14,Agent referral,Kisumu,35-44
+24daf2561cda,2025-06-05,Organic,Kiambu,18-24
+4746add34c0e,2026-02-08,Social media,Kirinyaga,25-34
+c07667f79a6f,2025-09-28,Agent referral,Kiambu,25-34
+9ef2ced1ffea,2025-05-07,SMS campaign,Machakos,25-34
+752d73070dc3,2026-06-23,Agent referral,Mombasa,18-24
+7943ac000ab4,2026-05-22,Social media,Nakuru,18-24
+a1e3e8790f74,2025-11-02,Organic,Eldoret (Uasin Gishu),35-44
+7098c938f9d3,2025-01-18,Organic,Kisumu,25-34
+62ff0eabe447,2025-08-11,SMS campaign,Nakuru,18-24
+6384a389935a,2025-10-05,Employer/SACCO,Meru,25-34
+4f6ee828832e,2026-05-18,Social media,Kisumu,18-24
+ce8fe2bb80d1,2026-01-31,Agent referral,,25-34
+1614f252c10a,2025-05-01,Organic,Eldoret (Uasin Gishu),25-34
+2e7a6d698812,2025-10-03,Agent referral,nairobi ,18-24
+9de99b2a098a,2025-04-07,Agent referral,Nairobi,25-34
+7a3889cf460e,2025-09-13,Agent referral,Meru,25-34
+e12a8df3d15a,2025-10-17,Social media,Kisumu,45+
+8f9a3bfc3661,2025-10-03,Social media,Mombasa,35-44
+05ce5d344b81,2025-08-19,Social media,Kiambu,25-34
+1b7ad0fb3a05,2025-08-25,SMS campaign,Kirinyaga,35-44
+685614886f5e,2026-03-07,Organic,Kirinyaga,18-24
+e3356e3bf215,2025-10-01,Employer/SACCO,Kirinyaga,25-34
+e14c22ea8653,2025-01-23,Agent referral,Mombasa,18-24
+38111297d017,2026-02-05,Agent referral,Meru,18-24
+d479cc0de204,2025-11-30,SMS campaign,Nairobi,25-34
+d081d70dc302,2026-01-11,Agent referral,Kirinyaga,18-24
+061aaccea456,2026-01-19,Social media,Kisumu,25-34
+b4bced2ad2b5,2025-04-04,SMS campaign,Kiambu,25-34
+769cd301ad70,2026-06-09,Organic,Eldoret (Uasin Gishu),18-24
+0da7720b2192,2026-06-19,Agent referral,Nakuru,25-34
+a1c18e62e97b,2025-03-20,SMS campaign,Eldoret (Uasin Gishu),25-34
+b8ada07f0925,2025-04-29,SMS campaign,Kisumu,35-44
+01da7a6c777e,2025-05-13,Organic,Mombasa,35-44
+a7fdb613e888,2026-06-06,Social media,Kakamega,25-34
+8fa456dfb564,2026-05-19,Organic,Kiambu,35-44
+92b201255c40,2025-05-24,Organic,Kiambu,25-34
+e5c4c5933291,2025-12-07,Agent referral,Kakamega,18-24
+e0f42667e620,2025-05-12,SMS campaign,Kakamega,25-34
+e6f005f9a028,2025-01-21,SMS campaign,Eldoret (Uasin Gishu),18-24
+374a0ed40f6d,2025-05-05,Social media,Machakos,18-24
+e722219e984e,2025-02-11,Social media,Eldoret (Uasin Gishu),18-24
+cd5d53ca8979,2026-04-03,Social media,Kisumu,35-44
+fd5c235ad468,2026-03-01,Organic,Kiambu,45+
+d92424fbde75,2025-04-10,Agent referral,Kakamega,45+
+8e6926b5a69d,2025-11-03,SMS campaign,Meru,25-34
+75b70e07d831,2025-04-21,Agent referral,Eldoret (Uasin Gishu),25-34
+e1ca4ea04cde,2025-11-02,SMS campaign,Kakamega,35-44
+44c8634f114e,2026-04-29,SMS campaign,Mombasa,25-34
+6297f4d1c1de,2026-04-21,SMS campaign,Nairobi,25-34
+68d719fbd784,2026-03-26,SMS campaign,Kirinyaga,18-24
+1d2d10d1b42f,2025-05-11,Social media,Kisumu,25-34
+0f331d9b7852,2025-04-14,Social media,Kakamega,25-34
+0de35b0c95f9,2025-03-28,Organic,Mombasa,25-34
+b4940e58190d,2025-03-10,Agent referral,Eldoret (Uasin Gishu),18-24
+830d980a56f2,2025-11-28,Organic,Machakos,35-44
+e51a4cd7552e,2025-12-22,SMS campaign,Mombasa,25-34
+67c43065e3ad,2026-04-22,Organic,Nairobi,18-24
+08475d20931c,2025-02-18,Social media,Eldoret (Uasin Gishu),25-34
+e82603fa76cd,2025-05-24,SMS campaign,Kakamega,45+
+021468702f3e,2026-01-29,Agent referral,Nairobi,25-34
+6d9235a1ee3f,2026-01-03,Employer/SACCO,Nairobi,25-34
+593e29ad88ab,2025-08-19,SMS campaign,Kakamega,25-34
+af5ce8527395,2025-03-24,SMS campaign,Kiambu,45+
+557d811b09e3,2025-09-19,Organic,Machakos,25-34
+968069f9fd74,2025-04-03,Social media,Kisumu,18-24
+038bd53fc64a,2025-10-17,SMS campaign,Nakuru,25-34
+080f8b2a0555,2026-05-02,Organic,Kirinyaga,35-44
+92f0d424482a,2025-04-16,Agent referral,Kisumu,18-24
+d99464893387,2025-03-05,Employer/SACCO,Kirinyaga,18-24
+9f4fb46675a6,2026-02-03,Organic,Kakamega,18-24
+73194613499f,2025-01-14,Employer/SACCO,Machakos,25-34
+85315b0c047a,2026-06-16,Organic,Meru,25-34
+53db319e000e,2026-02-23,Social media,Kirinyaga,25-34
+36c8385f2d6a,2025-08-06,SMS campaign,Machakos,18-24
+7d7c4bff3b10,2025-07-15,Agent referral,Kirinyaga,35-44
+dbe708714128,2025-07-28,Organic,Kiambu,18-24
+fc3ffaffcfb1,2025-08-03,Agent referral,Machakos,35-44
+ac4cc0438f1f,2026-03-30,Organic,Meru,18-24
+037ef61af042,2026-03-08,Agent referral,Kakamega,45+
+5f7fe1aeec97,2025-04-21,Agent referral,Mombasa,25-34
+367209f2230d,2025-04-08,Agent referral,machakos ,25-34
+81f41347fda9,2025-10-19,Organic,,18-24
+72c9b839c53d,2025-12-18,Agent referral,Machakos,18-24
+da7d12f8cede,2026-01-28,Agent referral,Nairobi,35-44
+f75655944fec,2025-06-19,Agent referral,Kirinyaga,25-34
+aba46cb18ca0,2025-09-18,Social media,Kakamega,35-44
+bfab2426b9f8,2025-02-26,Employer/SACCO,Kakamega,25-34
+bd88ab44090e,2025-09-04,Social media,Kisumu,25-34
+20a19ba4f8fb,2026-01-07,Social media,Kirinyaga,35-44
+45353657b80d,2025-06-14,Agent referral,Meru,25-34
+aa7272d5cbe3,2025-06-22,Agent referral,Kakamega,35-44
+2e4ff8e5235e,2025-09-07,Social media,Nakuru,25-34
+6ff3958e7195,2026-04-13,Agent referral,Meru,25-34
+377bfd155d4a,2025-11-23,Agent referral,Meru,35-44
+dae3763dfc06,2026-05-12,Agent referral,Mombasa,18-24
+50891cdfca48,2025-02-03,Social media,Nairobi,18-24
+f06dd06d01f3,2026-04-04,Organic,Nairobi,18-24
+36b95aa53d68,2025-01-24,Agent referral,Mombasa,25-34
+c1c6cb31a5d5,2025-06-24,SMS campaign,Machakos,25-34
+efae952252d3,2025-08-19,SMS campaign,Nakuru,18-24
+ce470e76dd1d,2025-05-08,Organic,Kiambu,18-24
+75e3ebb744ec,2026-06-19,Agent referral,Nairobi,25-34
+b16cc760a864,2026-04-28,Organic,Kiambu,18-24
+baa72bcdcaf1,2025-11-05,Organic,Machakos,18-24
+c7d094cb0634,2025-09-02,Employer/SACCO,Kakamega,18-24
+dc8633172372,2026-02-16,Organic,Nakuru,35-44
+d438cae22cbd,2026-01-18,Agent referral,Eldoret (Uasin Gishu),35-44
+bffecb52f260,2025-09-17,Employer/SACCO,Kirinyaga,18-24
+d7fef2c97bc4,2026-03-23,Organic,Nakuru,18-24
+3969511d5aa7,2025-04-15,Agent referral,Kiambu,18-24
+82f26c9615ae,2025-05-30,Agent referral,Eldoret (Uasin Gishu),25-34
+644de4f7fe3f,2025-01-10,Employer/SACCO,Meru,25-34
+be1d3c712e73,2025-03-06,Agent referral,Nairobi,45+
+05bbe02df22c,2025-04-18,Organic,Kisumu,35-44
+064eddc6cd9c,2025-12-04,Social media,Eldoret (Uasin Gishu),25-34
+61c8ade58169,2026-04-07,Organic,Eldoret (Uasin Gishu),18-24
+7db9805f5154,2025-11-15,Agent referral,Kakamega,25-34
+aefa2c9d9c3a,2025-08-29,Organic,Kiambu,45+
+68938f60ce6c,2025-05-26,SMS campaign,Nairobi,18-24
+2969e4dfc741,2025-02-24,Employer/SACCO,,35-44
+196270639580,2025-11-12,Agent referral,Meru,18-24
+84fcc2e04875,2025-03-18,Agent referral,Meru,35-44
+77e3554f3a63,2026-03-03,Agent referral,Meru,18-24
+916daf5e8fe6,2025-08-09,Agent referral,Kirinyaga,25-34
+9f27c42b33e8,2025-07-09,Employer/SACCO,Mombasa,18-24
+7ff2657b0063,2025-01-15,Agent referral,Kisumu,25-34
+dbb5358f2481,2025-05-11,Agent referral,Meru,25-34
+f0e8a89679dc,2025-01-08,Organic,Nakuru,25-34
+d4997a077e5f,2026-01-27,Agent referral,Machakos,25-34
+2111d249e465,2025-09-22,Agent referral,Nairobi,18-24
+d11b0f2908a4,2026-03-01,SMS campaign,Kirinyaga,35-44
+129e64715fdc,2025-11-02,Social media,,18-24
+9fbdc7e5e602,2026-05-31,Organic,Kisumu,25-34
+c9d67d4d2272,2026-02-28,SMS campaign,Nairobi,18-24
+8e6666bedce7,2025-03-21,Social media,Kisumu,25-34
+7914f191e444,2025-03-04,SMS campaign,Nairobi,25-34
+2bf19f89af4e,2026-04-26,Organic,Kiambu,45+
+a268f7282bbf,2025-05-26,Social media,Mombasa,25-34
+5b268068d060,2026-02-18,Organic,Kisumu,18-24
+445c376dc62c,2025-12-06,Social media,Eldoret (Uasin Gishu),35-44
+d94ee8526f90,2026-01-15,SMS campaign,Nakuru,18-24
+d1c7b3d2a8b7,2025-05-25,Organic,Kiambu,18-24
+018aeb42df77,2025-06-19,Agent referral,Kakamega,25-34
+c4e2935a87ff,2025-10-27,Social media,Kakamega,35-44
+0d2c814a1ce1,2025-01-12,Agent referral,Machakos,45+
+de5cc23169af,2025-06-18,Organic,,45+
+b19adb6f31d3,2025-10-02,SMS campaign,Machakos,18-24
+15a55f76cbe4,2025-04-21,Social media,Nairobi,18-24
+37b774bfdcdc,2025-06-04,Agent referral,Kakamega,35-44
+5f2b96adcbb8,2026-06-16,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+c8a27b4b3925,2025-06-06,Social media,Nairobi,25-34
+c4172daf682a,2026-05-03,Social media,Kiambu,45+
+1c0e32f461ec,2026-05-16,Agent referral,Kisumu,18-24
+3c6a97083d97,2025-12-30,SMS campaign,Eldoret (Uasin Gishu),25-34
+f2597333026c,2025-03-24,Social media,Kiambu,35-44
+1ebcc7106535,2025-04-22,Organic,Nairobi,25-34
+5fe52e5d2e66,2026-05-20,SMS campaign,Kirinyaga,45+
+7b8c5f079b13,2025-01-01,Agent referral,Nairobi,25-34
+dc2f1534c81e,2025-09-30,SMS campaign,Mombasa,25-34
+8f274082f28f,2025-11-18,Agent referral,Kisumu,35-44
+45e98748c5e7,2026-03-29,Agent referral,Machakos,35-44
+c7c56b354830,2026-04-29,SMS campaign,Kirinyaga,45+
+474772ee239e,2025-06-03,Agent referral,Nairobi,25-34
+6ae1edfe22cd,2025-09-29,Organic,Machakos,25-34
+2c2ae11ce445,2025-12-09,SMS campaign,Eldoret (Uasin Gishu),25-34
+348e3b245355,2026-06-06,Agent referral,Mombasa,18-24
+1b067d015e2c,2025-10-28,Employer/SACCO,Eldoret (Uasin Gishu),45+
+b33d479b2573,2025-03-07,SMS campaign,Kisumu,45+
+448f2c532b46,2026-05-15,Agent referral,Kiambu,25-34
+0d8fe771b1a2,2025-10-04,SMS campaign,Kakamega,45+
+5146fe0f0b39,2025-04-07,Employer/SACCO,Nakuru,25-34
+a3c94c64a0de,2025-04-13,Social media,Machakos,35-44
+eea1113d7c5a,2025-04-21,Social media,Nairobi,25-34
+810845368531,2026-01-25,Social media,Kirinyaga,35-44
+dd7c23842e5e,2026-05-28,Social media,Meru,35-44
+b300cd2db5fb,2025-08-27,Agent referral,Nairobi,25-34
+7bfe61639041,2025-02-22,SMS campaign,Kakamega,35-44
+48cf8fe2cfe4,2026-04-25,Organic,Nairobi,25-34
+7abca62038fb,2025-12-09,Organic,Kirinyaga,35-44
+1035aedff3fe,2025-11-05,Agent referral,Mombasa,18-24
+c053ff37bb60,2025-02-02,Social media,Nairobi,18-24
+d59e609be7b4,2026-06-09,Agent referral,Nakuru,35-44
+cf59229149e1,2025-02-11,Social media,Eldoret (Uasin Gishu),35-44
+85dcf52f0464,2025-11-26,SMS campaign,Machakos,45+
+8e68ac1b373a,2025-11-19,Social media,Nakuru,18-24
+101f86309d88,2025-10-05,Organic,Kirinyaga,18-24
+6e7a9e3b58a9,2025-10-25,Social media,Mombasa,25-34
+b03bf27437e9,2025-08-03,SMS campaign,Machakos,35-44
+cac628768a4b,2025-11-06,Organic,,45+
+fbad5e80f2ef,2025-07-16,SMS campaign,Meru,35-44
+ce04b4ebe010,2025-09-13,Organic,mombasa ,25-34
+1c23f8683d4c,2026-01-02,Organic,Kiambu,35-44
+b4137c7a0364,2026-02-05,SMS campaign,Nakuru,18-24
+c10802888d99,2025-03-24,Social media,,45+
+12e1744d2aa4,2026-06-20,Social media,Kisumu,25-34
+5873f6d062f1,2025-02-22,Organic,Kakamega,25-34
+ef765a0d8f0a,2025-05-29,Agent referral,Meru,25-34
+73a6cb29da05,2025-07-07,Employer/SACCO,Kirinyaga,35-44
+26d2ee44efb1,2025-06-24,Social media,Kirinyaga,18-24
+fa4812a69421,2025-07-10,Organic,Nakuru,18-24
+5636208c1927,2025-06-24,Social media,Kirinyaga,35-44
+7bc805805bb6,2025-08-24,Employer/SACCO,Kirinyaga,45+
+62b74cbd5a2d,2026-02-17,Agent referral,Mombasa,25-34
+efeceb229ee0,2026-03-23,Social media,Nakuru,18-24
+ef7470113930,2025-07-07,Organic,Meru,25-34
+af6d61a21477,2025-05-20,Social media,Kakamega,18-24
+066922d674a8,2026-01-01,Social media,Nairobi,25-34
+29c80e3c2b32,2025-02-02,Organic,Machakos,18-24
+f4b9aa397504,2025-08-29,Organic,Kisumu,25-34
+ea7befbf1c2c,2025-04-29,Agent referral,Kiambu,25-34
+6ead651af211,2025-11-25,SMS campaign,Kiambu,18-24
+c7b0fba81e10,2025-02-12,Agent referral,Meru,25-34
+bf08beb3191c,2026-03-24,Agent referral,Machakos,25-34
+1f8127a1481a,2025-05-26,SMS campaign,Meru,18-24
+3b68dda84b94,2025-10-05,Agent referral,Meru,18-24
+4321cc75c02b,2025-11-06,Social media,Kiambu,25-34
+e02e835a9fe7,2025-09-14,Social media,Kirinyaga,35-44
+a767bb7b0d2e,2025-08-30,Organic,Nakuru,35-44
+5e74559beb38,2025-05-25,SMS campaign,Nakuru,25-34
+846c0ffe3978,2026-02-22,Agent referral,Nakuru,35-44
+a312dda99860,2025-10-06,Employer/SACCO,Kisumu,35-44
+904656489162,2025-04-27,Organic,Nakuru,25-34
+503c2d869af3,2025-05-22,Social media,Eldoret (Uasin Gishu),25-34
+49ae86b78908,2025-08-25,Employer/SACCO,Kisumu,18-24
+4fb296c575d4,2026-04-01,Social media,Nakuru,18-24
+92c35461cfee,2026-06-04,Social media,Machakos,25-34
+3d175d13d17f,2025-07-29,Social media,Nakuru,25-34
+b199c3e5e27d,2025-08-02,Agent referral,Mombasa,45+
+f0f346b2c583,2025-03-11,SMS campaign,Nairobi,18-24
+9e8c3718f57d,2025-10-22,SMS campaign,machakos ,25-34
+e2b8bb2e0569,2025-05-10,Organic,Kakamega,45+
+0f92c0c4e282,2026-03-19,Agent referral,Kiambu,25-34
+c28b133bcab3,2025-10-16,Agent referral,Nairobi,18-24
+11c84e77d788,2025-04-30,Social media,Eldoret (Uasin Gishu),45+
+ed467baa5903,2026-05-10,Agent referral,Kisumu,25-34
+79098b2a7bd7,2026-03-17,Employer/SACCO,Nakuru,18-24
+83a5158165af,2025-06-12,Organic,Kakamega,25-34
+243ae6e1a6e1,2025-03-06,Organic,Meru,18-24
+21822a0cbeae,2025-05-23,Organic,Machakos,35-44
+db917f1d0822,2025-07-23,Agent referral,Eldoret (Uasin Gishu),18-24
+785479282b80,2025-08-08,Agent referral,Eldoret (Uasin Gishu),35-44
+e9a0d2ba138c,2026-03-21,Social media,Kakamega,18-24
+e7086cc13b57,2026-06-07,Organic,Kiambu,45+
+c204669054f4,2026-02-08,Social media,Eldoret (Uasin Gishu),18-24
+48b8484bc998,2026-04-02,Agent referral,Nairobi,45+
+ea72814eae06,2025-03-09,SMS campaign,Kakamega,18-24
+e7bdac534666,2025-03-22,Agent referral,Meru,35-44
+bb3f579487f6,2026-05-06,SMS campaign,Nakuru,35-44
+9d712afca9a0,2025-11-28,Agent referral,Kisumu,25-34
+718611cc2a10,2025-05-08,SMS campaign,Kakamega,18-24
+7522dc620e00,2026-03-04,Social media,Kakamega,25-34
+c9c262d20896,2025-04-05,Organic,Kirinyaga,25-34
+27add72af7b6,2026-02-19,Organic,Kisumu,25-34
+628c27923ff1,2026-04-22,Agent referral,Machakos,25-34
+51b1531dcad1,2025-09-21,Organic,Kiambu,45+
+f413d745c8c5,2025-12-21,Organic,Kakamega,45+
+49861e7215ea,2026-01-31,SMS campaign,Eldoret (Uasin Gishu),25-34
+764dc2b2cede,2026-04-21,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+2487fe87a696,2025-11-12,Organic,Mombasa,18-24
+ae6dd80f9f9a,2025-06-08,Agent referral,Kiambu,35-44
+df2509672973,2025-04-19,Social media,Nakuru,45+
+59bb09efa3d0,2025-07-11,Social media,,25-34
+cd8601fe84d5,2025-01-31,SMS campaign,Machakos,18-24
+1e1b35ce04c4,2026-01-13,Employer/SACCO,Nakuru,25-34
+2be0a31dc6ae,2025-07-19,SMS campaign,Kisumu,25-34
+b37e479d72c1,2026-01-20,Social media,Kakamega,45+
+8a513688074f,2025-02-03,Employer/SACCO,kakamega ,25-34
+fc550ff614c0,2025-06-23,Organic,Kirinyaga,18-24
+6fe66b1c88e7,2025-08-02,Social media,Kisumu,25-34
+7feda3799d4a,2025-02-17,Employer/SACCO,Mombasa,18-24
+9600bcef753b,2026-03-24,Social media,Kiambu,25-34
+ba06e677787f,2025-11-19,SMS campaign,Kiambu,25-34
+cd9ffd243475,2026-04-01,Social media,Kiambu,18-24
+ee4d7168d40e,2026-03-10,Employer/SACCO,Machakos,25-34
+7366040bd08f,2025-01-19,Social media,Kirinyaga,45+
+8043817957df,2026-04-13,Social media,Kiambu,35-44
+68f87ba18999,2025-02-07,SMS campaign,Kiambu,25-34
+6f24dbed1e40,2026-04-16,Organic,Machakos,25-34
+8810249ca246,2025-12-28,Agent referral,Machakos,45+
+75598e0ba570,2026-03-19,Agent referral,Nairobi,35-44
+977bc13355fb,2025-09-27,Employer/SACCO,Kiambu,45+
+121310ae83c7,2025-03-28,Organic,Kakamega,18-24
+d42d7fde710a,2025-03-22,Social media,Eldoret (Uasin Gishu),18-24
+7d4c352bfabe,2025-03-06,Social media,Eldoret (Uasin Gishu),18-24
+acf8d9339594,2026-03-11,Social media,Kiambu,35-44
+7e662f4ec3e7,2025-10-16,SMS campaign,Eldoret (Uasin Gishu),25-34
+b6f780904f85,2025-04-27,SMS campaign,Kirinyaga,18-24
+1f1795873c1b,2025-03-09,Organic,Kakamega,45+
+e4f6d17fccdc,2025-02-12,Agent referral,Nairobi,45+
+91e93025e5bb,2025-05-20,Organic,Meru,18-24
+9ff10f8b031f,2026-02-09,Agent referral,Mombasa,25-34
+d0af711a6d0c,2026-04-27,Organic,Kisumu,25-34
+19341c3abe25,2025-11-25,Agent referral,Kiambu,18-24
+139e1df31256,2026-06-22,Agent referral,Kiambu,25-34
+b224cde86b2b,2025-08-01,Agent referral,Kakamega,18-24
+f52f753d52eb,2025-06-29,Agent referral,Kisumu,45+
+22129e9c27b3,2026-01-10,Social media,Nairobi,35-44
+0dd9a9bc18af,2025-03-14,SMS campaign,Kisumu,45+
+e0e28afa175d,2026-05-08,Organic,,35-44
+65563563e215,2026-02-26,SMS campaign,Nakuru,18-24
+d7af10f9109a,2025-01-19,SMS campaign,Kisumu,25-34
+0a51fbf2c5ea,2025-04-12,Social media,Kakamega,35-44
+3852bf1f5002,2025-12-05,Organic,Eldoret (Uasin Gishu),25-34
+dd552cf832ac,2026-02-03,Agent referral,Kiambu,35-44
+53c1e68fd1c2,2025-04-28,Social media,Machakos,25-34
+1ef2c9abd202,2026-02-08,Agent referral,Kirinyaga,18-24
+b8e0ef046b24,2025-09-14,Agent referral,Machakos,25-34
+a036b8c0b4f8,2025-12-31,SMS campaign,Kakamega,25-34
+a146232897a1,2025-08-17,Agent referral,Machakos,25-34
+db51f52ece8e,2025-09-03,Agent referral,,25-34
+72e5e969fd8b,2025-07-30,Organic,Machakos,25-34
+96f371e9f4d8,2025-03-26,Agent referral,Kisumu,35-44
+53ece9d6db98,2025-04-13,SMS campaign,Nairobi,25-34
+746ee0ccd8d1,2025-04-01,Social media,Kirinyaga,25-34
+782f564acdad,2026-03-10,Organic,Eldoret (Uasin Gishu),25-34
+50533ce84ddd,2025-08-17,Organic,Kirinyaga,25-34
+75023084eaff,2025-07-24,Agent referral,Kisumu,18-24
+61d6f15faf25,2026-04-08,Organic,Kisumu,25-34
+2b1ed114e3f0,2026-04-25,Social media,Kakamega,18-24
+eb9e065b7689,2025-05-07,Social media,Kisumu,35-44
+2b58173b254c,2025-07-11,SMS campaign,Machakos,35-44
+2fef06619afd,2025-08-11,Organic,Kisumu,25-34
+d1782fc8e77e,2026-03-30,Social media,Mombasa,35-44
+d9810853c32f,2025-12-29,Social media,Nairobi,25-34
+e32cb8e0f609,2025-10-22,Agent referral,Kisumu,18-24
+31745169185f,2025-05-07,SMS campaign,Meru,35-44
+f3678176a267,2025-07-28,Employer/SACCO,Kirinyaga,45+
+eb59cfd51808,2025-01-16,Social media,Kiambu,18-24
+4b1407ea4386,2026-01-16,Employer/SACCO,Kakamega,18-24
+81a10e8dbe43,2026-05-12,Agent referral,Nairobi,25-34
+a558c8071e15,2026-03-01,Organic,mombasa ,25-34
+b7de22b2522d,2025-06-17,Employer/SACCO,Kakamega,25-34
+d88208e8f310,2025-09-18,SMS campaign,eldoret (uasin gishu) ,25-34
+72f4aaff7f98,2026-06-02,Agent referral,Kiambu,35-44
+d1e10cc70ccf,2025-08-18,Social media,Nakuru,18-24
+140508729607,2026-03-30,Agent referral,Meru,25-34
+7f69cda9479c,2025-11-08,SMS campaign,kiambu ,35-44
+24f9ed915070,2025-09-27,Employer/SACCO,Kisumu,25-34
+4611d81caaea,2025-11-12,Social media,Kiambu,25-34
+2500d4d123e2,2025-05-01,Agent referral,Nairobi,18-24
+df0727928d44,2025-08-18,Social media,Kisumu,18-24
+bb2015f626e5,2025-06-14,SMS campaign,Kisumu,25-34
+b08fe1e919fb,2026-02-14,SMS campaign,Machakos,25-34
+025705d805d4,2025-11-27,Agent referral,Machakos,35-44
+5c83369b1588,2025-08-04,Organic,Nairobi,25-34
+9ff4aaa0306c,2026-03-21,Agent referral,Kakamega,35-44
+728673d0cee4,2025-09-02,SMS campaign,Meru,35-44
+9efff471700e,2026-05-30,Social media,Kirinyaga,18-24
+d1793287cdb3,2025-11-23,Agent referral,Kisumu,18-24
+18bde64579d3,2026-04-24,SMS campaign,Kirinyaga,35-44
+9dd56f784cf8,2026-06-17,SMS campaign,Eldoret (Uasin Gishu),25-34
+ed4d1d96e171,2025-06-26,Social media,Kiambu,25-34
+b42812fd4628,2025-05-21,Organic,Nakuru,18-24
+36003b02d7ec,2026-03-28,SMS campaign,Mombasa,25-34
+f561f95bafba,2025-05-06,Social media,Kiambu,18-24
+339d68b7e8cf,2026-02-11,Employer/SACCO,Machakos,18-24
+7d91eaa8b928,2025-04-06,Employer/SACCO,Kisumu,25-34
+46cdc15df177,2026-04-15,Agent referral,Kiambu,35-44
+a24ed039301f,2026-01-08,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+835e88d63a29,2025-10-09,Organic,Eldoret (Uasin Gishu),35-44
+042d672c024c,2025-08-31,Agent referral,Nairobi,25-34
+c25bb9750444,2025-12-11,SMS campaign,Nakuru,25-34
+dfc7649bb0c3,2025-07-29,Agent referral,Nakuru,25-34
+b2cfd548bd23,2025-08-03,SMS campaign,Meru,18-24
+bba7209d0da3,2025-04-21,Employer/SACCO,Meru,25-34
+208652ec22a8,2025-03-27,Social media,Meru,35-44
+c56b0560c7a3,2026-04-27,SMS campaign,Kirinyaga,18-24
+486c4d6d70ff,2026-02-09,Agent referral,Nakuru,45+
+a0761b124a0c,2025-08-28,SMS campaign,Kirinyaga,18-24
+8a8d162cc020,2026-03-26,Organic,Machakos,25-34
+30297cd9b110,2025-11-25,Agent referral,Kiambu,25-34
+232d4a05dc8f,2025-11-20,SMS campaign,Kiambu,35-44
+5c225c9472ae,2025-03-02,Social media,Kirinyaga,18-24
+f4ecf6909c34,2025-10-18,Organic,Kiambu,18-24
+b946c9b85785,2025-02-28,Organic,Meru,25-34
+f318abd01f38,2026-01-05,SMS campaign,Kiambu,18-24
+d6c64f92eb5d,2025-02-06,Social media,Kirinyaga,25-34
+35a2fa19998b,2025-10-05,SMS campaign,Meru,35-44
+0533a1eb4b8f,2025-07-18,SMS campaign,Kakamega,18-24
+6ebbee865845,2025-03-12,SMS campaign,Machakos,35-44
+308ddd464b57,2025-09-13,SMS campaign,Meru,18-24
+936b956b7697,2025-04-19,Organic,Kisumu,35-44
+22f07ae09b91,2025-05-13,Agent referral,Kirinyaga,45+
+6fdbc8e1f72c,2026-04-26,Agent referral,Kisumu,25-34
+e183fc8bd86c,2025-07-08,Employer/SACCO,Nakuru,45+
+cb4ea8881ed3,2025-08-07,Agent referral,Machakos,35-44
+c0fdd039b656,2025-01-04,Employer/SACCO,Kiambu,18-24
+e32d67bb8799,2025-06-12,SMS campaign,Nairobi,18-24
+8b7d9b7babc4,2025-07-09,Employer/SACCO,Machakos,18-24
+fd4200b477bc,2026-01-24,SMS campaign,Mombasa,25-34
+be7357183e8c,2025-03-06,Organic,Mombasa,25-34
+27175fdbc7b1,2026-05-18,Organic,Eldoret (Uasin Gishu),25-34
+787c5b3d65d2,2025-03-11,SMS campaign,Kisumu,25-34
+e1835957147c,2025-12-19,Social media,Kakamega,25-34
+07586ebe9d26,2025-01-03,Agent referral,,18-24
+99ca971f361c,2026-03-19,Social media,Mombasa,18-24
+17835f4dedc9,2026-01-12,Employer/SACCO,Machakos,45+
+20f32f36647c,2026-03-29,Social media,,25-34
+915da47c7dc0,2026-05-18,Organic,,25-34
+590555b96ff5,2026-03-27,SMS campaign,Kiambu,18-24
+150cd8cd832d,2025-12-02,Social media,Mombasa,45+
+fbfff5e1be16,2026-03-29,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+29cea37a6390,2025-02-21,Agent referral,Eldoret (Uasin Gishu),25-34
+08f2ca4141bb,2025-12-15,SMS campaign,Nairobi,18-24
+cf4020e25935,2026-06-19,Social media,Machakos,18-24
+d928805a7bd5,2025-07-23,Agent referral,,35-44
+e8b5b5612cbe,2026-06-11,Agent referral,Kakamega,25-34
+988896d01a06,2025-10-01,SMS campaign,Nairobi,25-34
+0ec3a81d4546,2025-09-10,Agent referral,Mombasa,18-24
+07d9a669f960,2025-06-12,Organic,Meru,45+
+ed93abe2d315,2025-02-28,SMS campaign,Nakuru,25-34
+5664b5f35a1b,2026-04-19,Agent referral,Kiambu,45+
+a62ed20c463d,2026-01-25,Social media,Nakuru,18-24
+8737d6a3ad91,2025-08-05,Agent referral,Kisumu,25-34
+7b1752606eaa,2026-06-04,Organic,Kiambu,25-34
+6980014064ca,2025-04-10,SMS campaign,Kisumu,35-44
+14c79d06c268,2026-02-25,Agent referral,Mombasa,35-44
+debb5868d409,2025-09-02,SMS campaign,Eldoret (Uasin Gishu),25-34
+256966414fe7,2025-12-04,Social media,Mombasa,18-24
+4670ca1a1507,2025-01-21,SMS campaign,Mombasa,18-24
+be6b2dbc0fbe,2025-11-26,Agent referral,Machakos,18-24
+66a7d7a2ce6d,2026-01-02,Agent referral,Eldoret (Uasin Gishu),35-44
+b59932ccbc91,2026-06-13,Social media,Eldoret (Uasin Gishu),18-24
+c425ce172307,2025-07-06,SMS campaign,Mombasa,18-24
+cd5692274c62,2025-02-09,SMS campaign,Mombasa,25-34
+c7b9be80b1e9,2025-02-03,Social media,Nakuru,18-24
+4ea446b6f625,2025-03-22,Agent referral,Nakuru,45+
+948285351cf4,2025-06-11,SMS campaign,Kirinyaga,25-34
+9e833bd9107a,2026-03-25,Agent referral,Mombasa,45+
+ca491e5c7d15,2025-04-16,SMS campaign,Meru,25-34
+fa627dab1dcb,2025-03-20,Social media,Nakuru,25-34
+939f6f0a8f32,2025-01-18,Agent referral,Meru,25-34
+dcae6198ea69,2025-07-26,SMS campaign,Kirinyaga,25-34
+f6313e27df4e,2025-11-22,Agent referral,Kirinyaga,25-34
+32355894f7be,2025-06-02,SMS campaign,Mombasa,18-24
+fd7d0a328bb3,2025-09-25,Agent referral,Kiambu,45+
+d1fa83cb0421,2025-05-12,Social media,Nairobi,25-34
+928086166d48,2026-03-09,SMS campaign,Machakos,25-34
+ad6694109896,2025-01-14,Agent referral,Meru,25-34
+0b83c61be764,2025-04-19,SMS campaign,Nakuru,25-34
+100e145417ce,2025-11-02,Organic,Meru,25-34
+6bbe472969ed,2026-03-31,Employer/SACCO,Kiambu,25-34
+5f71b47a8332,2025-08-05,Agent referral,Nairobi,18-24
+a3ac1fcdb207,2025-02-07,Agent referral,Kisumu,25-34
+27fd41341224,2025-10-25,Social media,Kiambu,18-24
+c89227787d51,2025-05-27,Organic,Machakos,35-44
+f6c72aa9a466,2025-06-14,Social media,Nairobi,25-34
+3387ec837fb5,2026-05-14,Social media,Kiambu,45+
+b49d9c142eae,2026-05-24,Organic,Meru,25-34
+eaec66d6fbd3,2025-05-20,Agent referral,nairobi ,35-44
+65be9550bafd,2025-11-16,SMS campaign,Meru,45+
+d4112662489a,2025-10-20,Social media,Eldoret (Uasin Gishu),18-24
+23b7801e3745,2026-06-04,SMS campaign,Kiambu,25-34
+a465f4aad6fb,2026-05-26,Organic,Nairobi,18-24
+4eb9c8c689ff,2025-07-09,Social media,Kiambu,18-24
+b795b55b2268,2025-01-14,SMS campaign,Kirinyaga,25-34
+62302bee5235,2025-01-02,SMS campaign,Nakuru,25-34
+f1e3f6f8c6f7,2025-01-03,Agent referral,Machakos,35-44
+6de9c3248cf4,2026-02-26,Organic,Kisumu,18-24
+dfe5d3535ab8,2026-02-04,Organic,Nairobi,35-44
+adce97868adb,2026-03-23,Employer/SACCO,,18-24
+26a9459ce662,2025-03-17,Organic,Machakos,18-24
+706ec87f01a2,2025-02-01,Agent referral,Mombasa,18-24
+55ff8bff33f1,2025-04-03,Social media,Kakamega,25-34
+69a62d0d30a9,2025-12-04,Social media,Kiambu,25-34
+b3af6120ff3f,2025-01-05,Agent referral,Kakamega,18-24
+74877bd8f02c,2025-12-23,Social media,Kirinyaga,18-24
+5b26396f33d5,2026-04-26,Social media,Mombasa,25-34
+05f35cb454e1,2025-03-20,Agent referral,Mombasa,35-44
+ae25a89fafe6,2026-02-03,Organic,Eldoret (Uasin Gishu),18-24
+38e3cba2158d,2025-10-26,Agent referral,Eldoret (Uasin Gishu),35-44
+243580192df0,2026-05-25,SMS campaign,Machakos,25-34
+f284b9db4e3e,2025-05-12,Organic,Machakos,25-34
+80a33b263a18,2025-05-03,SMS campaign,Machakos,18-24
+802a6bf54fbc,2025-01-09,Agent referral,,45+
+4dfdd70b8871,2026-01-16,SMS campaign,Nairobi,25-34
+8aa3b767fb3d,2026-04-14,Organic,Eldoret (Uasin Gishu),25-34
+c06aad5f2f71,2025-01-11,Organic,meru ,35-44
+d896bc3e602b,2025-09-23,Social media,Meru,35-44
+80a5d4c480df,2026-01-27,Agent referral,Meru,35-44
+f269bf127bf1,2026-02-27,SMS campaign,Nairobi,35-44
+354dcce1ed7b,2026-05-18,Agent referral,Kirinyaga,18-24
+465440063353,2026-01-26,Organic,Kiambu,35-44
+cbdf354c7c0d,2026-05-13,SMS campaign,Kisumu,25-34
+f44e28c8d1f5,2026-06-21,Organic,Kirinyaga,35-44
+23765394a123,2026-05-16,Employer/SACCO,Nairobi,25-34
+654652bed256,2025-08-25,SMS campaign,,18-24
+6567c6b2ad74,2025-08-08,Employer/SACCO,Nairobi,25-34
+2201c0964112,2025-08-19,SMS campaign,Kakamega,35-44
+17ffc724a921,2026-05-29,Agent referral,Meru,25-34
+fc9062635f39,2025-06-02,Organic,Kirinyaga,35-44
+0fdc217fedbe,2026-02-11,SMS campaign,Nairobi,18-24
+d18a7fff5ee0,2025-12-04,Employer/SACCO,Nakuru,18-24
+7a806241c0ea,2025-02-03,Agent referral,Kirinyaga,25-34
+c87320380898,2025-09-20,Social media,Mombasa,25-34
+22c97bbd37f3,2025-04-16,Organic,Kiambu,25-34
+8075362da2be,2026-01-29,Agent referral,Kakamega,45+
+02cb5650030b,2025-08-30,SMS campaign,Meru,25-34
+7807b9e1c672,2025-07-12,SMS campaign,Meru,25-34
+664ae285d0f1,2025-02-05,Agent referral,Meru,25-34
+2fdb5c3ccfcb,2025-03-12,Agent referral,Nairobi,45+
+c66e3914fcf6,2026-02-17,Organic,Eldoret (Uasin Gishu),25-34
+bfce46fb6bc2,2026-04-11,Agent referral,Eldoret (Uasin Gishu),35-44
+1fbcada65b60,2025-06-07,Organic,Mombasa,25-34
+3d167a7d7711,2026-03-24,Organic,Mombasa,35-44
+51e6318ac0af,2025-10-26,SMS campaign,Eldoret (Uasin Gishu),18-24
+992ed9e4f8e0,2025-07-09,Social media,Machakos,35-44
+2cf6af5ed975,2025-09-01,Agent referral,Kisumu,35-44
+9945248d0804,2026-01-08,Organic,Kirinyaga,45+
+bde996666792,2026-05-06,Agent referral,Nairobi,18-24
+0d2684a1771e,2025-09-23,Social media,Mombasa,35-44
+54dd97f159e7,2025-07-07,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+0f93a40c6994,2026-02-15,Social media,Eldoret (Uasin Gishu),25-34
+965faa545361,2025-10-11,Social media,Machakos,25-34
+051530f03cad,2025-07-30,Employer/SACCO,Kakamega,25-34
+46be6a894123,2025-09-06,Agent referral,Mombasa,25-34
+a3d761c9d6c0,2025-10-17,Agent referral,Nakuru,25-34
+3deb8fbbf9d9,2025-03-17,Social media,Meru,25-34
+3dcc2240c9fa,2025-02-01,Organic,Nairobi,25-34
+4552a86eaffc,2025-12-25,Organic,Meru,25-34
+8a0fce0db9a8,2025-04-05,Organic,Kakamega,35-44
+f1559ed135ad,2025-10-15,Employer/SACCO,nairobi ,25-34
+6ac72f217607,2026-02-27,Agent referral,Mombasa,18-24
+a55762b15a2d,2025-04-27,SMS campaign,Kiambu,25-34
+72e0ce598edb,2025-07-26,Agent referral,Kirinyaga,35-44
+6eab3c3d6b6c,2026-06-13,Employer/SACCO,Kakamega,18-24
+f901f25af4ba,2025-01-19,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+74667a03c211,2026-02-13,Social media,Kiambu,45+
+3d89793d83c5,2025-04-01,Organic,Kisumu,35-44
+de0baee7317e,2026-05-05,SMS campaign,Nakuru,25-34
+1e7dafda320c,2025-08-11,Agent referral,Mombasa,35-44
+ed602c6f3340,2025-01-04,SMS campaign,Mombasa,45+
+dcc65d00fdea,2026-01-23,Employer/SACCO,Mombasa,25-34
+a54ada25afea,2025-03-21,Social media,Meru,18-24
+c301d1642be4,2025-07-16,Agent referral,,25-34
+4b92e999f8b0,2025-09-29,Employer/SACCO,,45+
+4531393f02a7,2026-02-07,Social media,Eldoret (Uasin Gishu),25-34
+64f424ed8cb0,2025-08-15,Social media,Nairobi,18-24
+4d840edca100,2026-04-09,Organic,Meru,45+
+cca5feff74cf,2025-09-18,SMS campaign,Eldoret (Uasin Gishu),35-44
+830c4ceafc3b,2025-07-04,Social media,Mombasa,25-34
+b9967f81ca93,2025-07-02,Agent referral,Mombasa,45+
+34bdff8b3016,2026-03-09,Organic,Machakos,35-44
+5b300845c6da,2025-12-26,Social media,Kiambu,35-44
+70af68e87a1b,2025-03-10,SMS campaign,Kirinyaga,45+
+52aa963ba2f7,2026-02-10,Organic,Kirinyaga,18-24
+856bbaf3160d,2025-08-13,Agent referral,Nairobi,35-44
+16c38f47ad14,2025-07-08,Organic,,25-34
+aab09da1f7a3,2025-02-22,Organic,Eldoret (Uasin Gishu),35-44
+7ec722a1a84b,2026-06-24,Employer/SACCO,Nakuru,35-44
+e918fbfce1c1,2025-01-29,Agent referral,Kisumu,35-44
+4961173dcaeb,2026-06-23,Social media,Nakuru,35-44
+812789e06dcf,2025-02-04,SMS campaign,Kiambu,35-44
+9b26bf716db8,2025-09-30,Employer/SACCO,Kisumu,18-24
+20d5459e153f,2025-02-26,Employer/SACCO,Nakuru,25-34
+0e7c6fe4d284,2025-09-24,Social media,Kisumu,18-24
+48899ea08195,2026-03-28,SMS campaign,Kiambu,35-44
+cf0bfa51b832,2025-11-15,Agent referral,Nairobi,25-34
+4ba130e8b2c2,2025-10-21,SMS campaign,Kakamega,25-34
+3820ff785b56,2025-03-06,Organic,Eldoret (Uasin Gishu),18-24
+b3790e5f8f12,2026-05-27,Organic,Kisumu,25-34
+a8a97860430c,2025-07-22,Social media,Machakos,25-34
+182f93d370bb,2025-10-18,Employer/SACCO,Kakamega,45+
+ce33ebad8e7a,2026-04-30,Agent referral,Nairobi,35-44
+c7d85f8f429f,2025-12-06,Social media,Kisumu,25-34
+f81c7e2302ab,2026-02-01,SMS campaign,Mombasa,35-44
+a5f8f547de77,2025-04-10,SMS campaign,,18-24
+bd62ee1337a0,2025-09-06,Organic,Machakos,18-24
+6e10036e057b,2025-10-19,SMS campaign,Mombasa,25-34
+714dc0299309,2025-04-05,Agent referral,Nakuru,35-44
+bb017cf12f0c,2025-07-28,Agent referral,Meru,18-24
+e8d3ab82aa9a,2026-03-25,SMS campaign,Kiambu,18-24
+430846c03cce,2026-05-18,SMS campaign,Kiambu,25-34
+1b494b6be9a3,2026-03-21,SMS campaign,Nairobi,18-24
+db3f921cf19e,2026-05-20,Social media,Kakamega,25-34
+3dffb95e4ca9,2026-06-24,Agent referral,Nairobi,25-34
+dade9acc7a65,2025-04-18,Organic,Machakos,45+
+d9031ed393c3,2026-04-07,Social media,Kiambu,25-34
+1ac4895a9a1b,2025-12-01,SMS campaign,Kirinyaga,18-24
+49e55fcb2b44,2026-04-09,Social media,Meru,18-24
+3e98bd4c42c7,2025-12-11,Social media,Meru,18-24
+64b2142011bb,2025-03-09,Social media,Nairobi,35-44
+930ffc8927fe,2025-10-31,Agent referral,Kakamega,25-34
+c190931ab7b9,2026-02-15,Organic,Kisumu,18-24
+1917d3f73552,2025-03-09,Social media,Machakos,45+
+e7c8ed8ca9f9,2025-09-30,Social media,Meru,35-44
+993b0a95a2db,2025-12-20,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+02579cf6cc40,2025-09-08,Social media,Meru,18-24
+3d5400bc2d27,2026-03-08,SMS campaign,Meru,35-44
+f655b54c8e9f,2025-03-10,Social media,Eldoret (Uasin Gishu),25-34
+e0059367d741,2025-07-06,Social media,Mombasa,45+
+f8eff2169df0,2026-05-29,Agent referral,,18-24
+7f6ea290dfe9,2025-10-05,Organic,Kakamega,35-44
+3e0beb3c5681,2025-04-08,Social media,Kisumu,18-24
+343cd758413e,2025-03-04,Organic,Kakamega,25-34
+33694f493847,2025-11-17,Employer/SACCO,Mombasa,35-44
+d48503cefd82,2026-05-18,Agent referral,Kiambu,35-44
+1258018adeb6,2025-01-27,SMS campaign,Kiambu,18-24
+56f92291b519,2025-03-01,Agent referral,Mombasa,18-24
+1b707d824435,2025-07-22,Social media,Kirinyaga,35-44
+484362142ec3,2025-04-23,Organic,Mombasa,18-24
+6f7a4999d55e,2025-03-07,Agent referral,Nakuru,25-34
+a557ba31bb1d,2025-06-11,Employer/SACCO,Kakamega,18-24
+f686b622f1aa,2025-12-14,SMS campaign,Nairobi,18-24
+f450f00bbb04,2026-03-22,Social media,Meru,35-44
+298bd1b29d6e,2025-06-15,Agent referral,Kiambu,18-24
+e4a034f75fc4,2026-01-14,SMS campaign,Machakos,25-34
+c78d6d5bc82a,2026-03-21,Social media,Kisumu,25-34
+b55ef6f43398,2025-01-04,Agent referral,Kakamega,18-24
+c2472a127563,2026-04-06,Social media,Kisumu,25-34
+c4731ce2dcc7,2025-04-10,Agent referral,Eldoret (Uasin Gishu),25-34
+6f61cdb5dca4,2026-01-05,Employer/SACCO,Nairobi,35-44
+10f225ae3f93,2026-02-10,Social media,Meru,35-44
+f197f353b416,2026-04-02,Social media,Machakos,35-44
+1a20e71727f9,2025-08-07,Organic,Mombasa,25-34
+1471b6fc787a,2025-12-23,Organic,Kiambu,35-44
+5ec888fe52bb,2025-01-15,Organic,Mombasa,25-34
+8c8e3ae1d553,2025-08-30,Employer/SACCO,Kirinyaga,25-34
+54c61ea46615,2026-06-05,Agent referral,Eldoret (Uasin Gishu),18-24
+4c4795d7825a,2025-03-27,Social media,kakamega ,18-24
+8cb8ac890884,2025-03-23,SMS campaign,Nakuru,18-24
+08fb972b243f,2026-01-14,Agent referral,Nairobi,18-24
+8bdc162a72d6,2025-10-03,Organic,Kirinyaga,45+
+87bd02cd75de,2025-09-03,Agent referral,Kakamega,45+
+419dae41783f,2025-05-15,Employer/SACCO,Machakos,18-24
+5b651b80351f,2025-04-03,Organic,Nairobi,45+
+57deee311011,2026-02-03,SMS campaign,Nairobi,35-44
+2f1c6d3ce186,2025-07-13,Social media,Machakos,25-34
+c9a2fe824ac0,2026-02-24,Employer/SACCO,Machakos,45+
+053b15766212,2025-08-28,Organic,Eldoret (Uasin Gishu),35-44
+4800bc38a9bb,2025-08-03,Organic,,25-34
+6866b54a6309,2025-05-05,Organic,kisumu ,18-24
+a40176f08171,2025-12-22,Agent referral,Meru,18-24
+628b8a7afa3e,2025-06-03,Agent referral,Mombasa,45+
+6c9dda408b79,2026-05-06,Agent referral,Kisumu,18-24
+07ba3bdd1bf3,2025-08-09,SMS campaign,Kirinyaga,18-24
+cc0527b74198,2026-03-16,SMS campaign,Machakos,18-24
+0ffd599bf3cb,2025-09-11,Social media,Meru,25-34
+f6c368979864,2025-08-13,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+ed20a7915372,2025-09-02,Agent referral,,45+
+151a133ab169,2025-08-27,Organic,Nakuru,25-34
+aa46fd3e5427,2025-09-16,Social media,Nairobi,35-44
+7f876bb0859f,2026-04-24,Social media,Kisumu,25-34
+d17f0daa250e,2026-01-15,Agent referral,Kisumu,25-34
+7825f5eca1f2,2025-01-19,Organic,Nairobi,18-24
+74132e7797e3,2025-02-01,Organic,Machakos,18-24
+7a3aca980821,2025-01-13,Social media,,35-44
+4b7d80d25b98,2026-01-09,SMS campaign,Eldoret (Uasin Gishu),35-44
+86ffac18ea5c,2025-04-22,SMS campaign,Kisumu,25-34
+043593fd5b73,2025-07-28,Social media,Eldoret (Uasin Gishu),45+
+a5d941ab4ad4,2026-03-23,SMS campaign,Mombasa,35-44
+9bb93e51ac47,2025-03-13,Social media,Kiambu,18-24
+f46abf24fbba,2025-03-24,Organic,Machakos,25-34
+5777fa37bf4b,2025-02-12,Organic,Nakuru,35-44
+327bcabbb518,2025-06-04,Agent referral,Kisumu,35-44
+6857b8db8356,2025-02-18,Organic,Machakos,18-24
+95ae18e9a6b6,2025-12-06,Social media,Kisumu,18-24
+c1d4c75ad7f5,2026-02-02,Employer/SACCO,Mombasa,25-34
+316c18df2ed6,2025-04-10,SMS campaign,nakuru ,18-24
+a710a27192ad,2025-10-11,Agent referral,Kakamega,18-24
+6265b5956894,2025-06-13,Organic,Kirinyaga,25-34
+d154e9ec904b,2025-02-13,Agent referral,Kisumu,25-34
+2e19bb042ae3,2025-09-10,Organic,Eldoret (Uasin Gishu),18-24
+bd2d10ceb434,2026-01-12,Employer/SACCO,Nakuru,25-34
+1ee9b133cb42,2025-05-04,SMS campaign,Kiambu,18-24
+1a1c4113f823,2026-03-02,SMS campaign,Kirinyaga,25-34
+0f7408b8d595,2026-06-20,SMS campaign,Eldoret (Uasin Gishu),35-44
+42295e9fc2aa,2025-01-31,Social media,Kirinyaga,35-44
+72c5e353913c,2025-03-30,Agent referral,Kirinyaga,18-24
+62b2c4e8dc12,2025-06-06,Employer/SACCO,Kirinyaga,35-44
+f033b3ab0c28,2026-04-04,Social media,Nakuru,35-44
+b20c92be8423,2025-03-18,Social media,Kakamega,25-34
+8e6f0e1de403,2025-09-11,Agent referral,Kisumu,45+
+25867b6c32ca,2025-10-18,Employer/SACCO,Meru,18-24
+b2e14d84da4c,2025-03-11,Employer/SACCO,Machakos,18-24
+ace8ee5f11c6,2025-01-23,Social media,Eldoret (Uasin Gishu),35-44
+454e95b8553a,2025-03-05,Social media,Nakuru,25-34
+b3528599921b,2025-01-31,Organic,Kirinyaga,25-34
+8f0683c1021d,2025-09-28,Social media,Meru,18-24
+506f30daa41d,2026-05-21,Employer/SACCO,Mombasa,18-24
+9214bf6ba8fb,2025-07-10,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+9a240f8eb991,2025-05-19,Organic,Machakos,18-24
+f8242bb4c83f,2025-05-07,Agent referral,Kiambu,45+
+601799efe112,2026-06-14,Organic,Mombasa,18-24
+2d1ded0d379b,2026-06-02,Employer/SACCO,Eldoret (Uasin Gishu),35-44
+08b34e95a2c8,2025-12-17,Social media,Mombasa,18-24
+636525af033e,2025-09-08,Organic,Kakamega,25-34
+d9abab6cafe1,2025-03-28,Social media,Nakuru,45+
+1532cc1545e8,2026-05-17,Employer/SACCO,Kirinyaga,18-24
+782fccc29516,2025-01-01,SMS campaign,Meru,18-24
+b1ab78ee57f9,2025-03-30,Agent referral,Kirinyaga,35-44
+347ed44038ad,2026-01-02,Social media,Mombasa,18-24
+c6e0e9d523b4,2025-04-10,Agent referral,,18-24
+1422ab3c84c1,2025-02-28,Social media,Kiambu,45+
+c648d7bd955e,2025-11-18,Employer/SACCO,Kiambu,25-34
+84523b3eada4,2025-01-15,Agent referral,Nairobi,25-34
+639297bc0139,2025-05-26,Employer/SACCO,Kirinyaga,18-24
+07c707992cc0,2025-12-14,Agent referral,Kirinyaga,18-24
+8f393c3b79b3,2025-04-10,SMS campaign,Kisumu,25-34
+2ea9b87e1640,2026-02-15,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+acdf9225e109,2025-02-21,SMS campaign,Kisumu,18-24
+d67f0e6a8faf,2025-11-28,Organic,Kirinyaga,35-44
+511d0ce39521,2025-02-11,Employer/SACCO,Meru,35-44
+f4c1990316a0,2026-01-31,SMS campaign,Machakos,25-34
+d5c480ee83d6,2026-02-11,Organic,Kisumu,25-34
+c463a7bd4fcc,2026-03-06,Agent referral,Kisumu,25-34
+4264db9e88d8,2025-06-02,Social media,Nairobi,35-44
+10e347b0735d,2025-05-08,Social media,Nakuru,18-24
+95eb99ac8d3b,2026-06-13,Organic,Nairobi,35-44
+d0ad158bef42,2026-01-29,SMS campaign,Mombasa,25-34
+8bd8a6165d4f,2025-04-09,SMS campaign,Kakamega,45+
+6d1b67b57343,2025-01-16,Employer/SACCO,Meru,45+
+e3843a8a81fe,2025-07-11,Agent referral,Eldoret (Uasin Gishu),18-24
+b2eaf386e131,2025-12-26,Employer/SACCO,Machakos,25-34
+0d591b1e19c0,2025-07-22,Agent referral,Kirinyaga,25-34
+1157c1bff83d,2026-03-13,Social media,Kiambu,25-34
+f6127d75e261,2025-09-28,SMS campaign,Kakamega,35-44
+01751668a71d,2026-06-20,Social media,Nairobi,18-24
+45a76a7d4f7d,2026-04-16,SMS campaign,Nakuru,25-34
+f8ca99c537d8,2025-09-12,Organic,Mombasa,45+
+b156b7222c81,2026-03-27,Organic,machakos ,45+
+875e288465f8,2025-08-31,Agent referral,Meru,18-24
+cb4114442487,2025-01-06,Agent referral,Machakos,45+
+a5fdf2d0fa92,2025-06-16,Agent referral,Kiambu,18-24
+14af21e00b52,2025-08-09,Social media,Kirinyaga,25-34
+92dd7876ee28,2026-06-12,Agent referral,Nairobi,18-24
+f64cf9d590c0,2026-03-24,Social media,Machakos,25-34
+865260b1a208,2025-03-21,Organic,Meru,18-24
+b6b24ccfc2be,2025-01-01,Employer/SACCO,Kakamega,18-24
+8d7041ee14a1,2025-10-13,Organic,Nakuru,25-34
+d19cff45222a,2025-10-16,Agent referral,Kisumu,45+
+eebcb1c13623,2026-02-02,SMS campaign,Kiambu,25-34
+5d3935643045,2025-05-21,Agent referral,Nairobi,35-44
+03d8a427ba84,2026-03-15,Social media,Nairobi,25-34
+eaa5fa6af6ef,2025-08-11,Social media,Meru,25-34
+b3fb9151a408,2025-06-30,Employer/SACCO,Kakamega,18-24
+d37d47034225,2025-08-15,SMS campaign,,18-24
+39ac25302183,2026-05-26,Social media,Eldoret (Uasin Gishu),25-34
+b6ad6c77e908,2025-07-31,SMS campaign,Eldoret (Uasin Gishu),45+
+d5e82c97ad5b,2025-10-30,Employer/SACCO,Mombasa,18-24
+2bcc1b4c544a,2026-04-27,Agent referral,Kisumu,25-34
+d2d6a49afb12,2025-01-10,Organic,Kisumu,35-44
+a367d1320661,2025-10-17,Agent referral,Meru,45+
+34572322060f,2026-01-18,Agent referral,Kirinyaga,18-24
+c798a23ad54c,2026-05-04,Organic,Machakos,45+
+39f9d4a0904f,2025-02-03,Agent referral,Mombasa,25-34
+5b01c4a17ab1,2026-01-28,Organic,Kakamega,25-34
+9d473ea666cd,2026-03-10,Agent referral,Meru,35-44
+1f8e80b6d836,2025-07-09,SMS campaign,Kirinyaga,18-24
+8f8b5da5f106,2026-02-07,SMS campaign,Kisumu,35-44
+2242ff1fefb1,2025-09-24,Organic,Kakamega,25-34
+00eb7c555f5f,2025-12-22,Organic,Meru,35-44
+a1290c350927,2025-07-30,SMS campaign,eldoret (uasin gishu) ,35-44
+dd7e1c1d5275,2025-04-06,Social media,Kisumu,25-34
+142b1643640d,2026-03-24,Agent referral,Kiambu,18-24
+f7c1295a8af5,2025-04-27,SMS campaign,Nakuru,18-24
+566582f6af6c,2025-04-12,Social media,Kiambu,35-44
+a6bf64af4a92,2026-04-24,Agent referral,Meru,25-34
+87410ee8dd4b,2026-05-21,Employer/SACCO,Kirinyaga,35-44
+d1c4bf8e0349,2025-11-26,Social media,Nairobi,25-34
+60b731f5013c,2025-11-10,Agent referral,Eldoret (Uasin Gishu),25-34
+e75014fd0440,2025-07-14,Employer/SACCO,Meru,35-44
+85b17fc38894,2025-11-27,SMS campaign,Kisumu,35-44
+3ab06e1794fd,2025-11-25,Organic,Kakamega,25-34
+dac1b0161624,2025-10-07,Agent referral,,18-24
+24f600cac083,2025-12-20,Social media,Kiambu,35-44
+dd65c4dfcf03,2025-10-27,SMS campaign,Machakos,35-44
+17bbcb22f7e0,2026-04-20,Social media,Mombasa,25-34
+5d929ec9f5d1,2025-12-27,Organic,Nairobi,25-34
+7ce6a33e059f,2025-07-28,Agent referral,Kakamega,18-24
+b67bd1c68d33,2025-12-20,Agent referral,Machakos,25-34
+8204bd7a4edc,2025-05-05,Agent referral,Kiambu,18-24
+17204bcb670c,2025-04-26,Social media,Nakuru,18-24
+016efb9a7da1,2026-03-23,Agent referral,Mombasa,35-44
+aff3f5384a2e,2025-11-11,Organic,Kisumu,25-34
+2d57d7e26126,2025-01-30,SMS campaign,Eldoret (Uasin Gishu),35-44
+75ab33020830,2025-07-11,Agent referral,Kiambu,25-34
+8072f08aa3b8,2026-06-16,SMS campaign,Nakuru,18-24
+d3835103d536,2025-12-10,Agent referral,Kisumu,25-34
+f72837a4eb23,2026-04-15,Social media,kisumu ,18-24
+d9335d86bc6c,2025-10-23,Organic,Kakamega,25-34
+2b2baa480ab5,2025-01-24,Organic,Kiambu,45+
+128144492509,2025-04-08,SMS campaign,Kakamega,35-44
+02affd1202b2,2025-02-19,Social media,Nairobi,35-44
+0bea76f5624a,2026-02-01,Agent referral,Kirinyaga,35-44
+df66e0947556,2026-02-13,Organic,Kirinyaga,35-44
+a6524667f71b,2025-09-04,SMS campaign,Kirinyaga,25-34
+29f9595199f1,2026-01-27,SMS campaign,Nakuru,35-44
+3fecc1a7821a,2025-10-25,Employer/SACCO,Nairobi,25-34
+cad756be1fcd,2026-02-04,Social media,Nairobi,18-24
+c53394c11cd6,2025-12-30,Organic,Machakos,35-44
+9210306a2e39,2025-09-04,SMS campaign,Kirinyaga,35-44
+8cc50a1b20ef,2025-12-19,Agent referral,Mombasa,18-24
+c462adbb1d1f,2025-06-22,Agent referral,Nakuru,45+
+88d58b9bcbef,2026-02-09,SMS campaign,Kakamega,18-24
+a623b7bd7ad0,2026-05-09,Social media,Kirinyaga,35-44
+ce2c5a7f6b60,2025-04-22,SMS campaign,Kakamega,45+
+fbc145e8eea1,2025-12-27,Organic,Mombasa,25-34
+e6b2c1439e92,2025-03-01,Social media,Mombasa,45+
+1d9729c7fed0,2025-07-23,SMS campaign,Eldoret (Uasin Gishu),35-44
+67c14fcc78e9,2025-12-28,SMS campaign,Kiambu,35-44
+4456bd5c701f,2025-05-30,Social media,Kakamega,45+
+a9aeb7771d17,2025-05-08,Organic,Kirinyaga,25-34
+07e8b409adc0,2025-07-27,Agent referral,Kisumu,25-34
+3f2143b406a7,2025-03-03,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+a61e90ff8cc8,2025-12-04,Agent referral,Nakuru,25-34
+11a7377b9693,2025-03-12,Agent referral,Mombasa,25-34
+0f3b7ec43729,2025-06-29,Organic,Nairobi,18-24
+4171fe9178a2,2025-06-18,Agent referral,Machakos,25-34
+5ea6c65c3de7,2026-06-07,Social media,Kiambu,35-44
+564acab41520,2026-06-20,Agent referral,Mombasa,45+
+0d3da0d220f7,2025-02-12,Organic,Eldoret (Uasin Gishu),45+
+c9afbd7144ec,2025-03-26,SMS campaign,Meru,18-24
+acc3be12aac3,2026-01-31,Agent referral,Meru,25-34
+5b8fb1a3a7fb,2025-06-11,Social media,Kirinyaga,25-34
+4b6f0b2730da,2025-12-14,Agent referral,Nairobi,18-24
+5f81bcd8d29b,2026-05-13,Employer/SACCO,Kiambu,25-34
+ad5b4154e76f,2025-03-29,Agent referral,Eldoret (Uasin Gishu),25-34
+20e33583bd78,2026-06-05,SMS campaign,Kakamega,45+
+1fd87568b336,2025-01-29,Social media,Eldoret (Uasin Gishu),18-24
+8dbe72e15d92,2025-05-04,SMS campaign,Machakos,35-44
+d875af11eb0a,2025-10-02,Employer/SACCO,Eldoret (Uasin Gishu),35-44
+46f722d4cee8,2026-04-21,Social media,Eldoret (Uasin Gishu),35-44
+275b607c5127,2025-10-27,Organic,Nakuru,18-24
+0874a731d6cc,2025-03-17,Social media,Kirinyaga,18-24
+635fe39caff7,2025-05-15,SMS campaign,Kisumu,45+
+52b6e1f9ea61,2026-02-16,Social media,Kirinyaga,18-24
+72b1b7c8f180,2025-10-31,Agent referral,,18-24
+94bd878587a9,2025-01-08,Agent referral,Nakuru,45+
+8fa9bfe57d5a,2025-09-28,Agent referral,Kirinyaga,35-44
+73c93d69e1e4,2025-08-08,Employer/SACCO,Kakamega,35-44
+0e9d246b30b3,2025-01-01,Organic,Mombasa,18-24
+39b97a22db59,2025-05-14,Agent referral,,25-34
+f8a9095e4400,2026-05-21,SMS campaign,Kirinyaga,35-44
+938b1a988837,2026-01-16,Organic,Kirinyaga,25-34
+902bee46f54d,2025-02-08,Social media,Nakuru,18-24
+524a9cb0792f,2025-01-09,Social media,Machakos,18-24
+c5f4002fd06d,2025-07-06,Organic,Kirinyaga,25-34
+486a678d5d44,2025-09-09,Agent referral,Nakuru,18-24
+0fefc423f685,2025-09-02,SMS campaign,Kirinyaga,35-44
+a8f33148ee0a,2026-01-12,Agent referral,Meru,18-24
+a706d3b7b1a2,2025-04-04,Agent referral,Kakamega,18-24
+b36ea65035e9,2025-01-26,SMS campaign,Kisumu,45+
+7889903d85aa,2025-12-30,Organic,Nairobi,45+
+2c47f5fb1965,2026-04-30,Employer/SACCO,Nairobi,25-34
+32346ac56b6c,2025-04-01,Agent referral,Kirinyaga,45+
+9e6772218bdc,2025-07-15,Organic,Kiambu,18-24
+5a9193a45ebb,2025-12-05,Employer/SACCO,Nairobi,25-34
+c612d77e452a,2025-03-31,SMS campaign,Eldoret (Uasin Gishu),18-24
+c8dfedbabd50,2026-04-10,Employer/SACCO,Nakuru,25-34
+5621dcecfd93,2025-05-02,Employer/SACCO,Kakamega,35-44
+f58ff8883a2a,2025-10-15,Organic,Kiambu,35-44
+a9c5e1d7bd81,2025-07-03,Employer/SACCO,Kirinyaga,18-24
+823d8fea3ea3,2025-12-27,SMS campaign,Eldoret (Uasin Gishu),25-34
+cc1e85f1fb67,2025-04-18,Social media,Mombasa,45+
+8d0883a9c6d8,2025-02-23,Employer/SACCO,Kirinyaga,25-34
+fca1edfef566,2025-10-03,Organic,Nakuru,18-24
+ff1bc509268a,2026-04-13,Agent referral,Mombasa,25-34
+b881ffae13f3,2025-12-08,Social media,Nakuru,25-34
+fa956f54ac00,2026-02-13,Social media,Kiambu,25-34
+91331a73d97a,2025-08-23,Organic,Eldoret (Uasin Gishu),25-34
+9f8488e83648,2025-03-17,Agent referral,Kakamega,25-34
+8e8f2409b965,2025-08-19,Social media,,25-34
+57f948d16deb,2026-06-18,SMS campaign,Kiambu,25-34
+f10b4f791bc1,2026-02-27,Agent referral,Eldoret (Uasin Gishu),18-24
+39f148038ad0,2026-01-15,Employer/SACCO,Meru,18-24
+022af3d60778,2025-06-12,Social media,Kakamega,25-34
+c58278920988,2025-11-20,Agent referral,Machakos,35-44
+e8f588e04fec,2025-12-03,Social media,Kirinyaga,35-44
+798be0701a8b,2025-12-20,Organic,Eldoret (Uasin Gishu),18-24
+907af65b4b49,2026-04-28,SMS campaign,Kiambu,25-34
+c32a3acb0bcf,2026-01-04,Social media,Meru,25-34
+3ca40a7a2957,2025-04-30,Social media,kisumu ,25-34
+36a93c35351f,2025-04-30,Employer/SACCO,Meru,25-34
+ee1263135227,2025-12-01,Organic,Meru,45+
+253fbfbb8df9,2026-04-13,Organic,,18-24
+5fe24dfef442,2026-05-27,Social media,Kisumu,25-34
+e14f97d1b02b,2025-11-26,Employer/SACCO,Kisumu,25-34
+64b16c480e3e,2025-10-14,Organic,Eldoret (Uasin Gishu),25-34
+5c44de5ff3f8,2026-03-17,Social media,Kisumu,18-24
+f3cc8926c4c4,2026-06-12,Employer/SACCO,Nakuru,25-34
+b684a964ead6,2025-01-16,Organic,Mombasa,18-24
+b7e71edcfb12,2025-06-17,Organic,Nairobi,35-44
+12129e012fcc,2025-06-30,Organic,,25-34
+d297678df8bf,2025-11-01,Social media,Nakuru,25-34
+bda2d0024faa,2025-06-09,SMS campaign,Eldoret (Uasin Gishu),45+
+81b6ff9fb511,2025-06-17,Agent referral,Kisumu,35-44
+3ba2c3f4d8d1,2025-01-14,SMS campaign,Kisumu,25-34
+d3169d87939c,2025-01-03,Social media,Meru,45+
+1828541a6d73,2025-08-31,Social media,Meru,35-44
+1d30ac98bfd5,2026-06-23,Employer/SACCO,Kisumu,18-24
+479446ec1adc,2025-06-09,Agent referral,Mombasa,25-34
+ba8d8cf64703,2025-05-10,Organic,Kakamega,25-34
+959151ef1966,2025-05-23,Social media,Kiambu,25-34
+8142207c0af6,2026-06-10,Agent referral,Kirinyaga,45+
+4649dc69eb39,2025-12-25,Agent referral,Kiambu,25-34
+0f93e44da2b1,2025-12-19,Social media,Kisumu,18-24
+78f4a109fc42,2025-04-13,Social media,Kirinyaga,25-34
+f737c73be3f6,2026-05-04,Social media,Nakuru,35-44
+d5207b178e33,2025-04-17,SMS campaign,Machakos,25-34
+7da662538285,2026-06-07,Social media,Mombasa,18-24
+a1ae193024e2,2026-05-30,Agent referral,Kirinyaga,25-34
+73f191c6633c,2025-11-03,Social media,Meru,25-34
+8fc2a67ebe4a,2026-04-14,Agent referral,Mombasa,18-24
+8ca1bbdf2674,2026-06-24,Agent referral,Mombasa,25-34
+44b5fafd714c,2025-11-10,Agent referral,Meru,18-24
+671d7cbae273,2026-02-19,Organic,Meru,25-34
+457c586944bf,2025-11-15,SMS campaign,Kirinyaga,18-24
+c08b73fe1343,2025-10-10,Organic,Nairobi,18-24
+33b675d133b9,2025-06-30,Organic,Eldoret (Uasin Gishu),25-34
+d49847168b98,2025-12-20,SMS campaign,Kisumu,18-24
+4618bde1a632,2025-05-25,Social media,Eldoret (Uasin Gishu),18-24
+80aad5295137,2025-04-15,Agent referral,Mombasa,25-34
+fb0128d6252d,2025-05-29,SMS campaign,Meru,18-24
+23a53f1bc015,2025-01-06,Social media,Kiambu,18-24
+5fe07ce16973,2026-05-20,Social media,Kiambu,25-34
+78e1baa00ef4,2025-05-19,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+c1714af75a6b,2026-03-08,Agent referral,Kisumu,25-34
+2d792b2bfcc3,2025-08-23,Agent referral,Kakamega,45+
+e5353c97c613,2025-07-03,Employer/SACCO,Kisumu,25-34
+22bf9d15d4f1,2025-05-04,Social media,Nakuru,25-34
+3a50917c6343,2026-03-20,Social media,Kakamega,45+
+6ce06ed893a3,2025-10-05,Agent referral,Nairobi,25-34
+11c525f1112b,2025-08-31,Social media,Mombasa,35-44
+8aa5da82d20e,2025-12-22,Employer/SACCO,Machakos,25-34
+1ec87382a26b,2026-03-10,SMS campaign,Nakuru,25-34
+78ad368acdba,2025-12-21,Social media,,45+
+d05600636917,2025-09-10,Social media,Eldoret (Uasin Gishu),18-24
+bf45d0381b93,2026-04-28,Social media,meru ,45+
+59fcfb9515f3,2026-04-29,SMS campaign,Kiambu,25-34
+fc27c02a010f,2026-06-06,Social media,Kirinyaga,25-34
+c48eff2a9f8d,2025-02-19,Agent referral,Eldoret (Uasin Gishu),25-34
+79e6ce206e07,2026-04-26,SMS campaign,Machakos,18-24
+81f4d287c9e9,2025-04-15,Organic,Nakuru,18-24
+02350f40cc59,2025-12-01,Employer/SACCO,Mombasa,45+
+7533062c3637,2025-12-22,Organic,Kirinyaga,25-34
+bf6076db5807,2025-04-22,SMS campaign,Kakamega,35-44
+9acad75c0852,2025-01-05,Organic,Mombasa,18-24
+3a36fbb1740d,2026-05-25,Employer/SACCO,Mombasa,18-24
+4f22912de67f,2026-04-27,Agent referral,Kakamega,25-34
+8973a95f1f82,2025-04-05,Social media,,18-24
+9c15947612fc,2025-11-21,Agent referral,Mombasa,25-34
+13970e5151c4,2025-03-23,Employer/SACCO,Kisumu,45+
+c8419b58466e,2025-11-02,Employer/SACCO,Kiambu,35-44
+92faf954868f,2025-06-21,Organic,Machakos,25-34
+d9f49d9a61bd,2026-02-10,Social media,Machakos,25-34
+43adc32ccb83,2025-11-06,Employer/SACCO,Meru,25-34
+3877fe77e6b2,2025-09-26,Agent referral,Eldoret (Uasin Gishu),25-34
+4d73bdd6b892,2026-01-03,Agent referral,Meru,25-34
+9b99771314bd,2025-09-14,SMS campaign,,25-34
+bcb601d92256,2025-01-08,Organic,Kirinyaga,18-24
+d9c31186603f,2025-11-18,Organic,Kiambu,18-24
+295a0d496d83,2026-02-25,Social media,Kirinyaga,45+
+a13830820a63,2025-09-22,Social media,Kiambu,35-44
+9a8ed25ffcdf,2025-04-05,Social media,Meru,45+
+d6e9ea7c30df,2025-01-05,Agent referral,Kakamega,25-34
+0b6e683a1380,2025-06-10,Organic,eldoret (uasin gishu) ,25-34
+38e2468ef208,2026-02-19,Social media,Nairobi,25-34
+ada92f89e705,2025-06-23,Agent referral,Kiambu,45+
+24bc632e9e30,2026-06-01,Social media,Kisumu,18-24
+1c46c26da1b9,2025-06-29,Organic,Kisumu,25-34
+ca21fa93fce0,2025-08-19,Organic,Meru,18-24
+c906e1f17ade,2026-02-15,Agent referral,Kirinyaga,18-24
+88e1f5e0e52a,2025-11-28,Agent referral,Machakos,18-24
+9b929606b32d,2025-01-23,Employer/SACCO,nakuru ,25-34
+2a27ebb9801e,2025-02-11,SMS campaign,Kiambu,35-44
+5174a7929622,2025-04-17,Social media,Kiambu,45+
+4e19019e7056,2026-04-16,Agent referral,Meru,25-34
+c2c8e1a2bf74,2025-01-13,Employer/SACCO,Mombasa,25-34
+b485a1c67b05,2025-02-08,Organic,Eldoret (Uasin Gishu),35-44
+b03ee9e83287,2026-02-25,Agent referral,kirinyaga ,18-24
+b4fb95b20b79,2025-12-03,Agent referral,Kirinyaga,35-44
+3ec5f1012d64,2026-06-16,Agent referral,Meru,35-44
+1deaaf0769a2,2025-04-29,Agent referral,Mombasa,25-34
+3cddef3d8338,2025-12-23,Agent referral,Eldoret (Uasin Gishu),18-24
+b0db893c0c2d,2025-03-14,Agent referral,Nakuru,18-24
+40db39760f71,2025-11-15,Agent referral,Meru,25-34
+4a2ae1bf7376,2025-02-27,Social media,Kisumu,45+
+c151898c2c06,2026-05-06,Social media,Kisumu,25-34
+feac56a385fc,2025-08-13,Social media,Nairobi,25-34
+b7763538bc1a,2025-05-18,Organic,Kirinyaga,25-34
+24092482b881,2026-06-16,Social media,Nairobi,35-44
+eb3c5243881e,2025-02-05,Organic,Eldoret (Uasin Gishu),25-34
+808a21563b7d,2026-03-08,Employer/SACCO,Kisumu,18-24
+141acc51236a,2025-10-03,Employer/SACCO,Kirinyaga,25-34
+284a3111b0cc,2026-01-07,Agent referral,Kiambu,25-34
+2ed96d0a88d4,2025-05-21,Agent referral,Kiambu,25-34
+8b90d2d3dbf4,2026-04-21,SMS campaign,Nairobi,25-34
+eac525163ebd,2025-09-01,Agent referral,Mombasa,18-24
+678ff4feeb40,2025-08-15,Agent referral,Nakuru,45+
+8bea07c7b8ca,2025-09-04,Agent referral,Eldoret (Uasin Gishu),35-44
+4aa9bbbf76ca,2025-06-10,SMS campaign,Meru,45+
+5ac4ccfbe008,2025-06-22,Organic,Mombasa,45+
+d9d274e85e78,2025-03-17,Social media,Nairobi,25-34
+29132b20f993,2025-09-20,Employer/SACCO,Kiambu,25-34
+e1498aca1a7d,2025-09-14,Organic,Kakamega,25-34
+21a972fd789f,2025-07-25,Agent referral,Meru,18-24
+eb7e5ea11352,2026-06-17,Social media,Eldoret (Uasin Gishu),45+
+e156241f39af,2025-03-03,Agent referral,Nairobi,18-24
+e599df66fb74,2026-05-07,Employer/SACCO,Eldoret (Uasin Gishu),25-34
+1aaf956fa94f,2026-04-14,Organic,Kirinyaga,25-34
+6f9e6491755e,2025-01-13,SMS campaign,Kirinyaga,45+
+3a4963cc1664,2026-01-14,SMS campaign,Kirinyaga,25-34
+d3066245d4f1,2025-04-23,Social media,,25-34
+8161de968386,2025-01-23,Employer/SACCO,Machakos,25-34
+37225a178374,2026-04-10,Employer/SACCO,Mombasa,25-34
+2433ed8a0e0e,2025-03-04,Organic,Nairobi,35-44
+76c413414805,2025-06-11,Social media,Nairobi,25-34
+bc12fec512b3,2025-02-22,Agent referral,Kirinyaga,35-44
+bb95202dcaf5,2025-03-18,Agent referral,Eldoret (Uasin Gishu),18-24
+1dde865dd676,2025-02-03,Agent referral,Machakos,25-34
+407c25d1bf9c,2026-03-31,SMS campaign,Kirinyaga,45+
+9d54e2f0f0e9,2025-02-01,Organic,Eldoret (Uasin Gishu),25-34
+1c6abf6019d2,2026-02-14,Employer/SACCO,Kakamega,25-34
+9c7ecd5c65b6,2025-03-26,Agent referral,Machakos,25-34
+dfd5fc275089,2026-05-10,Social media,Kiambu,45+
+1065e244fd75,2026-04-03,Agent referral,Nakuru,18-24
+32d75053f760,2025-12-06,Employer/SACCO,Mombasa,18-24
+27d2581e5d4b,2026-03-24,Organic,Kakamega,35-44
+d04eae53312b,2025-06-11,Social media,Eldoret (Uasin Gishu),25-34
+15c1307d023d,2026-02-27,SMS campaign,Nairobi,25-34
+2d67c9c106be,2025-04-30,SMS campaign,Kirinyaga,25-34
+4ef7a588c05f,2025-11-28,Social media,Nairobi,25-34
+266ecde99f31,2026-05-12,Agent referral,Kakamega,45+
+c6c2100e480e,2026-01-26,Social media,Eldoret (Uasin Gishu),25-34
+b3c31969efea,2025-05-26,Agent referral,Machakos,45+
+d4e51af69e40,2026-02-03,SMS campaign,Kirinyaga,45+
+1f6603f55753,2026-04-22,Social media,Nairobi,25-34
+6095c2525e4e,2026-04-26,Organic,Kiambu,25-34
+5de1aaa7441c,2026-02-04,SMS campaign,Kiambu,25-34
+d18f1cb3ec60,2026-01-31,SMS campaign,Kisumu,35-44
+83d2afebdafe,2026-02-28,Employer/SACCO,Machakos,25-34
+0d4dd66c6035,2026-02-02,Social media,Kisumu,18-24
+cc2e989e2a21,2025-03-14,SMS campaign,Kiambu,45+
+c322023f8ff7,2026-03-11,Agent referral,Machakos,25-34
+5f818cb853fc,2025-04-08,Organic,Mombasa,35-44
+964f78f07005,2025-10-28,SMS campaign,Kisumu,25-34
+54380878ac3e,2025-07-03,Agent referral,,25-34
+affb5a7f0420,2025-04-26,Agent referral,Machakos,25-34
+767938ecf54d,2025-06-02,Organic,Kisumu,35-44
+c6b5776ba5a9,2025-02-15,SMS campaign,Kiambu,18-24
+13d2ebbc1bda,2025-08-26,SMS campaign,Kirinyaga,25-34
+d4fc1e833f9e,2025-08-15,Social media,Nairobi,35-44
+2b7eb11c2f49,2025-08-06,SMS campaign,Meru,45+
+de2bb97d0772,2025-02-19,SMS campaign,Machakos,18-24
+c1755d4dabd6,2025-11-24,Agent referral,Kisumu,18-24
+be38e7ed56d6,2025-04-02,SMS campaign,Meru,25-34
+a1836a877815,2026-04-08,SMS campaign,Machakos,18-24
+384cd3f95383,2025-01-13,Organic,Meru,18-24
+d02ff03a5a41,2025-01-30,Social media,Mombasa,25-34
+038dfdb80cf4,2025-06-12,Social media,Nairobi,25-34
+a402a1a0b6b4,2025-08-09,Employer/SACCO,Nairobi,25-34
+1d4acb733365,2026-06-08,Organic,Eldoret (Uasin Gishu),25-34
+4921bf7cf846,2025-10-11,Agent referral,Machakos,45+
+48674433f5df,2025-07-24,Employer/SACCO,Kakamega,25-34
+0121942bc333,2026-03-29,Agent referral,Kakamega,35-44
+43b378a686ac,2025-05-11,Organic,Eldoret (Uasin Gishu),18-24
+e45faad4a0cd,2026-04-30,Agent referral,Kiambu,35-44
+1151ad39e086,2025-08-06,Social media,Kisumu,35-44
+1f6b3990eff0,2025-06-18,Employer/SACCO,Nairobi,18-24
+17a2ec79d26a,2025-06-12,Agent referral,Mombasa,25-34
+a44f165dbf22,2025-01-06,Organic,Nairobi,25-34
+695284b2e63d,2025-12-30,Social media,Kiambu,25-34
+a7aa92273bba,2025-11-08,Agent referral,Eldoret (Uasin Gishu),35-44
+3d41298b113b,2025-12-09,Employer/SACCO,Machakos,25-34
+b980c79aaf37,2025-12-18,SMS campaign,Mombasa,25-34
+9ddaf1aca768,2025-01-15,Organic,Kakamega,45+
+58e7edd28af6,2026-04-19,Organic,Machakos,18-24
+dc44b108e3fd,2025-10-04,Agent referral,Kakamega,18-24
+8296ef330901,2026-01-09,Social media,Kiambu,18-24
+f0ba961d74f2,2025-01-20,Social media,Nakuru,45+
+0b8ea644206c,2026-02-15,SMS campaign,Kiambu,18-24
+11f77960f6c4,2026-01-01,Agent referral,Kiambu,18-24
+f5b31c4ce6bf,2025-07-18,Social media,Mombasa,25-34
+4928312b1e1e,2026-05-21,Organic,Mombasa,35-44
+6f7d45dcf524,2025-12-18,Agent referral,Kiambu,25-34
+76674c1a4edc,2026-05-06,Organic,Nairobi,45+
+2971220e7e18,2026-03-20,Social media,Mombasa,18-24
+a01a6da15adf,2025-04-22,Agent referral,Nairobi,25-34
+93a0ccff7f8a,2026-06-23,Agent referral,,25-34
+1043c7f82395,2026-02-06,Agent referral,Kakamega,25-34
+231397dc1667,2025-04-13,SMS campaign,,35-44
+41b34da4a178,2026-03-05,Agent referral,Mombasa,25-34
+b5902ebe64c0,2025-08-20,Organic,Eldoret (Uasin Gishu),18-24
+6fe7db110b97,2026-04-12,Organic,Kirinyaga,18-24
+08f6ec1560b4,2025-04-04,Agent referral,Eldoret (Uasin Gishu),18-24
+adfa8c452c27,2025-05-21,Organic,Kirinyaga,35-44
+1775b7027b3e,2025-07-07,Employer/SACCO,Eldoret (Uasin Gishu),18-24
+0c3e5db8977c,2025-09-01,Agent referral,Nakuru,45+
+49274fe45949,2025-12-07,Employer/SACCO,Kakamega,18-24
+e4aef3856aab,2025-04-30,Social media,Eldoret (Uasin Gishu),45+
+48790b3be1eb,2026-01-17,SMS campaign,Nakuru,35-44
+2ac3908979e3,2025-01-14,Agent referral,Nairobi,18-24
+97d6b22ff2ba,2025-06-28,Organic,Kiambu,18-24
+b8aa60f36bcf,2025-12-22,Organic,Nakuru,35-44
+19cf4507c6c7,2025-05-24,Employer/SACCO,Kisumu,18-24
+9fae806c18b0,2025-08-21,Employer/SACCO,Kirinyaga,18-24
+563ddfc7e730,2025-11-24,Agent referral,Kirinyaga,35-44
+27df5cdf19fb,2025-05-14,SMS campaign,Meru,45+
+67efdfaedc55,2026-06-05,Social media,Eldoret (Uasin Gishu),35-44
+3d206f8712fb,2026-04-03,Agent referral,Machakos,35-44
+9d1ae04b5a29,2026-06-09,Agent referral,Kiambu,25-34
+f6b48b797c3b,2025-09-25,Employer/SACCO,Meru,35-44
+bbc88b7ac62c,2025-07-05,SMS campaign,Nairobi,25-34
+4539287f1788,2026-06-22,Agent referral,Nakuru,35-44
+13dd689b64f3,2026-01-29,Employer/SACCO,Machakos,25-34
+aedaa2d2ee4e,2026-03-05,Organic,Mombasa,25-34
+1fbf7a6ef433,2025-04-09,Social media,Kirinyaga,45+
+4de264989f95,2026-04-15,Social media,Kirinyaga,25-34
+4c8638dc09ca,2025-10-13,Organic,Meru,25-34
+54d6811559a7,2026-02-22,SMS campaign,Kakamega,25-34
+5bae5167a612,2026-03-22,Social media,Mombasa,18-24
+c5122a82f1f5,2025-02-27,SMS campaign,Kisumu,25-34
+39047ef5b8c6,2025-02-23,Agent referral,machakos ,45+
+3cdcaf32dc0c,2025-02-05,SMS campaign,Mombasa,25-34
+ba6b386a78d2,2025-12-14,Social media,Kirinyaga,25-34
+3d24d264677f,2026-05-10,Social media,Kakamega,25-34
+e73d1f28c1f4,2025-01-17,Social media,Kakamega,35-44
+b3b1516647c3,2025-03-16,SMS campaign,Kakamega,35-44
+1ec469b635d8,2025-09-20,Social media,Mombasa,18-24
+e7dbb02c7949,2025-07-31,Social media,Mombasa,25-34
+40b7348f7ac7,2025-02-25,Agent referral,Mombasa,35-44
+143f62407dac,2025-11-26,Employer/SACCO,Machakos,18-24
+b18ac4d305dc,2026-05-04,Agent referral,Mombasa,25-34
+b52b63fe09d4,2025-04-25,Social media,Kirinyaga,25-34
+79d7479cd4c1,2025-01-02,Agent referral,Meru,18-24
+dbcc87764a24,2025-05-02,Organic,Kirinyaga,45+
+02e51af7499b,2025-04-10,Social media,Kakamega,45+
+425222cbffb8,2025-09-09,Social media,Kirinyaga,35-44
+1aff4d7983ee,2025-02-27,Organic,Nakuru,18-24
+60d29081090f,2025-07-14,Organic,Kakamega,45+
+928728e122ad,2025-03-06,SMS campaign,Eldoret (Uasin Gishu),25-34
+64a8169875b1,2026-01-01,Social media,Mombasa,45+
+a7ea31572ad2,2025-09-11,Employer/SACCO,Kiambu,18-24
+a1523278a92f,2025-02-10,Employer/SACCO,Machakos,18-24
+d986dac0bbe1,2025-01-24,Organic,Meru,25-34
+15a718f83fd8,2025-09-21,Organic,Nairobi,45+
+9b9e56a37382,2025-11-16,Organic,Mombasa,18-24
+b980ac397caa,2025-04-05,Employer/SACCO,Kiambu,25-34
+33c96cd2db87,2025-06-24,Agent referral,machakos ,25-34
+ab770b4a4ff9,2025-11-24,Employer/SACCO,Kiambu,45+
+6d08d7571ab6,2025-09-12,Organic,Nakuru,35-44
+c41d7695cc98,2025-03-04,SMS campaign,Machakos,45+
+d98ad98c376d,2025-07-31,Social media,Eldoret (Uasin Gishu),25-34
+8efd5c132b0d,2025-04-17,Social media,Kakamega,35-44
+93f51626f5b4,2026-05-16,Organic,Nakuru,25-34
+ca0f44a988c9,2026-03-11,SMS campaign,Machakos,18-24
+1223839cb01c,2025-06-18,Agent referral,Mombasa,35-44
+6763c45de457,2025-05-07,SMS campaign,Machakos,25-34
+8da792741078,2025-03-14,Agent referral,Machakos,25-34
+d6ec2c125c13,2026-02-03,Social media,Kisumu,18-24
+177cc048bb51,2026-05-11,SMS campaign,Nairobi,35-44
+aba8c8e6d142,2025-05-28,SMS campaign,Kakamega,35-44
+30851d1d942a,2025-12-12,Agent referral,Nairobi,25-34
+425dd4020fa6,2025-05-07,Agent referral,Kirinyaga,45+
+fc5f6f2b0f33,2026-05-11,Social media,Nairobi,25-34
+f6b48a092932,2025-06-11,SMS campaign,Kirinyaga,18-24
+25befcff8dc9,2025-02-21,Employer/SACCO,Meru,18-24
+4e122020aa57,2026-04-21,Organic,Eldoret (Uasin Gishu),25-34
+7cac95212996,2026-05-26,Organic,Kisumu,18-24
+66f2abee74e3,2025-08-03,Social media,Nakuru,35-44
+cc91848d79ff,2026-05-05,Agent referral,Nairobi,35-44
+f7ec340befa7,2025-05-12,Organic,Eldoret (Uasin Gishu),25-34
+295e4a7ea502,2025-05-27,SMS campaign,Nairobi,35-44
+3952cef2a37a,2025-10-17,Agent referral,Nakuru,45+
+93a411adc8d3,2025-11-21,SMS campaign,Nairobi,25-34
+4ae83cb834cc,2025-07-28,SMS campaign,Kisumu,18-24
+114c85fc6575,2026-03-08,Social media,Nairobi,18-24
+8480508e0b71,2026-03-03,Agent referral,Kakamega,25-34
+f4ba6c49e12f,2025-03-07,SMS campaign,Machakos,25-34
+58aa22784fa1,2026-06-19,Agent referral,Kakamega,25-34
+d478495348b7,2025-03-27,Social media,Kiambu,25-34
+62a8d8ef18bc,2025-10-12,Organic,Kirinyaga,25-34
+9b37e19ae224,2025-08-17,Employer/SACCO,Mombasa,18-24
+2be79caf6b5a,2025-09-01,Social media,Kakamega,18-24
+45ee89f8aac4,2025-03-11,Agent referral,Kakamega,25-34
+fd0239b1cc1f,2025-07-05,Social media,Kirinyaga,35-44
+37b9f3a44006,2025-01-17,Social media,Kisumu,25-34
+26f09f6383a2,2026-06-10,Organic,Nakuru,25-34
+92225b4cc55c,2025-03-19,Organic,Nakuru,25-34
+ecbca0d20a5e,2025-09-18,Social media,Kakamega,25-34
+101ab7d558cc,2025-04-27,Organic,Nairobi,18-24
+70ec8efea30a,2025-04-07,Social media,Kiambu,18-24
+c292a2fe8e38,2025-07-30,SMS campaign,Machakos,18-24
+336d29e91b3f,2026-06-08,Employer/SACCO,Machakos,18-24
+4ab8bdf3d948,2025-09-16,Agent referral,Mombasa,25-34
+ad9ca463e781,2026-06-03,Social media,Kirinyaga,35-44
+18095a967fa8,2026-03-23,Organic,,18-24
+d2997fe18442,2025-08-24,Social media,Kirinyaga,18-24
+fa17bc5959b9,2026-05-02,Social media,Nairobi,18-24
+27299b7dea71,2025-07-08,Agent referral,Nairobi,18-24
+09b46de20632,2025-09-28,Social media,Nairobi,18-24
+4807c78101d8,2026-01-03,SMS campaign,Kakamega,18-24
+9656e99248b5,2025-11-15,Social media,Kirinyaga,18-24
+5f6c0b6a80a0,2026-03-24,Social media,Kisumu,45+
+3114078f9fc8,2025-03-29,Social media,Machakos,25-34
+c0e084b0ff32,2025-09-27,SMS campaign,Kirinyaga,18-24
+fef7235d9708,2025-12-25,Organic,Nakuru,25-34
+1060e29cf756,2025-06-28,SMS campaign,Mombasa,18-24
+135df1e5d6d9,2026-04-14,SMS campaign,nakuru ,25-34
+ca179287e05c,2025-06-12,Organic,Kiambu,25-34
+d6b627f8bb5b,2025-06-12,Agent referral,,35-44
+f991278655fd,2025-06-26,Social media,Nakuru,45+
+f2a06379fe1d,2026-01-01,Agent referral,Kiambu,35-44
+983ed047365b,2025-03-05,Social media,Machakos,18-24
+0c5b645bd753,2025-03-19,Employer/SACCO,kakamega ,25-34
+8518d10ce25d,2026-02-25,Social media,Eldoret (Uasin Gishu),25-34
+aadc0a9c9759,2025-04-22,Organic,Kisumu,35-44
+3f4831b020c7,2025-02-26,Agent referral,Mombasa,18-24
+ed262257008f,2025-05-23,Social media,Mombasa,25-34
+f0f024d25769,2025-08-04,Social media,Nairobi,25-34
+f93f3267aaa4,2025-01-18,Agent referral,Eldoret (Uasin Gishu),25-34
+66c5ddf7929c,2026-03-27,Social media,Kisumu,25-34
+7fee72d61328,2025-03-05,SMS campaign,Kisumu,25-34
+42e10258b1a0,2025-08-07,Social media,Machakos,25-34
+1132fd7418d8,2025-04-20,Organic,Nakuru,25-34
+d3be8badbaf0,2025-06-09,Employer/SACCO,Meru,18-24
+410aac5d264f,2025-01-25,Social media,Mombasa,18-24
+af3bf96aea66,2026-05-28,Employer/SACCO,Nakuru,35-44
+c24a4782bba3,2026-05-22,Agent referral,Nairobi,25-34
+5b071de62920,2025-03-10,Social media,Eldoret (Uasin Gishu),25-34
+87d905f05aa1,2025-04-17,Social media,Mombasa,25-34
+94d5b96a1ea2,2026-04-23,SMS campaign,Kisumu,25-34
+1e1f7f6b02a9,2025-08-13,SMS campaign,Machakos,25-34
+54915cdeccba,2025-02-03,SMS campaign,Meru,18-24
+6228349770b3,2025-03-15,Organic,Eldoret (Uasin Gishu),25-34
+2acd66c55bbf,2025-08-12,Social media,Kakamega,25-34
+43046dcbd5f4,2025-10-29,Organic,Machakos,18-24
+422aeb6549af,2025-12-08,SMS campaign,Machakos,35-44
+4002e9ede373,2025-03-24,Social media,Kakamega,18-24
+72d42d6bac5b,2025-07-19,Social media,Nairobi,18-24
+9673625f28ba,2025-05-21,Social media,Kisumu,35-44
+8ef751c72eb8,2025-10-16,Social media,Kirinyaga,35-44
+4162e059c937,2025-06-23,Organic,Kiambu,18-24
+e790772b11b4,2025-04-21,Social media,Kakamega,25-34
+1f88665d5746,2026-03-17,Agent referral,Nairobi,18-24
+4336513bd792,2025-11-04,Organic,Kisumu,35-44
+348ea24aa254,2025-09-13,SMS campaign,Kisumu,25-34
+ba75dc998aa7,2025-03-14,Employer/SACCO,Kiambu,35-44
+6f606293cf45,2025-02-08,SMS campaign,Kakamega,25-34
+48585d172f21,2026-03-06,SMS campaign,Kakamega,25-34
+62644b0d6855,2026-06-08,Social media,Machakos,35-44
+ee6ba8888b2f,2025-11-12,SMS campaign,Machakos,18-24
+de3660bdd9da,2025-01-22,Social media,Kirinyaga,18-24
+cc7d39d78a07,2025-09-18,Agent referral,Kiambu,25-34
+5e4c24810b77,2025-06-01,Employer/SACCO,Mombasa,25-34
+c524ab3834f8,2025-01-30,Organic,Eldoret (Uasin Gishu),18-24
+1b0462aaf5e7,2025-03-18,SMS campaign,Kisumu,25-34
+54f7c3b93a5b,2025-09-27,Social media,Kakamega,25-34
+2011b8c61488,2025-08-19,Organic,Nakuru,25-34
+96057a993799,2025-11-01,Agent referral,Nakuru,45+
+b011e2a1468f,2026-01-10,Social media,Kirinyaga,25-34
+ebe131c27033,2025-05-24,Agent referral,,25-34
+4e61bee51f75,2025-06-04,Agent referral,Kakamega,25-34
+8c6971cb409b,2026-01-01,Agent referral,Kirinyaga,18-24
+04c34931d599,2025-04-17,Organic,Kakamega,35-44
+d2ea7168d5e1,2025-02-11,Agent referral,Machakos,35-44
+a455d2199d1d,2026-04-06,Organic,Meru,35-44
+b491885ba103,2025-04-23,Employer/SACCO,Kakamega,45+
+fbf43489e308,2025-03-07,Agent referral,Nakuru,25-34
+f79ba04c24f0,2026-02-03,Organic,Eldoret (Uasin Gishu),25-34
+a717c08376c3,2025-10-15,Social media,Kisumu,18-24
+6bf9bf4cfafb,2025-03-21,Employer/SACCO,Nakuru,45+
+47013462c318,2026-04-05,Social media,Kirinyaga,25-34
+b35014544758,2025-05-13,Social media,Nairobi,18-24
+9703fd61bd6f,2026-01-01,Social media,Kisumu,35-44
+8a6ca462806e,2025-12-18,Employer/SACCO,Meru,25-34
+81164c910117,2026-03-25,Agent referral,Mombasa,45+
+20eda45b8c2a,2026-01-29,Organic,Kiambu,35-44
+5d8f2ffcbfae,2026-01-15,Agent referral,Machakos,35-44
+56cda4ca25ce,2025-01-28,SMS campaign,Kisumu,25-34
+f68f05365fa7,2026-05-22,Social media,Kirinyaga,25-34
+a8dcc9c888e7,2025-03-10,Agent referral,Meru,35-44
+bc7a4c071b11,2025-05-17,Agent referral,Meru,18-24
+9d9c3229606f,2025-08-29,Social media,Kakamega,18-24
+eac8584491e9,2025-06-05,Organic,Kiambu,45+
+87acc4f53287,2025-11-17,Organic,Meru,45+
+6c0bba0e5ac1,2025-01-29,Agent referral,Nakuru,45+
+fef911369455,2025-09-03,Social media,,18-24
+9902a4e10aba,2025-07-08,Agent referral,Kiambu,18-24
+04973e1dcb4c,2025-12-16,Organic,Kakamega,45+
+7dbc5a17cf3c,2025-10-08,Organic,Nakuru,18-24
+ba2baebcef65,2026-02-13,Organic,Meru,25-34
+7c6895d8ef11,2025-03-30,Organic,Eldoret (Uasin Gishu),25-34
+0d6f4f397a41,2026-05-28,Social media,Mombasa,35-44
+27dd9091ddbf,2025-07-31,Social media,Kiambu,25-34
+db7aa8fd3459,2025-07-08,Organic,Kakamega,18-24
+fa85b02c2602,2025-10-24,Agent referral,Kirinyaga,25-34
+4772b3230ff0,2025-03-30,Agent referral,eldoret (uasin gishu) ,18-24
+1183fe412c76,2026-03-16,Social media,Kakamega,35-44
+4dc89f4cd224,2025-05-23,Organic,Kakamega,25-34
+ae4e4103e5ea,2026-05-16,SMS campaign,Kirinyaga,25-34
+8eb0177028d0,2025-03-22,Employer/SACCO,Machakos,25-34
+e311ce5f2ebf,2026-04-12,Social media,Kiambu,18-24
+e6c3d0d80ec2,2025-08-01,Social media,Kiambu,18-24
+310f64e7def5,2025-11-24,Social media,Machakos,45+
+7dcf26162450,2026-04-17,Organic,Nakuru,25-34
+13f96faaad57,2025-03-11,Agent referral,Nakuru,25-34
+e385a7eb3563,2025-07-07,Employer/SACCO,Nairobi,25-34
+9d4e4eab4496,2026-05-28,SMS campaign,Meru,45+
+302a7143b159,2025-03-22,Organic,Kisumu,35-44
+4487deef9c77,2025-02-25,Organic,Kiambu,18-24
+a92644d8e8bf,2025-10-10,Social media,Kiambu,25-34
+ad661239ea17,2025-01-14,Organic,Machakos,25-34
+935a3d310da0,2026-06-20,Social media,Meru,35-44
+201b39f01431,2026-05-04,Organic,Meru,45+
+3a3c5bef968d,2025-04-12,Organic,Nairobi,35-44
+b8dc4c9de007,2025-04-04,SMS campaign,Meru,35-44
+b3e733fc9701,2026-02-25,Agent referral,Kisumu,25-34
+d1260962fa4c,2025-10-09,Employer/SACCO,Kiambu,25-34
+2cce16cc9c97,2026-03-21,Employer/SACCO,Kiambu,25-34
+873acd93e5ec,2026-06-07,SMS campaign,Nairobi,35-44
+aed82f9939e0,2025-08-05,Employer/SACCO,Kisumu,18-24
+02ed98643242,2025-05-18,SMS campaign,Kakamega,25-34
+97d28c6c5ad1,2025-12-01,Social media,Mombasa,18-24
+aa3fb63de583,2025-12-09,Social media,Kisumu,18-24
+5819cdfdb232,2025-08-22,Agent referral,Nairobi,35-44
+07a379786920,2025-06-11,SMS campaign,Mombasa,18-24
+e64cbe93f5dc,2025-05-22,SMS campaign,Kiambu,35-44
+91b0740339e5,2025-10-09,Agent referral,Meru,25-34
+2270b28589c9,2025-08-19,Social media,Eldoret (Uasin Gishu),25-34
+7d6f92bb38b7,2025-09-05,Organic,Kisumu,45+
+c14329a0fb03,2025-02-21,Organic,Meru,35-44
+0f64f0e184a8,2026-04-21,Employer/SACCO,Nakuru,35-44
+139223c320d9,2026-01-17,Social media,Nakuru,18-24
