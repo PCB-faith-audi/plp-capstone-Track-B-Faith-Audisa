@@ -1,0 +1,15 @@
+step,dimension,rule,table,rows_affected,decision,justification
+1,Uniqueness,exact duplicate transaction rows,transactions,320,removed (kept first),Identical txn_id and values; double-counts volume and revenue
+2,Uniqueness,duplicate user_id,users,0,removed (kept first),user_id is the primary key
+3,Consistency,county case/whitespace variants,users,58,standardised to valid county name,Same county recorded differently; splitting it would create tiny groups
+4,Validity,county text not matching any valid county,users,0,set to Unknown,Cannot be mapped safely
+5,Completeness,missing/unmatched county,users,90,"filled with 'Unknown', rows kept",Dropping users would bias channel retention; county only matters for Q4
+6,Consistency,orphan user_id (not in users),transactions,0,removed,A transaction must belong to a known user
+7,Validity,"amount outside 10-150,000 or negative fee",transactions,0,removed,Outside the allowed business range
+8,Timeliness,txn_date after data end,transactions,0,removed,Outside the observation window
+9,Timeliness,signup_date after data end,users,0,removed,Outside the observation window
+10,Accuracy,transaction before user's signup date,transactions,0,removed,Impossible sequence of events
+11,Accuracy,fee differs from 1% of amount (cap 100),transactions,0,none needed,Fee rule check
+12,Consistency,failed transaction carrying a fee,transactions,2518,rows kept; new column fee_revenue_kes = fee only if success,Failed rows are needed for failure rate; failed transactions earn no revenue
+13,Accuracy,"amount outliers (3xIQR, log scale)",transactions,2,"flagged (amount_outlier_flag), kept",Large transfers are plausible; too few to distort medians
+14,Timeliness,signed up within 60 days of data end,users,288,kept; churn_eligible = 0,Too new to judge churn; excluded from churn rates only

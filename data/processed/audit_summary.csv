@@ -1,0 +1,33 @@
+dimension,table,check,issues,rows_checked,pct,note
+1 Completeness,users,missing user_id,0,3000,0.0,
+1 Completeness,users,missing signup_date,0,3000,0.0,
+1 Completeness,users,missing channel,0,3000,0.0,
+1 Completeness,users,missing county,90,3000,3.0,
+1 Completeness,users,missing age_band,0,3000,0.0,
+1 Completeness,transactions,missing txn_id,0,64364,0.0,
+1 Completeness,transactions,missing user_id,0,64364,0.0,
+1 Completeness,transactions,missing txn_date,0,64364,0.0,
+1 Completeness,transactions,missing txn_type,0,64364,0.0,
+1 Completeness,transactions,missing amount_kes,0,64364,0.0,
+1 Completeness,transactions,missing fee_kes,0,64364,0.0,
+1 Completeness,transactions,missing status,0,64364,0.0,
+2 Validity,users,channel not in allowed list,0,3000,0.0,
+2 Validity,users,age_band not in allowed list,0,3000,0.0,
+2 Validity,users,county text not an exact valid name,58,3000,1.93,case/whitespace variants
+2 Validity,users,user_id not 12-char hex,0,3000,0.0,
+2 Validity,transactions,status not in allowed list,0,64364,0.0,
+2 Validity,transactions,txn_type not in allowed list,0,64364,0.0,
+2 Validity,transactions,"amount_kes outside 10-150,000",0,64364,0.0,
+2 Validity,transactions,fee_kes negative,0,64364,0.0,
+3 Accuracy,transactions,fee differs from 1% of amount (cap 100),0,64364,0.0,
+3 Accuracy,transactions,txn_date before user's signup_date,0,64364,0.0,
+3 Accuracy,transactions,amount outliers (3xIQR on log scale),2,64364,0.0,flag only; real large transfers exist
+4 Consistency,users,county labels beyond the true count (raw vs standardised),10,10,100.0,20 raw labels vs 10 standardised
+4 Consistency,transactions,orphan user_id (not in users),0,64364,0.0,
+4 Consistency,transactions,failed txn but fee_kes > 0,2528,64364,3.93,revenue must use status = success only
+5 Uniqueness,users,duplicate user_id,0,3000,0.0,
+5 Uniqueness,transactions,duplicate txn_id,320,64364,0.5,
+5 Uniqueness,transactions,exact duplicate rows,320,64364,0.5,
+6 Timeliness,users,signup_date after data end (2026-06-30),0,3000,0.0,
+6 Timeliness,transactions,txn_date after data end (2026-06-30),0,64364,0.0,
+6 Timeliness,users,signed up in last 60 days (too new to judge churn),288,3000,9.6,excluded from churn
