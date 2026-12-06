@@ -1,0 +1,10 @@
+KPI,Unit,Overall,Employer/SACCO,Agent referral,Organic,Social media,SMS campaign,Definition
+Users acquired,Count,3000.0,314.0,717.0,643.0,730.0,596.0,"Registered users, Jan 2025 to Jun 2026"
+Share of signups,%,100.0,10.5,23.9,21.4,24.3,19.9,Channel users / all users
+Month-3 retention,%,59.0,78.1,74.5,63.7,41.5,47.5,Users with a successful transaction 3 calendar months after signup / users who signed up by 2026-03
+Churn rate,%,69.0,50.4,56.5,67.0,83.9,77.4,Users with no successful transaction in the last 60 days of data / users who signed up by 2026-05-01
+6-month fee revenue per user,KES,198.0,373.3,284.6,203.3,116.0,99.3,Fee revenue from successful transactions in the first 180 days / users acquired (zero for never-active users)
+6-month transactions per user,Count,18.0,35.2,25.8,18.4,10.2,9.0,Successful transactions in the first 180 days / users acquired
+Transaction failure rate,%,3.9,3.8,4.1,3.9,3.6,4.0,Failed transactions / all transaction attempts (after de-duplication)
+Total fee revenue,KES,671436.6,150402.9,231477.5,145686.4,81909.0,61960.8,"Fee revenue from successful transactions, whole period"
+Share of fee revenue,%,100.0,22.4,34.5,21.7,12.2,9.2,Channel revenue / total revenue

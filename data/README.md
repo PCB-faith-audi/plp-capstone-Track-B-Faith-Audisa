@@ -11,29 +11,31 @@
 | External benchmark (context only) | World Bank Global Findex, Kenya (cite exact edition and date accessed when used in the report) |
 | Period covered | 2025-01-02 to 2026-06-30 |
 | How to recreate | `python data/generate_pesapap.py` (optional: set env var `PESAPAP_SALT`) |
-| File size | Well under 50 MB; both CSVs are committed to the repo |
+| File size | Well under 50 MB; both raw CSVs and the SQLite database are committed to the repo |
 
 ## 2. Grain of each table
 | Table | Grain (one row = ...) | Primary key | Rows | Relationship |
 |---|---|---|---|---|
 | `users` | one registered user | `user_id` | 3,000 | parent |
-| `transactions` | one transaction attempt by one user | `txn_id` | 64,364 (includes 320 planted duplicates, removed in cleaning) | many-to-one to `users` via `user_id` |
+| `transactions` | one transaction attempt by one user | `txn_id` | 64,364 raw (320 duplicates removed in cleaning) | many-to-one to `users` via `user_id` |
 
 ## 3. Fields used
 | Table | Field | Type | Description | Used for |
 |---|---|---|---|---|
 | users | user_id | text | Salted SHA-256 hash (12 chars) of the phone number | Join key, counting users |
-| users | signup_date | date | Date the user registered | Cohort assignment (Q1, Q2) |
-| users | channel | category | Acquisition channel (5 values) | Main comparison dimension (Q1, Q3, Q5) |
-| users | county | category | County of registration (10 values, some missing) | Churn segmentation (Q4) |
-| users | age_band | category | Age group: 18-24, 25-34, 35-44, 45+ | Churn segmentation (Q4) |
+| users | signup_date | date | Date the user registered | Cohort assignment, retention, churn eligibility |
+| users | channel | category | Acquisition channel (5 values) | Main comparison dimension |
+| users | county | category | County of registration (10 values; some missing, shown as "Unknown") | Churn segmentation |
+| users | age_band | category | Age group: 18-24, 25-34, 35-44, 45+ | Churn segmentation |
 | transactions | txn_id | text | Unique transaction reference | Row identity, duplicate detection |
 | transactions | user_id | text | Pseudonymous user key | Join to `users` |
 | transactions | txn_date | date | Date of the transaction | Activity, retention, time series |
-| transactions | txn_type | category | send_money, withdraw, pay_bill, airtime, deposit | First-transaction segment (Q4) |
-| transactions | amount_kes | number | Transaction value in KES | Value per user (Q3, Q5) |
-| transactions | fee_kes | number | Fee earned by PesaPap in KES | Fee revenue (Q3, Q5) |
+| transactions | txn_type | category | send_money, withdraw, pay_bill, airtime, deposit | Transaction mix |
+| transactions | amount_kes | number | Transaction value in KES | Value per user |
+| transactions | fee_kes | number | Fee earned by PesaPap in KES | Fee revenue (successful transactions only, via `fee_revenue_kes`) |
 | transactions | status | category | success or failed | Active-user definition, failure rate |
+
+Fields added during cleaning (see `src/cleaning.py`): `signup_month`, `churn_eligible`, `is_success`, `fee_revenue_kes`, `amount_outlier_flag`, `txn_month`.
 
 ## 4. Ethics and Privacy Statement (applies Section 3.23)
 
@@ -44,7 +46,7 @@
 | Name, national ID | Direct identifiers | **Never collected** | Data minimisation: not required |
 | user_id | Pseudonymous identifier | **Pseudonymised** (12-char salted hash). Not published in any report | Allows joins and cohorts without exposing the phone number |
 | signup_date | Quasi-identifier | Used only at **month** level in outputs | Exact dates combined with other fields could single someone out |
-| county | Quasi-identifier | Kept (10 counties, standardised in cleaning); **never combined three ways**; any county cross-tab with groups under 30 is suppressed or merged | Needed for Q4; small groups are suppressed |
+| county | Quasi-identifier | Kept (10 counties, standardised in cleaning); **never combined three ways**; any county cross-tab with groups under 30 is suppressed or not shown | Needed for segmentation; small groups could single out individuals |
 | age_band | Quasi-identifier | **Generalised** to 4 bands (no exact age or date of birth) | Reduces re-identification risk |
 | amount_kes, fee_kes, txn_type, status | **Financial behaviour data** (sensitive in real life) | Used **only in aggregate** (sums, means, medians, rates) | Individual transaction histories reveal personal financial behaviour |
 
@@ -56,13 +58,13 @@
 
 ### 4.3 Why published outputs cannot identify individuals
 - **Aggregates only:** every chart, table, slide and the stakeholder Excel file shows group-level statistics. No row-level data and no `user_id` appear in published outputs.
-- **Small-cell suppression:** any published group with fewer than 30 users is suppressed or merged using `src/privacy.py`. Group sizes at the planned publication level:
+- **Small-cell suppression:** every published group has at least 30 users, enforced with `HAVING COUNT(*) >= 30` in SQL, a `publishable` flag on monthly figures, and `src/privacy.py`. Group sizes at the planned publication level:
   - county: smallest group 90, 0.0% of groups below 30 (after standardising county)
   - channel: smallest group 314, 0.0% of groups below 30 (after standardising county)
   - channel x county: smallest group 7, 16.4% of groups below 30 (after standardising county)
   - channel x age_band: smallest group 33, 0.0% of groups below 30 (after standardising county)
   - county x age_band: smallest group 13, 15.9% of groups below 30 (after standardising county)
-- **Limited cross-tabulation:** at most two dimensions are combined in any published table.
+- **Limited cross-tabulation:** at most two dimensions are combined in any published table; two-way tables with cells under 30 are suppressed or not shown.
 - **Coarse time:** retention and trends are reported by month, not by day.
 - **Synthetic data:** there are no real individuals in the dataset, so no real person can be identified.
 
