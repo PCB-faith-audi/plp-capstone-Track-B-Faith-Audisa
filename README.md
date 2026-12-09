@@ -55,8 +55,7 @@ Python (pandas, numpy, scipy, matplotlib, seaborn, openpyxl), SQLite and SQL, Ju
 
 ## How to run
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/PCB-faith-audi/plp-capstone-track-b-faith-audisa.git
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
