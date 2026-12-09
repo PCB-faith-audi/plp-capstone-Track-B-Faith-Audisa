@@ -16,7 +16,7 @@ PesaPap, a mobile-money app in Kenya, acquires users through five channels: Agen
 - **Recommendation:** pilot moving 10% of acquisitions from Social media and SMS to Agent referral and Employer/SACCO (about KES 20,400 more six-month fee revenue per 1,000 users acquired), and fix the first 30 days for the low-retention channels. See `reports/executive_summary.md`.
 
 ## Dashboard
-Live Looker Studio dashboard: **< https://datastudio.google.com/reporting/41170136-a2b1-40b7-a745-f4ae7e21d83d>**
+Live Looker Studio dashboard: **<https://datastudio.google.com/reporting/41170136-a2b1-40b7-a745-f4ae7e21d83d>**
 Screenshot and PDF export: `reports/dashboard.png`, `reports/visual_report.pdf`
 
 ## Reports
